@@ -1240,5 +1240,50 @@
     "post": "https://mfy-lifeline.com/posts/d96a7f37/",
     "date": "2026-11-17T10:00:00.000Z",
     "lines": 10
+  },
+  "565fbf8a": {
+    "bytes": 1003820,
+    "duration": 125.4,
+    "url": "https://mfy-lifeline.com/audio/podcast/565fbf8a.mp3",
+    "title": "关键词调研：AI扩词，人工验真",
+    "post": "https://mfy-lifeline.com/posts/565fbf8a/",
+    "date": "2026-11-18T10:00:00.000Z",
+    "lines": 10
+  },
+  "355ed96f": {
+    "bytes": 1336556,
+    "duration": 167.0,
+    "url": "https://mfy-lifeline.com/audio/podcast/355ed96f.mp3",
+    "title": "网站诊断：喂数据，验报告",
+    "post": "https://mfy-lifeline.com/posts/355ed96f/",
+    "date": "2026-11-18T14:00:00.000Z",
+    "lines": 10
+  },
+  "f7a3c9d1": {
+    "bytes": 940844,
+    "duration": 117.6,
+    "url": "https://mfy-lifeline.com/audio/podcast/f7a3c9d1.mp3",
+    "title": "GSC里这三类搜索词，各拿什么页面接",
+    "post": "https://mfy-lifeline.com/posts/f7a3c9d1/",
+    "date": "2026-11-19T17:00:00.000Z",
+    "lines": 10
+  },
+  "a83e5f21": {
+    "bytes": 912236,
+    "duration": 114.0,
+    "url": "https://mfy-lifeline.com/audio/podcast/a83e5f21.mp3",
+    "title": "重复内容判定：为什么只换表述救不了页面",
+    "post": "https://mfy-lifeline.com/posts/a83e5f21/",
+    "date": "2026-11-20T10:30:00.000Z",
+    "lines": 10
+  },
+  "b7d91e34": {
+    "bytes": 1117676,
+    "duration": 139.7,
+    "url": "https://mfy-lifeline.com/audio/podcast/b7d91e34.mp3",
+    "title": "About Us 页不是画册，是信任证据",
+    "post": "https://mfy-lifeline.com/posts/b7d91e34/",
+    "date": "2026-11-26T09:40:00.000Z",
+    "lines": 10
   }
 }
