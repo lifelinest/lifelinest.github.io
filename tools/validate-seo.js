@@ -85,6 +85,7 @@ const standaloneSet = new Set(
   htmlFiles.filter((f) => {
     const rel = path.relative(PUB, f).replace(/\\/g, '/');
     if (/^docs\//.test(rel)) return true;
+    if (/^album-app\//.test(rel)) return true;
     return /http-equiv=["']refresh["']/i.test(read(f));
   })
 );
