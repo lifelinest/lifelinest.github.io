@@ -21,11 +21,27 @@ if theme.newest_comments.enable
         margin: 12px 0 0;
         overflow: hidden;
         border-radius: 12px;
-        background: var(--anzhiyu-card-bg);
-        border: var(--style-border);
-        /* 上下柔化遮罩，模拟弹幕墙的景深，不遮挡点击 */
-        -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12px, #000 calc(100% - 12px), transparent 100%);
-        mask-image: linear-gradient(to bottom, transparent 0, #000 12px, #000 calc(100% - 12px), transparent 100%);
+        background: #f7f7f9;
+        border: 2px solid #e3e8f7;
+      }
+      /* 上下柔化：改用渐变覆盖层，避免 mask 把边框一起渐隐（边框要明显） */
+      #card-newest-comments .comment-danmaku-stage::before,
+      #card-newest-comments .comment-danmaku-stage::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 18px;
+        z-index: 4;
+        pointer-events: none;
+      }
+      #card-newest-comments .comment-danmaku-stage::before {
+        top: 0;
+        background: linear-gradient(to bottom, #f7f7f9, rgba(247, 247, 249, 0));
+      }
+      #card-newest-comments .comment-danmaku-stage::after {
+        bottom: 0;
+        background: linear-gradient(to top, #f7f7f9, rgba(247, 247, 249, 0));
       }
       #card-newest-comments .danmaku-loading {
         display: block;

@@ -1,8 +1,329 @@
 if theme.centerConsole.card_archives.enable
-  .card-archives
-    - let type = theme.centerConsole.card_archives.type || 'monthly'
-    - let format = theme.centerConsole.card_archives.format || 'MMMM YYYY'
-    - let order = theme.centerConsole.card_archives.order || -1
-    - let limit = theme.centerConsole.card_archives.limit === 0 ? 0 : theme.centerConsole.card_archives.limit || 8
-    != aside_archives({ type:type, format: format, order: order, limit: limit })
-  hr
+  .console-heatmap#console-heatmap
+    //- 构建期注入的文章数据（纯静态，前端消费）
+    script(type='application/json')#console-heatmap-data!= console_heatmap_data()
+
+    .chm-toolbar
+      .chm-seg(role='group', aria-label='统计口径')
+        button.chm-pill.active(type='button', data-scope='monthly') 月度
+        button.chm-pill(type='button', data-scope='yearly') 年度
+      .chm-years(role='group', aria-label='年份筛选')
+      .chm-cats(role='group', aria-label='分类筛选')
+
+    .chm-summary
+
+    .chm-grid
+      .chm-empty 加载中…
+
+    .chm-legend
+      span.chm-legend-label 少
+      span.chm-swatch.chm-lv0
+      span.chm-swatch.chm-lv1
+      span.chm-swatch.chm-lv2
+      span.chm-swatch.chm-lv3
+      span.chm-swatch.chm-lv4
+      span.chm-legend-label 多
+
+    //- 点击格子后从该点晕染铺满整张卡片的详情覆盖层（不占文档流）
+    .chm-detail
+
+  style.
+    /* 热力图卡片：撤销主题 .console-card.history 的 background:none/border:none，恢复卡片外观 */
+    #console .console-card.history {
+      background: var(--card-bg) !important;
+      border: var(--style-border) !important;
+      box-shadow: var(--anzhiyu-shadow-border) !important;
+      border-radius: 12px !important;
+      padding: 20px !important;
+      overflow: visible !important;
+      flex-shrink: 0 !important;
+    }
+    /* 右栏允许纵向滚动，取消 space-between 的高度强分配，避免热力图被裁切 */
+    #console .console-card-group-right {
+      justify-content: flex-start !important;
+      overflow-y: auto !important;
+      overflow-x: hidden !important;
+    }
+    /* 兴趣点卡片改为按内容高度，不再死占 calc(100%-172px)，给热力图让出空间 */
+    #console .console-card.tags {
+      height: auto !important;
+      flex-shrink: 0 !important;
+    }
+    /* ===== 控制台文章热力图 ===== */
+    #console-heatmap {
+      --chm-gap: 3px;
+      --chm-radius: 5px;
+      position: relative;
+      min-height: 220px;
+      padding: 2px 2px 4px;
+      font-size: 12px;
+      color: var(--anzhiyu-fontcolor);
+    }
+    #console-heatmap .chm-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    #console-heatmap .chm-seg,
+    #console-heatmap .chm-years,
+    #console-heatmap .chm-cats {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+    }
+    #console-heatmap .chm-pill {
+      appearance: none;
+      border: 1px solid var(--anzhiyu-card-border);
+      background: transparent;
+      color: var(--anzhiyu-secondtext);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 11px;
+      line-height: 20px;
+      cursor: pointer;
+      transition: all .2s ease;
+      white-space: nowrap;
+    }
+    #console-heatmap .chm-pill:hover {
+      color: var(--anzhiyu-main);
+      border-color: var(--anzhiyu-main);
+    }
+    #console-heatmap .chm-pill.active {
+      background: var(--anzhiyu-main);
+      border-color: var(--anzhiyu-main);
+      color: var(--anzhiyu-white);
+    }
+    #console-heatmap .chm-cats {
+      width: 100%;
+      padding-top: 2px;
+    }
+    #console-heatmap .chm-cat-pill { font-size: 10px; padding: 1px 8px; line-height: 18px; }
+    #console-heatmap .chm-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      color: var(--anzhiyu-secondtext);
+      font-size: 11px;
+      min-height: 16px;
+    }
+    #console-heatmap .chm-sum-count b { color: var(--anzhiyu-main); }
+    #console-heatmap .chm-sum-filter {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 1px 8px;
+      border-radius: 999px;
+      background: var(--anzhiyu-secondbg);
+    }
+    #console-heatmap .chm-clear {
+      border: none;
+      background: none;
+      color: var(--anzhiyu-main);
+      cursor: pointer;
+      font-size: 11px;
+      padding: 0;
+    }
+    #console-heatmap .chm-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: var(--chm-gap);
+    }
+    #console-heatmap .chm-year-label {
+      flex: 0 0 34px;
+      font-size: 10px;
+      color: var(--anzhiyu-secondtext);
+      text-align: right;
+    }
+    #console-heatmap .chm-cells {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--chm-gap);
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    #console-heatmap .chm-year-row .chm-cells {
+      grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+      gap: 6px;
+    }
+    #console-heatmap .chm-cell {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 1 / 1;
+      min-height: 26px;
+      border-radius: var(--chm-radius);
+      text-decoration: none;
+      color: var(--anzhiyu-fontcolor);
+      transition: transform .15s ease, box-shadow .15s ease;
+      overflow: hidden;
+    }
+    #console-heatmap .chm-cell:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, .12);
+      z-index: 2;
+    }
+    #console-heatmap .chm-cell.selected {
+      outline: 2px solid var(--anzhiyu-main);
+      outline-offset: 1px;
+      z-index: 3;
+    }
+    #console-heatmap .chm-cell-num { font-size: 10px; line-height: 1.1; }
+    #console-heatmap .chm-cell-dot {
+      font-size: 9px;
+      line-height: 1.1;
+      opacity: .8;
+      margin-top: 1px;
+    }
+    /* 颜色梯度：主题主色的 5 档透明度；空数据用卡片背景 */
+    #console-heatmap .chm-lv0 { background: var(--anzhiyu-secondbg); }
+    #console-heatmap .chm-lv1 { background: color-mix(in srgb, var(--anzhiyu-main) 18%, var(--anzhiyu-secondbg)); }
+    #console-heatmap .chm-lv2 { background: color-mix(in srgb, var(--anzhiyu-main) 38%, var(--anzhiyu-secondbg)); }
+    #console-heatmap .chm-lv3 { background: color-mix(in srgb, var(--anzhiyu-main) 62%, var(--anzhiyu-secondbg)); }
+    #console-heatmap .chm-lv4 { background: var(--anzhiyu-main); color: var(--anzhiyu-white); }
+    #console-heatmap .chm-cell-empty { opacity: .45; cursor: default; }
+    #console-heatmap .chm-cell-empty:hover { transform: none; box-shadow: none; }
+    /* 不支持 color-mix 时的降级 */
+    @supports not (background: color-mix(in srgb, red 50%, blue)) {
+      #console-heatmap .chm-lv1 { background: var(--anzhiyu-card-bg); }
+      #console-heatmap .chm-lv2 { background: var(--anzhiyu-card-bg); filter: brightness(.96); }
+      #console-heatmap .chm-lv3 { background: var(--anzhiyu-main); opacity: .7; }
+    }
+    #console-heatmap .chm-legend {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 4px;
+      margin-top: 10px;
+      font-size: 10px;
+      color: var(--anzhiyu-secondtext);
+    }
+    #console-heatmap .chm-legend-label { margin: 0 2px; }
+    #console-heatmap .chm-swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+    #console-heatmap .chm-empty {
+      padding: 24px 0;
+      text-align: center;
+      color: var(--anzhiyu-secondtext);
+      font-size: 12px;
+    }
+    /* 点击格子后详情铺满整张卡片：绝对覆盖层，不占文档流 ⇒ 卡片高度恒定、无布局跳动 */
+    #console-heatmap .chm-detail {
+      display: none;
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      padding: 14px 16px;
+      background: var(--card-bg);
+      border-radius: 10px;
+      font-size: 12px;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+    #console-heatmap .chm-detail.show {
+      display: flex;
+      flex-direction: column;
+      animation: chm-reveal .65s cubic-bezier(.22, .68, .3, 1) both;
+      will-change: clip-path;
+    }
+    /* 关闭淡出：display 保持 flex 直到动画结束，由 JS 清理 */
+    #console-heatmap .chm-detail.closing {
+      display: flex;
+      flex-direction: column;
+      animation: chm-fade-out .4s ease-in both;
+      pointer-events: none;
+    }
+    @keyframes chm-reveal {
+      from {
+        clip-path: circle(0px at var(--chm-ox, 50%) var(--chm-oy, 0%));
+        opacity: .35;
+      }
+      to {
+        clip-path: circle(var(--chm-r, 140%) at var(--chm-ox, 50%) var(--chm-oy, 0%));
+        opacity: 1;
+      }
+    }
+    @keyframes chm-fade-out {
+      from { opacity: 1; }
+      to   { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #console-heatmap .chm-detail.show,
+      #console-heatmap .chm-detail.closing { animation: none; }
+    }
+    #console-heatmap .chm-detail-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      margin-bottom: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--anzhiyu-card-border);
+    }
+    #console-heatmap .chm-detail-title b { color: var(--anzhiyu-main); }
+    #console-heatmap .chm-detail-close {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--anzhiyu-secondtext);
+      font-size: 18px;
+      line-height: 1;
+      padding: 0 2px;
+    }
+    #console-heatmap .chm-detail-close:hover { color: var(--anzhiyu-main); }
+    #console-heatmap .chm-detail-list {
+      list-style: none;
+      margin: 0 0 6px;
+      padding: 0;
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+    }
+    #console-heatmap .chm-detail-list li {
+      padding: 4px 2px;
+      border-bottom: 1px dashed var(--anzhiyu-card-border);
+      line-height: 1.4;
+    }
+    #console-heatmap .chm-detail-list li:last-child { border-bottom: none; }
+    #console-heatmap .chm-detail-list a {
+      color: var(--anzhiyu-fontcolor);
+      text-decoration: none;
+      display: block;
+    }
+    #console-heatmap .chm-detail-list a:hover { color: var(--anzhiyu-main); }
+    #console-heatmap .chm-detail-all {
+      display: block;
+      text-align: center;
+      color: var(--anzhiyu-main);
+      text-decoration: none;
+      padding-top: 6px;
+      font-size: 11px;
+    }
+    /* 标签云联动高亮 */
+    .card-tag-cloud a.chm-tag-active {
+      background: var(--anzhiyu-main) !important;
+      color: var(--anzhiyu-white) !important;
+      border-radius: 999px;
+      padding-left: 6px;
+      padding-right: 6px;
+    }
+    @media screen and (max-width: 768px) {
+      #console-heatmap { --chm-gap: 4px; }
+      #console-heatmap .chm-cell { min-height: 24px; }
+      #console-heatmap .chm-cell-num { font-size: 9px; }
+      #console-heatmap .chm-cell-dot { font-size: 8px; }
+      #console-heatmap .chm-year-label { flex-basis: 28px; font-size: 9px; }
+      #console-heatmap .chm-pill { padding: 2px 7px; font-size: 10px; }
+      #console-heatmap .chm-detail { padding: 10px 12px; }
+    }

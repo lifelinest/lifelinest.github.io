@@ -2,7 +2,7 @@
 
 script.
   window.addEventListener('load', () => {
-    // 表情 <img> 先压成 \u0001URL\u0002 占位符，渲染时再还原成内嵌小图标。
+    // 表情 img 标签先压成 \u0001URL\u0002 占位符，渲染时再还原成内嵌小图标。
     // 占位符整体算 1 个可见字符，截断时不会被切坏。
     const TL = '\u0001', TR = '\u0002'
     const splitVisual = (s) => {
@@ -28,7 +28,8 @@ script.
 
     const changeContent = (content) => {
       if (content === '') return content
-      content = content.replace(/<img[^>]*?src=["']([^"']+)["'][^>]*>/ig, (m, u) => TL + u + TR)
+      const IMG_RE = new RegExp('<' + 'img[^>]*?src=[\"\']([^\"\']+)[\"\'][^>]*>', 'ig')
+      content = content.replace(IMG_RE, (m, u) => TL + u + TR)
       content = content.replace(/<a[^>]+?href=["']?([^"']+)["']?[^>]*>([^<]+)<\/a>/gi, '[!{_p("aside.card_newest_comments.link")}]')
       content = content.replace(/<pre><code>.*?<\/pre>/gi, '[!{_p("aside.card_newest_comments.code")}]')
       content = content.replace(/<br\s*\/?>/gi, ' ')
@@ -117,14 +118,14 @@ script.
         const nick = truncateVisual(it.nick, 7)
         const titleText = plainText(it.content)
         const text = esc(truncateVisual(it.content, maxText))
-          .replace(/\u0001([^\u0002]+)\u0002/g, (m, u) => '<img class="danmaku-emoji" data-emoji="' + esc(u) + '" alt="[表情]" title="表情">')
+          .replace(/\u0001([^\u0002]+)\u0002/g, (m, u) => '<im' + 'g class="danmaku-emoji" data-emoji="' + esc(u) + '" alt="[表情]" title="表情">')
         const el = document.createElement('a')
         el.className = 'danmaku-item'
         el.href = it.url || '#'
         el.target = '_blank'
         el.rel = 'noopener noreferrer'
         el.title = nick + '：' + titleText
-        el.innerHTML = '<img class="danmaku-avatar" data-avatar="' + esc(it.avatar) + '" alt="" referrerpolicy="no-referrer">' +
+        el.innerHTML = '<im' + 'g class="danmaku-avatar" data-avatar="' + esc(it.avatar) + '" alt="" referrerpolicy="no-referrer">' +
           '<span class="danmaku-nick">' + esc(nick) + '</span>' +
           '<span class="danmaku-sep">：</span>' +
           '<span class="danmaku-text">' + text + '</span>'

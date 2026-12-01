@@ -1,24 +1,16 @@
 // 足迹地图页面 —— 迹遇主题（按用户图片还原）
-// 结构：地图【上方】独立「迹遇」卡片（单独圆角框，不占地图框）
-//       + 地图【下方】真实高德地图（独立卡片，保持原样）
+// 结构：顶部主题横幅 + 高德地图（独立卡片，保持原样）
 // 浅/暗主题联动：迹遇卡片背景、地图底图均跟随站点主题切换
 link(rel='stylesheet', href='/css/footprintmap.css?v=20260908i')
 
+//- 顶部横幅：复用装备页/相册页同款卡片（同大小同背景），文案按足迹主题
+.author-content.author-content-item.fcirclePage.single(style="background: url(/images/stellar-album-banner.jpg) left 37% / cover no-repeat !important;")
+  .card-content
+    .author-content-item-tips 迹遇
+    span.author-content-item-title 走过的每一步都算数
+    .content-bottom
+      .tips 跟 Lifeline 一起把走过的路，都标在地图上
 #footprint-map-page
-  // ========== 独立「迹遇」卡片（地图上方，单独框，仅文字 + 背景）==========
-  .fp-jiyu-card
-    section.fp-jiyu-hero(aria-label='迹遇')
-      // 内容层：仅标题、歌词、落款（去除地图线稿/弧线/星光等杂乱装饰）
-      .fp-jiyu-content
-        h1.fp-jiyu-title(aria-label='迹遇')
-          span 迹
-          span 遇
-        p.fp-jiyu-lyric
-          | 总有些惊奇的际遇，
-          br
-          | 比方说当我遇见你，
-        span.fp-jiyu-song ——《小宇》
-
   // ========== 地图框（独立卡片，保持原样）==========
   #footprint-map-container
     // 地图区：占满框内高度

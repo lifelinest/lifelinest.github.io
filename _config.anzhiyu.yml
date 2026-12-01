@@ -12,7 +12,7 @@ menu:
   我的:
     音乐馆: /music/ || anzhiyu-icon-music
     追番页: /bangumis/ || anzhiyu-icon-bilibili
-    相册集: /album/ || anzhiyu-icon-images
+    星辰相册: /album/ || anzhiyu-icon-images
     足迹: /FootprintMap/ || anzhiyu-icon-location-dot
 
   关于:
@@ -1524,6 +1524,7 @@ inject:
     # 自定义js
     # - <script src="/js/xxx"></script>
     - <script defer pjax src="/js/custom.js"></script>
+    - <script defer pjax src="/js/console-heatmap.js?v=20261201b"></script>
     # 头像：中国法定节假日自动切换国旗版（严格法定节假日口径，永久自动生效）
     - <script defer pjax src="/js/avatar-holiday.js?v=20260909"></script>
     # Live2D 看板娘大模型对话逻辑（点击看板娘唤起，安全版经 Cloudflare Worker + lifeline.cc.cd 域名代理）
