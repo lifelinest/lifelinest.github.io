@@ -13,7 +13,7 @@
       - 团队小组发动机 🧱
       - 壮汉人狠话不多 💢
   name: 孟凡宇
-  description: 是一名 前端开发者、学生、摄影爱好者
+  description: 是一名 独立站流量操盘手、Google SEO & Ads 投放、WordPress 插件开发者
   aboutsiteTips:
     tips: 追求
     title1: 源于
@@ -23,7 +23,7 @@
       - 生活
       - 程序
       - 体验
-  helloAbout: Hello World!
+  helloAbout: Lifeline
   skillsTips:
     tips: 技能
     title: 开启创造力
@@ -76,12 +76,27 @@
     - name: Apifox
       color: "#e65164"
       icon: https://bu.dusays.com/2022/11/19/6378d6458c6b6.png
+    - name: Google SEO
+      color: "#4285F4"
+      icon: https://cdnjs.cloudflare.com/ajax/libs/simple-icons/13.21.0/google.svg
+    - name: Google Ads
+      color: "#C77B00"
+      icon: https://cdnjs.cloudflare.com/ajax/libs/simple-icons/13.21.0/googleads.svg
+    - name: WordPress
+      color: "#21759B"
+      icon: https://cdnjs.cloudflare.com/ajax/libs/simple-icons/13.21.0/wordpress.svg
+    - name: PHP
+      color: "#777BB4"
+      icon: https://cdnjs.cloudflare.com/ajax/libs/simple-icons/13.21.0/php.svg
+    - name: Hexo 静态站
+      color: "#0E833A"
+      icon: https://cdnjs.cloudflare.com/ajax/libs/simple-icons/13.21.0/hexo.svg
+    - name: Chrome 插件开发
+      color: "#4285F4"
+      icon: https://cdnjs.cloudflare.com/ajax/libs/simple-icons/13.21.0/googlechrome.svg
   careers:
     tips: 生涯
     title: 真正的大师永远怀着一颗学徒的心
-    list:
-      - desc: EDU,大数据专业
-        color: "#357ef5"
     video: /mp4/career-bg.mp4
   statistic:
     link: /archives
@@ -96,24 +111,28 @@
     selfInfoTips1: 生于
     selfInfoContentYear: 2002
     selfInfoTips2: 新乡职业技术学院
-    selfInfoContent2: 大数据技术
+    selfInfoContent2: 计算机
     selfInfoTips3: 现在职业
     selfInfoContent3: 网站运营🌏
   personalities:
     author_name: 建筑师
     personality_type: INTJ-A型
-    personality_bg: /images/性格背景.jpg
+    personality_bg: https://cloudflare-img-bzb.pages.dev/file/%E7%B3%BB%E7%BB%9F/MBTI/1788956382957_MBTI.png
     photo_url: https://p5.itc.cn/q_70/images03/20220120/90ced7dba4b7405f862b555a566d5a96.png
-    personality_img: /images/INTJ.png
+    personality_img: https://cloudflare-img-bzb.pages.dev/file/%E7%B3%BB%E7%BB%9F/MBTI/1789957962347_INTJ.png
     name_url: https://www.16personalities.com/ch/intj-%E4%BA%BA%E6%A0%BC
+  henan:
+    henan_tips: 卫辉 · 河南
+    henan_title: 行走河南·读懂中国
+    henan_link: https://weihui-8zf2pkkwdh0.qoder.zone/
   maxim:
     maxim_tips: 座右铭
-    maxim_top: 若世有神明，
-    maxim_bottom: 亦会胜它半子。
+    maxim_top: 经世致用，
+    maxim_bottom: 自强不息。
   buff:
     buff_tips: 特长
-    buff_top: 喜欢记录生活的 小刺团
-    buff_bottom: 今日心情指数 MAX
+    buff_top: 独立站流量操盘
+    buff_bottom: SEO · Ads · 插件开发
   game:
     game_tips: 爱好游戏
     game_title: 都市天际线2

@@ -18,51 +18,51 @@
   link_list:
     - name: 博客圈
       link: https://www.boyouquan.com/home
-      avatar: https://www.boyouquan.com/assets/images/sites/logo/logo-small.svg
+      avatar: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182775171_boyouquan-avatar.webp
       descr: 博友圈是博客人的专属朋友圈。我们的愿景是：将一个个散落在各处的孤岛连接成一片广袤无垠的新大陆！
-      siteshot: https://bu.dusays.com/2025/10/27/68ff6222c1c3a.webp
+      siteshot: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182785135_boyouquan-siteshot.webp
       color: vip
       tag: 技术
     - name: 开往
       link: https://www.travellings.cn/
-      avatar: https://bu.dusays.com/2025/10/27/68ff7361ef64c.png
+      avatar: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182795585_travellings-avatar.webp
       descr: 让传统友链“活跃”，让网页相互接力，让流量相互流动，让网络开放起来。
-      siteshot: https://bu.dusays.com/2025/10/27/68ff622cd9e7f.webp
+      siteshot: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182797753_travellings-siteshot.webp
       color: vip
       tag: 技术
     - name: 博客中心
       link: https://bokehub.com/home
-      avatar: https://bokehub.com/assets/images/sites/logo/logo-small.png
+      avatar: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182753563_bokehub-avatar.webp
       descr: 每一个博客，都是一个独特的世界。我们不只是世界的中心，更是思想的回声谷。在这里，让每一次深度阅读都充满惊喜。
-      siteshot: https://bu.dusays.com/2025/10/27/68ff6236995d0.webp
+      siteshot: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182760183_bokehub-siteshot.webp
       color: vip
       tag: 技术
     - name: 博客我们
       link: https://blogwe.com/
-      avatar: https://blogwe.com/img/logo200.png
+      avatar: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182730802_blogwe-avatar.webp
       descr: 博客路上不止你一个人，还有我们。2025，致敬还在写博客的我们！
-      siteshot: https://cloudflare-img-bzb.pages.dev/file/posts/legacy/1789890901323_o22.webp
+      siteshot: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182741334_blogwe-siteshot.webp
       color: vip
       tag: 技术
     - name: 笔墨迹
       link: https://blogscn.fun/
-      avatar: https://photo.xiangming.site/img/blogscn_icon.png
+      avatar: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182706994_blogscn-avatar.webp
       descr: 致敬还在写博客的我们
-      siteshot: https://bu.dusays.com/2025/10/27/68ff798a25bc0.webp
+      siteshot: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182717492_blogscn-siteshot.webp
       color: vip
       tag: 技术
     - name: BlogsClub
       link: https://www.blogsclub.org/
-      avatar: https://bu.dusays.com/2025/10/27/68ff7ad5baa81.png
+      avatar: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182674311_blogsclub-avatar.webp
       descr: 个人博客俱乐部
-      siteshot: https://bu.dusays.com/2025/10/27/68ff79947974c.webp
+      siteshot: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182691530_blogsclub-siteshot.webp
       color: vip
       tag: 技术
     - name: 十年之约
       link: https://www.foreverblog.cn/
-      avatar: https://bu.dusays.com/2025/11/03/6908b026cbc6e.png
+      avatar: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182787525_foreverblog-avatar.webp
       descr: 一个人的寂寞，一群人的狂欢。
-      siteshot: https://bu.dusays.com/2025/11/03/6908b0107e95d.webp
+      siteshot: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796182788641_foreverblog-siteshot.webp
       color: vip
       tag: 技术
 
@@ -217,6 +217,12 @@
       avatar: https://blog.emohe.cn/favicon.ico
       descr: 记录折腾日常和技术分享
       recommend: true
+    - name: KRISTY
+      link: https://e3ab7b95390a4b0bb5a6dfb1ef19cd20.gz1.agentos-app.net/kristy-site/index.html#contact
+      avatar: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796192397462_kristy-avatar.webp
+      descr: 12年汽车行业 × 媒介变现穿越者，正在用 AI 重做一遍新趋势
+      siteshot: https://cloudflare-img-bzb.pages.dev/file/系统/友链/1796192420292_kristy-siteshot.webp
+      recommend: true
 
 
 - class_name: "⚠️ 疑似失效（待复核）"
@@ -235,12 +241,6 @@
       avatar: https://doc.ziyis.cn/avatar.jpg
       descr: 让美好持续发生.
       siteshot: 
-      recommend: true
-    - name: 未央の童话镇
-      link: https://forever97.top
-      avatar: https://forever97-picture-bed.oss-cn-hangzhou.aliyuncs.com/img/avatar.png
-      descr: 在人海里梦游
-      siteshot: https://cdn.jsdelivr.net/gh/Akilarlxh/ScreenShot@gh-pages/forever97.top.jpg
       recommend: true
     - name: 安小歪
       link: https://blog.anxy.top/
