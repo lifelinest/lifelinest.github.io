@@ -1294,5 +1294,23 @@
     "post": "https://mfy-lifeline.com/posts/4f8c2a19/",
     "date": "2026-11-30T10:00:00.000Z",
     "lines": 10
+  },
+  "c7d3a90e": {
+    "bytes": 1189484,
+    "duration": 148.7,
+    "url": "https://mfy-lifeline.com/audio/podcast/c7d3a90e.mp3",
+    "title": "AI搜索怎么被引用？Google官方给了五条建议",
+    "post": "https://mfy-lifeline.com/posts/c7d3a90e/",
+    "date": "2026-12-04T10:00:00.000Z",
+    "lines": 10
+  },
+  "3e7a91c5": {
+    "bytes": 1314092,
+    "duration": 164.2,
+    "url": "https://mfy-lifeline.com/audio/podcast/3e7a91c5.mp3",
+    "title": "搜索意图和购买阶段的区别？",
+    "post": "https://mfy-lifeline.com/posts/3e7a91c5/",
+    "date": "2026-12-07T10:00:00.000Z",
+    "lines": 10
   }
 }

@@ -23,7 +23,7 @@ const hasFlag = (k) => args.includes(k);
 const getArg = (k, d = null) => { const i = args.indexOf(k); return i >= 0 ? (args[i + 1] ?? true) : d; };
 
 const CDP_BASE = getArg('--cdp', 'http://127.0.0.1:9222');
-const APP_URL = 'http://127.0.0.1:3100/editor';
+const APP_URL = getArg('--url', 'http://127.0.0.1:3200/editor');
 const POSTS_DIR = 'D:/1/1/Blog/source/_posts';
 const OUT_DIR = getArg('--out', 'D:/1/1/.tmp/cover-out');
 const LOG_FILE = getArg('--log', 'D:/1/1/.tmp/cover-gen.log');
@@ -95,8 +95,15 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // ───────────────────────── CDP ─────────────────────────
 async function connect() {
   const list = await (await fetch(CDP_BASE + '/json/list')).json();
-  const page = list.find((t) => t.type === 'page' && t.webSocketDebuggerUrl);
-  if (!page) throw new Error('未找到可调试 page target');
+  // 库里第一个 page 往往是扩展页(chrome-extension://) 或 edge:// 页，
+  // 拿它当画布去 Page.navigate 会失败 → 永远等不到 .cover-blog → no-el。
+  const usable = (t) => t.type === 'page' && t.webSocketDebuggerUrl
+    && !/^chrome-extension:\/\//.test(t.url)
+    && !/^edge:\/\//.test(t.url)
+    && !/^devtools:\/\//.test(t.url);
+  const page = list.find((t) => usable(t) && /^(about:blank|http:\/\/127\.0\.0\.1:3100)/.test(t.url))
+    || list.find(usable);
+  if (!page) throw new Error('未找到可调试 page target（请确保无头浏览器以 about:blank 启动）');
   log(`CDP 已连接：${page.url}`);
   const ws = new WebSocket(page.webSocketDebuggerUrl);
   let idc = 0;
@@ -208,12 +215,17 @@ async function main() {
         el.dataset.rawtitle = raw;
         el.textContent = raw;
         const lh = parseFloat(getComputedStyle(el).lineHeight) || 34;
-        if (Math.round(el.scrollHeight / lh) <= 1) return 'one-line';
+        // 单行不代表就没事：字数多且页面不自动换行时会直接溢出边界被裁切
+        const overflowing = el.scrollWidth > el.clientWidth + 2;
+        if (Math.round(el.scrollHeight / lh) <= 1 && !overflowing) return 'one-line';
         const wOf = (ch) => { const c = ch.codePointAt(0); if (ch === ' ') return 0.30; return c < 0x2E80 ? 0.52 : 1.0; };
         const cs = [...raw];
         const total = cs.reduce((s, c) => s + wOf(c), 0);
         let acc = 0, idx = -1;
         for (let i = 0; i < cs.length; i++) { acc += wOf(cs[i]); if (acc >= total / 2) { idx = i + 1; break; } }
+        // 行首禁则：中文标点不能落在行首（如“：”“，”“。”），碰到就拿到上一行末尾
+        const NO_LINE_START = '，。、：；！？）》】”’…·';
+        if (idx > 0 && idx < cs.length && NO_LINE_START.indexOf(cs[idx]) !== -1) idx++;
         while (idx > 1 && (cs[idx - 1] === ' ' || cs[idx] === ' ')) { if (cs[idx - 1] === ' ') idx--; else break; }
         if (idx <= 0 || idx >= cs.length) return 'skip';
         const a = cs.slice(0, idx).join('').replace(/\\s+\$/, '');
