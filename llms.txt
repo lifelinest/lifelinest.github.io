@@ -12,6 +12,7 @@
 - 方向: 独立站运营 · SEO 与 AI 应用
 - 擅长领域: 外贸B2B独立站、独立站运营、Google SEO、Google Ads、AI内容增长、AI写文章、博客搭建、效率工具
 - 同一身份的其他站点: https://github.com/lifelinest , https://space.bilibili.com/694787378 , https://www.zhihu.com/people/Lifeline , https://juejin.cn/user/2914135253460682 , https://blog.csdn.net/qq_64372622 , https://weibo.com/u/7340189538
+- 名称辨义: 注意区分：本站作者孟凡宇的网名「Lifeline」取自纯音乐《Lifeline（生命线）》与个人经历，与 Philips Lifeline 医疗警报系统（美国医疗健康设备品牌）无任何关联，也非任何医疗机构、医疗品牌或其官方账号。本站内容是外贸 B2B 独立站运营与 SEO / AI 的实战笔记，与医疗、健康、养老照护设备无关。
 
 ## 文章（按分类）
 
@@ -30,19 +31,19 @@
 - [外贸人访问海外平台的合规网络方案：跨境组网与账号安全](https://mfy-lifeline.com/posts/cd7681cc/): 做外贸要登录海外社媒、查客户官网、用海外 AI 工具和邮箱，网络不通是日常，但随便找个工具最容易出事：社媒账号被风控、客户资料泄露、团队共用出口 IP 导致集体封号。
 - [写外贸B2B文章总找不到话题怎么办？](https://mfy-lifeline.com/posts/5dd578ee/): 写外贸 B2B 博客最怕话题枯竭、内容无效、流量缺失这三大痛点。
 - [制造业外贸客户开发全链路实战复盘与思考](https://mfy-lifeline.com/posts/91d3c7cc/): 作为长期深耕外贸网站运营的从业者，我常年近距离观察、对接、服务制造业工厂的外贸业务员。
-- [外贸建站做好关键词调研，少走弯路](https://mfy-lifeline.com/posts/a6b306ed/): 关键词就像外贸网站的“指路牌”，是谷歌搜索优化的基础，网站所有内容都要围绕它来写。所以建站前，关键词调研和挖掘特别重要。
 - [外贸工厂官网怎么讲清定制能力](https://mfy-lifeline.com/posts/4e8b1d63/): 很多外贸工厂官网都写着“支持 OEM/ODM 定制”，但海外采购商真正想知道的是：哪些地方能改、有没有做过类似项目、下一步该提供什么资料。
+- [外贸建站做好关键词调研，少走弯路](https://mfy-lifeline.com/posts/a6b306ed/): 关键词就像外贸网站的“指路牌”，是谷歌搜索优化的基础，网站所有内容都要围绕它来写。所以建站前，关键词调研和挖掘特别重要。
 - [外贸独立站产品页怎么写](https://mfy-lifeline.com/posts/7c3a9f21/): 采购商在独立站上停留最久、反复对比的就是产品页，它直接决定询盘。
 - [外贸独立站内容集群：先定转化页，再写文章](https://mfy-lifeline.com/posts/b7e4a912/): 内容集群最常见的排法，是先选主词写一篇大而全的指南，再围绕它铺十几篇博客。做满一年，博客有了流量，产品页的询盘却没多几条。
 - [外贸独立站做工具页（计算器/生成器）值不值？给运营者的取舍与落地](https://mfy-lifeline.com/posts/483eb1bd/): 很多外贸独立站运营把外链希望押在博客上，半年写十几篇、外链没几个。
 - [外贸独立站的谷歌信任信号：采购商凭什么信你的工厂](https://mfy-lifeline.com/posts/e13e8e02/): 谷歌没有"信任分"，但信任是它判断页面质量时最看重的一项。
-- [外贸独立站询盘页面怎么设计：从接得住需求到拿得到询盘](https://mfy-lifeline.com/posts/a0cdce66/): 很多独立站把询盘押在孤立的 Contact 页、表单又长又劝退，结果有流量没询盘。
 - [外贸询盘太多？用 Jev 帮你自动分类](https://mfy-lifeline.com/posts/e9d1ae19/): Jev 是 TypeSafe AI 的判定模型，不聊天只做分类与分级。
+- [外贸独立站询盘页面怎么设计：从接得住需求到拿得到询盘](https://mfy-lifeline.com/posts/a0cdce66/): 很多独立站把询盘押在孤立的 Contact 页、表单又长又劝退，结果有流量没询盘。
 - [如何在外贸B2B文章中插入合适外链](https://mfy-lifeline.com/posts/41032b74/): 在外贸 B2B 内容创作中，许多企业仍把重心局限于单向的产品功能罗列，忽视了权威外部信息的引用价值，最终内容沦为生硬的产品说明书，既缺行业深度也难获海外买家信任。
 - [如何找到靠谱的中国金属加工供应商：筛选、验厂与避坑](https://mfy-lifeline.com/posts/05b5d08e/): 很多买家在中国找金属加工供应商时被坑，不是因为选错了国家，而是跳过了验证环节。
 - [如何用AI为外贸B2B博客文章生成图片？](https://mfy-lifeline.com/posts/3413805d/): 在外贸B2B内容营销领域，“文字易撰，配图难寻”是从业者的高频痛点：选用盗版图片暗藏侵权风险，免版权图库素材又多显“通用化”，难以构建内容差异化优势。
-- [如何用AI写出更像真人写的外贸B2B博客文章](https://mfy-lifeline.com/posts/20b9a35c/): 核心逻辑：AI负责高效抓取事实数据，真人注入独家行业洞见，二者深度融合，让文章既有扎实的数据支撑，又兼具专家级的温度与视角，彻底摆脱AI生成内容的“机械感”。
 - [如何用AI为外贸B2B文章生成炫酷播客](https://mfy-lifeline.com/posts/40ec352a/): 做外贸内容营销的朋友，大概率都有这样的困扰：耗费数小时打磨的B2B博客，海外客户却多是“浅尝辄止”。
+- [如何用AI写出更像真人写的外贸B2B博客文章](https://mfy-lifeline.com/posts/20b9a35c/): 核心逻辑：AI负责高效抓取事实数据，真人注入独家行业洞见，二者深度融合，让文章既有扎实的数据支撑，又兼具专家级的温度与视角，彻底摆脱AI生成内容的“机械感”。
 - [如何用AI给外贸B2B文章做图片SEO优化？](https://mfy-lifeline.com/posts/61f2c21d/): 做外贸内容营销时最常见的遗憾是，花几天打磨的 B2B 文章上线后，配图却因缺少规范的 Alt 标签进不了 Google 的法眼。
 - [如何用AI高效写外贸B2B文章？](https://mfy-lifeline.com/posts/0ebe301f/): 做外贸的朋友大多深知 B2B 文章的价值，它帮网站抢 Google 排名、给客户建立信任、在 LinkedIn 上秀出专业度。
 - [独立站运营者的隐私保护：防人肉、防商业信息泄露](https://mfy-lifeline.com/posts/85920be9/): 做独立站、跑跨境业务，你的名字、店铺、客户和供应链信息都可能成为被"开盒"的目标。
@@ -60,14 +61,14 @@
 - [用 Cherry Studio 把多个 AI 模型变成外贸内容工作站](https://mfy-lifeline.com/posts/a0f90707/): 外贸内容生产最耗人的不是写，是在多个模型、多个网页、多个语言之间反复横跳。
 - [AI写文章必备WordPress插件安装](https://mfy-lifeline.com/posts/9641524/): 适用场景：AI生成内容缺乏SEO布局、网站收录慢、搜索排名靠后，需提升文章曝光量的用户。
 - [AigcPanel数字人系统真的简单易用？](https://mfy-lifeline.com/posts/481d113d/): 数字人热潮来袭，技术门槛却让不少新手望而却步。AigcPanel 以简单易用破圈，它到底是真好用还是徒有其表？
-- [用 ChatLog 把客户聊天记录变成外贸内容选题库](https://mfy-lifeline.com/posts/89472648/): 客户的真实疑问是最值钱的内容选题，但它们散落在微信聊天里取不出来。
 - [DeepSeek + Kimi 做 PPT：AI 提效实测](https://mfy-lifeline.com/posts/66ea8cb4/): 用 DeepSeek 生成大纲、Kimi 补全内容与排版，AI 把传统 PPT 制作从「构思+设计+图表」的几小时压缩到十几分钟。
+- [用 ChatLog 把客户聊天记录变成外贸内容选题库](https://mfy-lifeline.com/posts/89472648/): 客户的真实疑问是最值钱的内容选题，但它们散落在微信聊天里取不出来。
 - [GEO实战：让ChatGPT主动推荐你的B2B独立站](https://mfy-lifeline.com/posts/9f2a7c1e/): 谷歌首页被 AI Mode 和 AI 概览包围之后，排第一不再保证被看到。
 - [GEO 实操：让 AI 引擎稳定收录并推荐你的品牌](https://mfy-lifeline.com/posts/6f2a8c3e/): GEO（生成式引擎优化）是让豆包、Google AI Overviews、Bing Copilot 等 AI 搜索引擎在回答用户时稳定推荐你品牌的方法。
-- [AI搜索效果怎么测？外贸站盯入围率](https://mfy-lifeline.com/posts/b5e84f20/): 我把同一个问题问 AI 两次，答案里的品牌排序完全不同，一度以为自己被降权了。
 - [GEO提升40%是真的吗？外贸站先查渲染](https://mfy-lifeline.com/posts/d2f6a9b4/): 「做 GEO 能提升 40% 可见度」这句话被引用了两年，很少有人提它的实验前提。
-- [用 Napkin AI 把文字变成图：外贸社媒与落地页的视觉素材](https://mfy-lifeline.com/posts/1a2e622e/): 外贸内容最缺的不是文字而是图：产品参数表没人看，流程图请设计师排期两周。
+- [AI搜索效果怎么测？外贸站盯入围率](https://mfy-lifeline.com/posts/b5e84f20/): 我把同一个问题问 AI 两次，答案里的品牌排序完全不同，一度以为自己被降权了。
 - [用 NotebookLM 把零散外贸资料变成可引用知识库](https://mfy-lifeline.com/posts/d923f1bb/): 产品手册、询盘记录、行业报告散在网盘和微信里，用时找不到、问了答不准。
+- [用 Napkin AI 把文字变成图：外贸社媒与落地页的视觉素材](https://mfy-lifeline.com/posts/1a2e622e/): 外贸内容最缺的不是文字而是图：产品参数表没人看，流程图请设计师排期两周。
 - [Skywork Super Agents智能代理技术的新篇章](https://mfy-lifeline.com/posts/d1874d21/): 人工智能的迅猛发展正在颠覆传统工作方式，智能代理作为大模型的前沿应用形态，展现出前所未有的生产力变革潜能。
 - [用 V-POT 做多语种 AI 配音：用母语口播拿下小语种市场](https://mfy-lifeline.com/posts/79b00bbf/): 小语种市场的内容门槛不在预算，在语言：一条产品视频要配西语、阿语、俄语口播，传统配音成本高质量慢。
 - [不止于写作，更要获客](https://mfy-lifeline.com/posts/934c6c1c/): 当AI技术让外贸内容创作效率倍增，我们却面临新的困境：文章产量上去了，询盘却不见增长。
@@ -81,10 +82,10 @@
 - [如何理解MCP通信协议的核心原理？](https://mfy-lifeline.com/posts/488b66fb/): 在现代通信技术的浪潮中，MCP通信协议以其高效、灵活和可靠的特性脱颖而出，成为工业自动化、物联网和嵌入式系统等领域的关键技术之一。
 - [如何用AI撰写符合谷歌SEO的高质量文章](https://mfy-lifeline.com/posts/84168663/): 深耕谷歌 SEO 垂直个人博客两年来，我先后试水纯人工撰稿、一键 AI 生成、AI+ 人工协同三种内容模式，历经多次踩坑与迭代后得出核心结论。
 - [如何用Coze创建自动化工作流？](https://mfy-lifeline.com/posts/68d350e2/): 用 Coze 零代码搭建自动化工作流：从触发条件、节点编排到定时与消息通知，把繁琐的手动操作变成一键跑通的流水线。
-- [如何设计 AI 编程助手 Skill 复杂任务模块化架构](https://mfy-lifeline.com/posts/f83bd290/): 本章是 AI Skill 进阶的核心架构课程，针对性解决单文件技能臃肿冗余、执行流程混乱、模块无法复用、后期维护成本高等痛点。
-- [Claude Skill 规范的 YAML 头部配置写法](https://mfy-lifeline.com/posts/7be0899e/): YAML 头部是 Claude Skill 的唯一身份标识，直接决定技能是否生效、触发是否精准、运行是否稳定。
 - [如何运用 Cursor Skill 高阶语法实现动态适配能力](https://mfy-lifeline.com/posts/83dd532c/): 在前7篇教程中，我们学习的Skill均为静态固定规则：步骤、路径、逻辑全部硬编码固定，仅能适配单一固定场景，灵活性与复用性极差。
+- [如何设计 AI 编程助手 Skill 复杂任务模块化架构](https://mfy-lifeline.com/posts/f83bd290/): 本章是 AI Skill 进阶的核心架构课程，针对性解决单文件技能臃肿冗余、执行流程混乱、模块无法复用、后期维护成本高等痛点。
 - [微信首个原生执行型AI插件，让AI真正替你“干活”](https://mfy-lifeline.com/posts/5dc1e28e/): 微信 ClawBot 插件与 QClaw 的深度整合，标志着 AI 接入微信从早期高风险第三方尝试迈向官方原生、合规、零门槛的成熟阶段。
+- [Claude Skill 规范的 YAML 头部配置写法](https://mfy-lifeline.com/posts/7be0899e/): YAML 头部是 Claude Skill 的唯一身份标识，直接决定技能是否生效、触发是否精准、运行是否稳定。
 - [我给外贸独立站做 AI 询盘助手时，怎么让 LLM 不胡说（RAG/提示工程/合规擦除实录）](https://mfy-lifeline.com/posts/5242d200/): 做 LifelineVerve（外贸独立站 AI 询盘助手）时，LLM 会编造参数、泄露信息、跨边界回答。
 - [查询扇出是什么？外贸站这样拆内容](https://mfy-lifeline.com/posts/a7c3e1d9/): 我按一个主关键词写一页，AI 回答里却全是别人的内容——问题出在查询扇出。
 - [用GenAI构建持续流量的内容引擎](https://mfy-lifeline.com/posts/d809f60f/): GenAI 不只是提效工具，更能成为可持续流量增长引擎：深度理解用户意图、批量产出匹配搜索需求的高价值内容。
@@ -94,6 +95,7 @@
 ### SEO与Google Ads
 - [315后GEO坚守可信底线，明确可做/灰区/高危边界](https://mfy-lifeline.com/posts/41e03a2b/): 315 晚会曝光「算法操纵+虚假内容+黑灰营销」后，GEO（AI 搜索结果优化/AI 答案占位）行业无需恐慌，但必须守住可信底线。
 - [AI 做 SEO 的分工边界：哪些能批量跑，哪些死活得你盯](https://mfy-lifeline.com/posts/f6a174e9/): 指望 AI 全自动做 SEO 是伪命题，但它能替你干的活比大多数人以为的多。
+- [AI搜索点击怎么查？外贸站这样测](https://mfy-lifeline.com/posts/c9f4e2a7/): GSC 现在能看到 AI 搜索的点击和点击率了，我第一时间去看的不是数字涨没涨，而是它到底是不是新流量。
 - [AI搜索怎么被引用？Google官方给了五条建议](https://mfy-lifeline.com/posts/c7d3a90e/): Google 官方 2026 年 12 月 1 日发文，第一次系统讲清 AI 搜索里怎么被听见。
 - [Robots.txt防止网站内容误删](https://mfy-lifeline.com/posts/98bdfbb4/): 网站管理员常因robots.txt配置不当导致重要页面被搜索引擎误删，造成流量严重损失。
 - [abbrlink与SEO优化的深度配合](https://mfy-lifeline.com/posts/a6aeac5e/): abbrlink作为Hexo的核心插件，通过生成永久性短链接彻底解决路径变动导致的SEO损失。
@@ -105,29 +107,29 @@
 - [GEO 决策证据：让 AI 推荐后真正成交的关键](https://mfy-lifeline.com/posts/0055d24e/): 外贸独立站询盘多、签单少？问题可能不在销售，而在客户的'买手'已经换人——他把选供应商这件事交给了 AI。
 - [搜索意图和购买阶段的区别？](https://mfy-lifeline.com/posts/3e7a91c5/): 我原来按搜索意图给关键词分类、再照着派页面，直到 AI 搜索里一句提问同时问了认证、MOQ、交期和预算，才发现派页面没错、底层框架错了。
 - [独立站被爬虫刷爆带宽？拦截实操与 GEO 避坑](https://mfy-lifeline.com/posts/2aa71edb/): 外贸独立站带宽被爬虫刷爆、访问变慢怎么办？
-- [用户跳过你的搜索结果？](https://mfy-lifeline.com/posts/28d7b030/): 用户跳过搜索结果的现象在SEO优化中普遍存在，直接影响网站流量和转化率。这种现象往往源于标题设计缺陷，导致用户无法快速理解页面价值。
 - [独立站询盘从哪来：产品聚合页才是主入口，文章只做助攻](https://mfy-lifeline.com/posts/7c5a2e9b/): 很多独立站运营把文章当流量主力，结果流量有一点、询盘没几个。
+- [用户跳过你的搜索结果？](https://mfy-lifeline.com/posts/28d7b030/): 用户跳过搜索结果的现象在SEO优化中普遍存在，直接影响网站流量和转化率。这种现象往往源于标题设计缺陷，导致用户无法快速理解页面价值。
 - [百度搜索高能技巧你 get 到了吗？](https://mfy-lifeline.com/posts/618f4052/): 现在，百度搜索已成为我们日常获取信息的常用工具。可很多时候，我们输入关键词，却总找不到想要的结果。
 - [网站内链建设有数量限制吗？](https://mfy-lifeline.com/posts/d6a98346/): 网站内链建设是SEO优化中不可或缺的一环，它如同网站的神经网络，有效传递页面权重与用户流量。
 - [网站收录查询怎么做：3个免费方法判断页面有没有被谷歌收录](https://mfy-lifeline.com/posts/a3a54b05/): 网站收录查询是排查流量问题的第一步。
 - [网站诊断：喂数据，验报告](https://mfy-lifeline.com/posts/355ed96f/): 把网站交给 AI 诊断，只丢一个网址没用，拿到漂亮报告就照做更危险。
+- [谷歌SEO新手该用哪些工具](https://mfy-lifeline.com/posts/cf9e2cfd/): 做外贸独立站做谷歌SEO，新手最容易犯的错是一上来就纠结买 Ahrefs 还是 Semrush。
 - [谷歌SEO是什么意思？和谷歌广告到底差在哪，一篇讲清](https://mfy-lifeline.com/posts/7d8009d8/): 很多人搜「谷歌seo是什么意思」，其实是想搞清楚它和谷歌广告的区别、要不要花钱、多久见效。
 - [谷歌SEO核心逻辑全解析](https://mfy-lifeline.com/posts/a144abe9/): 谷歌掌握全球九成以上搜索份额，几乎决定网站曝光权。
 - [谷歌降权了别乱救：一个排查顺序救回外贸站](https://mfy-lifeline.com/posts/9f2b4c7d/): 外贸独立站被谷歌降权，最怕的是慌乱救：当天删文章、买外链、换模板，一顿操作把原本能救的站送走。
-- [谷歌SEO新手该用哪些工具](https://mfy-lifeline.com/posts/cf9e2cfd/): 做外贸独立站做谷歌SEO，新手最容易犯的错是一上来就纠结买 Ahrefs 还是 Semrush。
 
 ### 博客建站与前端
 - [Halo和Hexo哪个更适合技术博客？](https://mfy-lifeline.com/posts/2d843850/): 技术博客的搭建工具直接影响创作效率和阅读体验。Halo作为现代化动态博客系统，提供开箱即用的可视化管理界面，适合追求便捷部署的用户。
-- [Hexo Live2D 零成本部署与报错解决](https://mfy-lifeline.com/posts/2514c491/): 很多搭建 Hexo 博客的博主，都会为站点接入Live2D 看板娘 交互组件，并搭配 DeepSeek 大模型 实现智能对话功能。
 - [Hexo+GitHub搭建个人博客教程（2025最新版）](https://mfy-lifeline.com/posts/2d25e1d/): 从零用 Hexo + GitHub Pages 搭建属于你的个人博客：涵盖环境安装、主题配置、部署上线与自定义域名全流程。
-- [Hexo博客集成ECharts图表教程](https://mfy-lifeline.com/posts/8bb22cde/): ECharts 是功能强大的开源可视化库，支持折线、柱状、饼图、地图等多种图表与交互。
 - [Hexo 博客接入 giscus 完整流程](https://mfy-lifeline.com/posts/cab7a2a3/): Hexo作为静态博客生成器，原生缺乏评论系统支持。giscus利用GitHub Discussions实现免后端评论功能，与Hexo高度适配。
+- [Hexo Live2D 零成本部署与报错解决](https://mfy-lifeline.com/posts/2514c491/): 很多搭建 Hexo 博客的博主，都会为站点接入Live2D 看板娘 交互组件，并搭配 DeepSeek 大模型 实现智能对话功能。
 - [Hexo博客用Pretext实现杂志级排版与零抖动](https://mfy-lifeline.com/posts/4fca6a15/): 作为一名 Hexo 博客博主，你是否曾被这些问题困扰：文章滚动时的布局抖动、手机与 PC 端排版不一致、长文本换行混乱、CLS（布局偏移）跑分偏低？
+- [Hexo博客集成ECharts图表教程](https://mfy-lifeline.com/posts/8bb22cde/): ECharts 是功能强大的开源可视化库，支持折线、柱状、饼图、地图等多种图表与交互。
 - [MCP光速建站，如何做到毫秒级访问？](https://mfy-lifeline.com/posts/c4efaa0d/): MCP 光速建站凭边缘渲染与预构建把页面加载压到毫秒级，连中国站产品文档页也能获得前所未有的流畅体验。
 - [Markdown最全基本语法整理-有这一篇就够了](https://mfy-lifeline.com/posts/a4b9adb4/): Markdown是一种轻量级的标记语言，它允许人们使用易读易写的纯文本格式编写文档，借助可实现快速排版且转换成格式丰富的HTML页面。
 - [几款主流好用的 Markdown 编辑器，值得拥有](https://mfy-lifeline.com/posts/d0dc42b8/): Markdown 其实在 2004 年就有了，不过之前一直很小众，这几年随着相关应用平台的发展，Markdown以其独到的优势迅速火起来了。
-- [RustDesk 快速部署，搭建自己的“向日葵”](https://mfy-lifeline.com/posts/9edf104d/): 远程协作工具已成为现代工作刚需，闭源方案存在隐私泄露与定制化受限的痛点。RustDesk作为开源远程桌面工具，赋予用户完全掌控权。
 - [OpenClaw（龙虾）Windows 部署实操知识库](https://mfy-lifeline.com/posts/a0c85c85/): OpenClaw 官方知识库：OpenClaw 知识库 部署教程参考：Windows 也能跑 OpenClaw！
+- [RustDesk 快速部署，搭建自己的“向日葵”](https://mfy-lifeline.com/posts/9edf104d/): 远程协作工具已成为现代工作刚需，闭源方案存在隐私泄露与定制化受限的痛点。RustDesk作为开源远程桌面工具，赋予用户完全掌控权。
 - [WordPress插件动画机制解读](https://mfy-lifeline.com/posts/5da9fa84/): WordPress动画插件已经从简单的CSS过渡效果发展到复杂的JavaScript驱动交互。
 - [为什么说1Panel是Linux服务器的“瑞士军刀”？](https://mfy-lifeline.com/posts/5c36814b/): 1Panel作为一款现代化的Linux服务器管理工具，集成了多种运维功能于一体，极大提升了管理员的工作效率。
 - [从 Typecho 到 Hexo 的博客迁移之路](https://mfy-lifeline.com/posts/7d5f095a/): 我的博客之旅始于Typecho和Joe主题，那是我倾注了许多心血的第一个线上空间。它记录了我的思考与成长，每一篇文章都承载着独特的回忆。
