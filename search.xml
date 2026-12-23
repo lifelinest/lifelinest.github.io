@@ -4,6 +4,35 @@
   
     
     <entry>
+      <title>AI 回答里只提同行？用 Semrush 引用来源概览查缺口</title>
+      <link href="/posts/e7c3b5a2/"/>
+      <url>/posts/e7c3b5a2/</url>
+      
+        <content type="html"><![CDATA[<div id="postchat_postcontent"><p>AI 引用来源概览（Sources Overview）是 Semrush 在 2026 年 12 月上线的一块功能：输入域名，列出 AI 回答在相关问题里引用的网站和页面，按被引频次排序并给出趋势线。它解决的是「AI 到底在读谁、我在哪一层缺位」；不适合没有任何竞品参照的极窄市场，也不适合把引用量直接当 KPI 的站。判断标准是：能不能列出三个以上「提了竞品没提你」、而且你够得着的页面。</p><h2 id="一、我问了-AI-一句「找哪家厂」，回答里全是同行"><a href="#一、我问了-AI-一句「找哪家厂」，回答里全是同行" class="headerlink" title="一、我问了 AI 一句「找哪家厂」，回答里全是同行"></a>一、我问了 AI 一句「找哪家厂」，回答里全是同行</h2><p>我这段时间在给两个外贸站做内容，顺手拿客户会问的话去问 AI：「小批量定制件，北美市场，找哪家工厂靠谱？」</p><p>回答列了三四家，每家后面都带一句理由：有哪家认证、交期多久、有没有北美案例。句子里没有我的站。</p><p>我不死心，换了几种问法又问了几遍，注意到一个更细的差别：</p><p>有的回答脚注里引用了我站的页面，但正文从头到尾没提我品牌名；另一些回答提到了同行，引用来源里却没有同行的官网，而是行业评测站和论坛上的帖子。</p><p>两种「不被点名」不是一回事。一种是我进了来源、没进答案；另一种是答案里根本没出现我。哪个环节掉链子，处理方式完全不同。</p><p><img src="https://cloudflare-img-bzb.pages.dev/file/%E6%96%87%E7%AB%A0%E5%9B%BE/2026/12/e7c3b5a2/1798017674654_fig1.webp" alt="被引与提及"></p><blockquote><p>图1：同一句「找哪家工厂靠谱」，两种缺位：一种被引进了脚注却没进答案，一种答案里提了同行、来源里却没有你的站。</p></blockquote><p>也是这几天，Semrush 上线了一个功能，正好对着这件事：Sources Overview（AI 引用来源概览）。官方博客发自 2026 年 12 月 21 日，作者 Luke Harsel。</p><h2 id="二、被引用和被提及，是两笔账"><a href="#二、被引用和被提及，是两笔账" class="headerlink" title="二、被引用和被提及，是两笔账"></a>二、被引用和被提及，是两笔账</h2><h3 id="AI-可以引用你的页面，却不提你的品牌"><a href="#AI-可以引用你的页面，却不提你的品牌" class="headerlink" title="AI 可以引用你的页面，却不提你的品牌"></a>AI 可以引用你的页面，却不提你的品牌</h3><p>Semrush 在官方说明里写得很直接：AI 可能在回答里引用某个网站上的页面，却完全不提这个品牌；也可能提了品牌，却没引它的网站。所以引用（citation）和提及（mention）要分开追踪。</p><p>这句话解释了我上面看到的现象。引用是「AI 用了你当证据」，提及是「AI 把你当答案」。前者进脚注，后者进正文。</p><p>我两个月前写过一篇《AI 优先推大站？中小工厂被点名的三条窄路》，里面提到我站的 AIVO 诊断只有 57 分，瓶颈不在内容质量，而在零第三方信源——AI 在外面找不到第二条证据来交叉验证我。当时没有工具能把这句判断坐实，现在有了。</p><h3 id="引用池换得比排名快得多"><a href="#引用池换得比排名快得多" class="headerlink" title="引用池换得比排名快得多"></a>引用池换得比排名快得多</h3><p>在讲怎么查之前，先看一个数字，它决定你该怎么用这类工具。</p><p>Semrush 在 2025 年做过一次跨度很大的追踪：23 万条提示词、连续 13 周（2025 年 7 月 14 日到 10 月 12 日）、覆盖 ChatGPT 搜索、Google AI Mode 和 Perplexity 三个平台，分析了超过 1 亿条引用。</p><p>结果里最扎眼的是 ChatGPT 的引用偏好会在几周内剧变：</p><ul><li>Reddit 从 8 月初出现在近 60% 的回答里，掉到 9 月中旬的约 10%；</li><li>Wikipedia 从约 55% 掉到不到 20%；</li><li>同一时期，Wikipedia 在 Google AI Mode 的引用率约 3%，在 Perplexity 只有 0.8%，几乎没动；</li><li>LinkedIn 在 AI Mode 里的引用率长期接近 15%。</li></ul><p>同一个域名，在 A 平台是必备来源，在 B 平台几乎不存在，而且几周内还能翻转。这就是为什么 Semrush 自己建议：这类检查别做一次就完事，每季度重跑一次。</p><h2 id="三、Sources-Overview-怎么查：三步"><a href="#三、Sources-Overview-怎么查：三步" class="headerlink" title="三、Sources Overview 怎么查：三步"></a>三、Sources Overview 怎么查：三步</h2><p>先说清楚它和另一个容易混的功能的关系。Sources Overview 不用建项目、不用自己挑提示词，输入域名就出整个行业的来源结构；Prompt Tracking 里的 Sources 报告，才是盯你自己选定的那组提示词。摸底用前者，长期跟踪用后者。</p><h3 id="第一步：先看自己行业的来源结构"><a href="#第一步：先看自己行业的来源结构" class="headerlink" title="第一步：先看自己行业的来源结构"></a>第一步：先看自己行业的来源结构</h3><p>输入你的域名（也可以先输一个你认的同行），Semrush 会按你的细分领域拉一组提示词，收集这些问题下 AI 回答里被引用的域名和页面，按引用频次排序，每条带一根趋势线，看它的影响力在涨还是在跌。</p><p>页面顶部给三个数：分析了多少条提示词、有多少个不重复的页面被引用、你的品牌被提及了多少次。筛选条件可以按国家、AI 平台、月份收窄。</p><p>它举了两个行业的例子，我觉得比任何解释都直观：</p><table><thead><tr><th>行业</th><th>谁占着被引来源前排</th><th>对工厂的含义</th></tr></thead><tbody><tr><td>床垫零售</td><td>Sleep Foundation、NapLab、Mattress Nerd 这类评测站，和品牌官网、零售商并列</td><td>争取进第三方评测榜，和在自己站上写内容，两件事都要做</td></tr><tr><td>登山靴</td><td>OutdoorGearLab、RunRepeat 被引的提示词数，比 Merrell、KEEN 的官网还多</td><td>进实测装备评测和选购指南，是这行的主路径</td></tr></tbody></table><p>不同行业里「AI 在引用谁」的结构不一样：有的是第三方评测和零售商占大头，有的是品牌官网自己就在前排。先看清自己这行的结构，才知道力气往哪儿使。</p><p>我看完这两行例子的第一反应是：我站缺的正是第一列——行业里那批能被 AI 当第三方信源的页面，我一个都没进去。</p><h3 id="第二步：拿竞品做对标"><a href="#第二步：拿竞品做对标" class="headerlink" title="第二步：拿竞品做对标"></a>第二步：拿竞品做对标</h3><p>Sources Overview 最多可以并排对比 4 个竞品，Semrush 会按行业推荐，不合适的可以手动换掉。</p><p>官方举的项目管理软件例子很能说明问题：Asana 和 monday.com 的被引 URL 数是 2.2K 对 2K，差不多；但 Asana 被引的提示词数是 9K，monday.com 只有 4.8K。URL 数量一样，覆盖面差了一倍——多半是 Asana 被引的页面覆盖的话题更宽。</p><p>点开某个竞品域名旁边的箭头，能看到它被哪些提示词引用、在哪些回答里出现；表里有一列标注你的品牌在同一条回答里有没有被提及或被引用；还能按竞品域名筛选它单个页面的被引情况。排到最后，看它有没有回答你没回答的问题、有没有你缺的原始数据或案例。</p><p>这一步做完，把几个数记下来做基线：自己域名被引的 URL 数、被引提示词数、品牌被提及次数。截图或导出 CSV 都行，下一个季度要拿回来对比。</p><h3 id="第三步：筛出「提了竞品、没提你」的页面"><a href="#第三步：筛出「提了竞品、没提你」的页面" class="headerlink" title="第三步：筛出「提了竞品、没提你」的页面"></a>第三步：筛出「提了竞品、没提你」的页面</h3><p>这是整个工具里最值钱的一步。</p><p>切到页面（URL）视图，筛出那些「AI 回答提到了一个或多个竞品、但没提你」的页面，按被引提示词数排序，大致就能看到一批你够得着的站外目标。</p><p><img src="https://cloudflare-img-bzb.pages.dev/file/%E6%96%87%E7%AB%A0%E5%9B%BE/2026/12/e7c3b5a2/1798017690985_fig2.webp" alt="三个视图"></p><blockquote><p>图2：同一个 Sources Overview，域名看谁在来源池、页面找「提了竞品没提你」、提示词看回答怎么描述——三种问题各对一个视图。</p></blockquote><p>点开一个页面，能看到它被哪些问题引用、AI 回答是怎么描述竞品的。然后做两件事：</p><ul><li>页面里有没有你的产品？没有，就判断一下把它加进去会不会让读者更受益；</li><li>有的话，描述对不对？缺功能、用了旧信息，就去提出更新。</li></ul><p>Semrush 特别提醒了一句：某个筛选条件告诉你的是 AI 回答里出现了哪些品牌，不是来源页面本身写了什么品牌。所以别在工具里看完就下结论，得自己打开那个页面看。</p><h2 id="四、查出来的清单，先做哪一个"><a href="#四、查出来的清单，先做哪一个" class="headerlink" title="四、查出来的清单，先做哪一个"></a>四、查出来的清单，先做哪一个</h2><p>一个行业能筛出几十个被引页面，不可能都做。</p><p>AI 回答里引用来源，往往集中在几类地方：行业媒体和垂直博客的文章、第三方评测榜、论坛帖子、YouTube 视频、社交媒体上的帖子。不同来源的争取方式完全不一样——联系行业媒体编辑给一篇旧文补内容、投原创数据、提供专家评论，和去论坛参与讨论，是两套动作。</p><p>Semrush 给了四个判断优先级的问题：</p><ol><li>这个来源被引用了多少次，其中多少条回答没提你？</li><li>它被引的趋势是升还是降？</li><li>被引的那个页面自己拿到多少自然流量？</li><li>挣这次提及的难度，对比自己做一个竞争页面、视频或者去 UGC 平台露脸，哪个更难？</li></ol><p>它举的例子是：一篇被几十条相关提示词引用、有自然流量、而且已经列了好几个竞品的第三方榜单文——这是最值得开始联系的对象。反过来，如果竞品的引用大多来自你没回答过的问题上的科普内容，就该先投资自己站上的内容。</p><p><img src="https://cloudflare-img-bzb.pages.dev/file/%E6%96%87%E7%AB%A0%E5%9B%BE/2026/12/e7c3b5a2/1798017690911_fig3.webp" alt="查缺口三步"></p><blockquote><p>图3：先看来源结构，再比竞品，最后筛页面——顺序反了会把力气花在错的地方。</p></blockquote><p>我的做法是把它当一个新视角的「外链研究」：以前是找排名高但够不着的页面去争排名，现在是找 AI 已经在引用的页面，要么争取被列进去，要么自己写一个更完整的版本。那篇列了三个竞品、有评测内容的清单文，比我多花两个月写十篇没人引的博客管用。</p><p>至于为什么站外提及的权重比外链更高、小站具体该怎么被点名，我在<a href="/posts/c7a4e2b9/">AI 优先推大站？中小工厂被点名的三条窄路</a>里拆过数据，这里不重复。</p><h2 id="五、这套东西的边界"><a href="#五、这套东西的边界" class="headerlink" title="五、这套东西的边界"></a>五、这套东西的边界</h2><p>有几个地方要提前说清楚，不然查完很容易走偏。</p><p>**它用的是 Semrush 的提示词池，不等于你客户真实的问法。**工具会按你的细分领域生成一批提示词，覆盖的是这个行业在 AI 里的主流问题，跟你自己询盘邮件里那些具体说法未必对得上。它给的是结构判断，不是客户语言。</p><p>**没有竞品参照的极窄市场，对比表是空的。**如果你做的东西在一个全球只有几家的小品类里，Sources Overview 会告诉你「来源很少」，这本身有意义，但用不上「对比 4 个竞品」那一步。这时候改用 Prompt Tracking 里的 Sources 报告，盯自己选定的一组问题更合适。</p><p>**别把「被引 URL 数」当成 KPI 往上看。**Semrush 自己的说法是引用和提及要分开看。被引 URL 多，只说明 AI 读了你不少页面；回答里有没有你的名字是另一回事。引用池还会因为平台调整引用偏好而整体翻转——前面 Reddit、Wikipedia 的例子就是。</p><p>**它不回答「品牌被提了几次」这类问题。**想知道自己有没有被提到、被怎么描述，用品牌提及追踪（brand mention tracking）；Sources Overview 回答的是「AI 在哪个页面读到了关于这个行业和竞品的信息」。</p><h2 id="六、怎么验证这一步没白做"><a href="#六、怎么验证这一步没白做" class="headerlink" title="六、怎么验证这一步没白做"></a>六、怎么验证这一步没白做</h2><p>我用三个动作收尾，你可以直接抄：</p><ol><li><strong>存基线。</strong> 上面那几个数（被引 URL 数、被引提示词数、品牌被提及次数）导出一份，连查询条件一起记下——筛了哪个国家、哪个平台、哪个月。</li><li><strong>季度重跑一次。</strong> Semrush 的样本告诉我们，来源池在几周内就能大变，所以频率别太高也别太低：一个季度够看清趋势，又不至于被单周波动带偏。</li><li><strong>另配一套固定问法集。</strong> 工具看的是行业来源结构，你自己的效果还要用真实问法去测。我在<a href="/posts/b5e84f20/">AI 搜索效果怎么测？外贸站盯入围率</a>里写过：同一句话问两次，AI 返回的品牌列表几乎不可能一样，单次截图说明不了任何趋势；固定一组问题、多次采样、记出现频率，才是能用的口径。</li></ol><p>三个月后只看两个数：自己域名被引的 URL 数涨没涨，提到你品牌的那个回答多了几条。涨不动，就说明力气花在错的层——要么是内容还没写，要么是站外还没人愿意提你。</p><!-- 数据来源：Semrush《Find the top AI-cited sources in your industry with Semrush [New feature]》2026-12-21（Luke Harsel）；Semrush《The Most-Cited Domains in AI: A 3-Month Study》2025（23 万提示词 / 13 周 / 超 1 亿条引用）。 --></div>]]></content>
+      
+      
+      <categories>
+          
+          <category> SEO与Google Ads </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
+            
+            <tag> 知识总结 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>AI 优先推大站？中小工厂被点名的三条窄路</title>
       <link href="/posts/c7a4e2b9/"/>
       <url>/posts/c7a4e2b9/</url>
@@ -20,11 +49,11 @@
       
         <tags>
             
+            <tag> 避坑指南 </tag>
+            
             <tag> 行业观察 </tag>
             
             <tag> 知识总结 </tag>
-            
-            <tag> 避坑指南 </tag>
             
         </tags>
       
@@ -49,11 +78,11 @@
       
         <tags>
             
+            <tag> 避坑指南 </tag>
+            
             <tag> 行业观察 </tag>
             
             <tag> 知识总结 </tag>
-            
-            <tag> 避坑指南 </tag>
             
         </tags>
       
@@ -273,11 +302,11 @@
       
         <tags>
             
+            <tag> 避坑指南 </tag>
+            
             <tag> 行业观察 </tag>
             
             <tag> 知识总结 </tag>
-            
-            <tag> 避坑指南 </tag>
             
         </tags>
       
@@ -302,11 +331,11 @@
       
         <tags>
             
+            <tag> 避坑指南 </tag>
+            
             <tag> 行业观察 </tag>
             
             <tag> 知识总结 </tag>
-            
-            <tag> 避坑指南 </tag>
             
         </tags>
       
@@ -331,11 +360,11 @@
       
         <tags>
             
+            <tag> 避坑指南 </tag>
+            
             <tag> 行业观察 </tag>
             
             <tag> 知识总结 </tag>
-            
-            <tag> 避坑指南 </tag>
             
         </tags>
       
@@ -447,11 +476,11 @@
       
         <tags>
             
+            <tag> 避坑指南 </tag>
+            
             <tag> 行业观察 </tag>
             
             <tag> 知识总结 </tag>
-            
-            <tag> 避坑指南 </tag>
             
         </tags>
       
@@ -476,11 +505,11 @@
       
         <tags>
             
+            <tag> 避坑指南 </tag>
+            
             <tag> 行业观察 </tag>
             
             <tag> 知识总结 </tag>
-            
-            <tag> 避坑指南 </tag>
             
         </tags>
       
@@ -532,11 +561,11 @@
       
         <tags>
             
+            <tag> 避坑指南 </tag>
+            
             <tag> 行业观察 </tag>
             
             <tag> 知识总结 </tag>
-            
-            <tag> 避坑指南 </tag>
             
         </tags>
       
@@ -561,9 +590,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 认知升级 </tag>
             
@@ -648,9 +677,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 观点输出 </tag>
             
@@ -677,9 +706,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
         </tags>
       
@@ -704,9 +733,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 观点输出 </tag>
             
@@ -733,9 +762,9 @@
       
         <tags>
             
-            <tag> 人工智能 </tag>
-            
             <tag> 运维部署 </tag>
+            
+            <tag> 人工智能 </tag>
             
             <tag> 博客搭建 </tag>
             
@@ -764,9 +793,9 @@
             
             <tag> 技术踩坑 </tag>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
         </tags>
       
@@ -849,9 +878,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 观点输出 </tag>
             
@@ -907,9 +936,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 观点输出 </tag>
             
@@ -936,9 +965,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 观点输出 </tag>
             
@@ -967,9 +996,9 @@
             
             <tag> 人工智能 </tag>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
         </tags>
       
@@ -994,9 +1023,9 @@
       
         <tags>
             
-            <tag> 技术踩坑 </tag>
-            
             <tag> 运维部署 </tag>
+            
+            <tag> 技术踩坑 </tag>
             
             <tag> 避坑指南 </tag>
             
@@ -1110,9 +1139,9 @@
       
         <tags>
             
-            <tag> 免费工具 </tag>
-            
             <tag> 工具教程 </tag>
+            
+            <tag> 免费工具 </tag>
             
             <tag> 避坑指南 </tag>
             
@@ -1141,9 +1170,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 认知升级 </tag>
             
@@ -1172,9 +1201,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 职场技能 </tag>
             
@@ -1230,11 +1259,11 @@
       
         <tags>
             
+            <tag> 工具教程 </tag>
+            
             <tag> 人工智能 </tag>
             
             <tag> 效率软件 </tag>
-            
-            <tag> 工具教程 </tag>
             
         </tags>
       
@@ -1404,9 +1433,9 @@
       
         <tags>
             
-            <tag> 代码分享 </tag>
-            
             <tag> 后端入门 </tag>
+            
+            <tag> 代码分享 </tag>
             
         </tags>
       
@@ -1448,7 +1477,7 @@
       <link href="/posts/e0822f31/"/>
       <url>/posts/e0822f31/</url>
       
-        <content type="html"><![CDATA[<div id="postchat_postcontent"><h2 id="持续更新｜精选GitHub优质开源项目合集（高效开发-AI工具-实用神器汇总）"><a href="#持续更新｜精选GitHub优质开源项目合集（高效开发-AI工具-实用神器汇总）" class="headerlink" title="持续更新｜精选GitHub优质开源项目合集（高效开发&#x2F;AI工具&#x2F;实用神器汇总）"></a>持续更新｜精选GitHub优质开源项目合集（高效开发&#x2F;AI工具&#x2F;实用神器汇总）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;前言：GitHub 开源项目数量庞大、良莠不齐，大量小众优质项目被海量内容淹没。本文为<strong>长期持续更新的GitHub优质开源项目索引库</strong>，严格筛选高 Star、持续维护、实用性强、落地性高的开源项目，划分10大技术方向分类，覆盖全场景开发需求。本文专为海量项目收录设计架构，适配后续300+、500+、1000+项目增量，通过结构化排版、精简模块、层级布局，彻底解决长文臃肿、阅读困难问题，是开发者可长期收藏的开源工具手册。</p><p><strong>阅读与收录架构设计（适配千级项目增量）</strong></p><p><strong>一、核心阅读优化方案（解决长文臃肿问题）</strong></p><ul><li><strong>全量锚点目录</strong>：顶部增设固定导航目录，10大分类独立锚点，可一键跳转对应板块，无需滚动翻页。</li><li><strong>分级轻量化排版</strong>：统一项目模块尺寸，去除冗余赘述，每个项目介绍固定篇幅、结构化展示，杜绝单项目内容过长；同类项目规整统一，视觉极简。</li><li><strong>增量分区机制</strong>：每个大类下按「热门精选｜新晋优质｜小众神器」二级分区，项目数量过多时自动分页&#x2F;分区块展示，避免单一板块堆叠上千内容。</li><li><strong>汰旧精简机制</strong>：定期清理停更、失效、低质项目，仅留存优质内容，控制整体有效篇幅，保证阅读流畅度。</li><li><strong>轻量化更新逻辑</strong>：新增项目统一后置归档，不打乱原有排版结构，长期保持全文整洁有序。</li></ul><p><strong>二、项目收录通用模板（极简标准化，适配海量收录）</strong></p><p>【项目名称】Star｜核心定位<br>【开源地址】GitHub链接<br>【适配场景】核心适用场景<br>【核心亮点】精简核心优势（3-5点）<br>【上手建议】部署&#x2F;使用简易提示</p><p><strong>三、更新规则</strong></p><ul><li>常态化更新：不定期收录新晋优质开源项目，同步更新Star数据、适配最新版本</li><li>汰旧换新：移除长期停更、功能过时、存在漏洞的劣质项目</li><li>筛选标准：优先开源免费、社区活跃、文档完善、可落地的实用项目</li></ul><hr><h2 id="一、AI-智能生产力（全场景AI工具）"><a href="#一、AI-智能生产力（全场景AI工具）" class="headerlink" title="一、AI 智能生产力（全场景AI工具）"></a>一、AI 智能生产力（全场景AI工具）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;覆盖AI绘图、AI文档处理、AI编程辅助、AI自动化、大模型本地化部署、智能图表生成等全品类AI开源工具，适配开发者、职场人、学生全人群智能提效场景，不限单一技术领域。（持续更新中）</p><h3 id="1-Next-AI-Draw-io"><a href="#1-Next-AI-Draw-io" class="headerlink" title="1. Next AI Draw.io"></a>1. Next AI Draw.io</h3><p><strong>Star：35k+</strong>｜AI 智能生成可编辑架构图&#x2F;流程图工具</p><p><strong>开源地址</strong>：<a href="https://github.com/DayuanJiang/next-ai-draw-io">https://github.com/DayuanJiang/next-ai-draw-io</a></p><p><strong>适配场景</strong>：开发者、架构师、职场办公人员、学生，快速绘制架构图、流程图、业务图、方案配图，适配文档撰写、汇报答辩、项目评审等场景。</p><p><strong>核心亮点</strong>：</p><p>1. 摒弃传统AI图片生成模式，产出原生draw.io可编辑图表，支持全程迭代修改；</p><p>2. 支持文字生成、图片&#x2F;PDF复刻旧图表，适配多场景制图需求；</p><p>3. 兼容全品类大模型，支持本地私有化部署，安全无数据泄露；</p><p>4. 自带版本回溯，支持实时AI交互式改图，适配云架构专属绘图。</p><p><strong>上手建议</strong>：零学习成本，支持在线极速体验；企业&#x2F;私密资料建议本地Docker部署，AI生成初稿后微调细节，大幅降低制图成本。</p><h3 id="2-DeepSeek-Harness"><a href="#2-DeepSeek-Harness" class="headerlink" title="2. DeepSeek Harness"></a>2. DeepSeek Harness</h3><h3 id="3-openrig"><a href="#3-openrig" class="headerlink" title="3. openrig"></a>3. openrig</h3><h3 id="4-Strata"><a href="#4-Strata" class="headerlink" title="4. Strata"></a>4. Strata</h3><p><strong>Star：62k+</strong>｜在任何消费级电脑上本地运行大模型的推理引擎与桌面应用，一键安装、零账号<br><strong>开源地址</strong>：<a href="https://github.com/Niko1221/Strata">https://github.com/Niko1221/Strata</a><br><strong>适配场景</strong>：想在自有 Windows &#x2F; Mac &#x2F; Linux 电脑上离线聊天、编码、处理图片，又不愿把数据上传云端、也不想折腾环境配置的普通用户与开发者。<br><strong>核心亮点</strong>：1. 一键安装包覆盖 Intel &#x2F; AMD &#x2F; NVIDIA &#x2F; Apple 全平台硬件，最低 6 GiB 显存或 16 GiB 内存的 Mac 即可起步；2. 桌面端开箱即用，也可接入常用编码工具，聊天、编码、看图全本地完成，无需注册账号；3. 提供简体中文等多语言文档，Qwen、混元等主流模型有预置量化包，本周周榜高位（周增约 9.6k star，pushed 截至 12-12）。<br><strong>上手建议</strong>：从 Releases 下载对应平台安装包，按 README 选一个 Compact 模型包先跑通本地对话；显存越小选越紧凑的量化档，深度使用参考 docs&#x2F;MODELS.md 的硬件对照表。</p><p><strong>Star：8k+</strong>｜把 Claude Code &#x2F; Codex &#x2F; Pi 组装成一支持久化 AI Agent 团队<br><strong>开源地址</strong>：<a href="https://github.com/mvschwarz/openrig">https://github.com/mvschwarz/openrig</a><br><strong>适配场景</strong>：AI 开发者、技术团队想用多个角色明确、共享上下文、各管一块工作的 Agent 搭出虚拟团队，自动推进调研、编码、测试等多步任务。<br><strong>核心亮点</strong>：</p><ol><li>从 Claude Code、Codex、Pi 等主流编码 Agent 组装网络，每个 Agent 有角色与专属工作区；</li><li>持久化团队与共享上下文，跨会话保留状态，任务可追溯、可交接；</li><li>本周 GitHub 趋势榜登顶级热度（周增近 3k star），社区活跃、迭代快。<br><strong>上手建议</strong>：需 Node.js 环境，按 README 配置所用 Agent 的 API Key；适合做多 Agent 协作预研，生产使用先小规模试点。</li></ol><p><strong>Star：数万 +｜AI‑Agent 可插拔运行框架（dsh）</strong></p><p><strong>开源地址</strong>：<a href="https://link.wtturl.cn/?target=https://github.com/deepseek&scene=im&aid=582478&lang=zh" title="autolink">https://github.com/deepseek</a>‑ai&#x2F;deepseek‑harness</p><p><strong>适配场景</strong>：AI 开发者，用于构建、编排、调试 AI 智能体；实现模型调用本地文件、终端、各类工具，开发自定义 Agent 工作流。</p><p><strong>核心亮点</strong>：</p><ol><li>贯彻「一切皆插件」设计，底层基于 Cordis 内核；模型、工具、会话、沙箱、UI、调度全部可作为插件替换扩展，无需修改框架源码DeepSeek。</li><li>提供 WebUI、命令行 dsh、Python SDK 多种使用形态，支持 npx 直接快速拉起 web 服务，也支持源码部署开发。</li><li>负责 Agent 运行时能力：会话管理、工具调用、沙箱隔离、多步骤任务编排，承接大模型推理之外的执行环节（Agent &#x3D; Model + Harness）。</li><li>社区插件生态，插件仓库可打上 <code>dsh‑plugin</code> 标签被检索发现，MIT 开源协议DeepSeek。<br><strong>上手建议</strong>：当前属于开发者预览版，会存在不兼容破坏性更新，<strong>不要直接上生产环境</strong>；适合做 Agent 技术预研、实验开发；需要 Node.js 环境。</li></ol><hr><h2 id="二、系统-桌面增强（通用电脑体验）"><a href="#二、系统-桌面增强（通用电脑体验）" class="headerlink" title="二、系统 &amp; 桌面增强（通用电脑体验）"></a>二、系统 &amp; 桌面增强（通用电脑体验）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;面向所有电脑用户，收录系统优化、桌面美化、窗口增强、硬件调度、系统工具箱、轻量化系统辅助工具，无职业、无技术门槛，全民通用。（持续更新中）</p><h3 id="1-Pake"><a href="#1-Pake" class="headerlink" title="1. Pake"></a>1. Pake</h3><h3 id="2-optimizerDuck"><a href="#2-optimizerDuck" class="headerlink" title="2. optimizerDuck"></a>2. optimizerDuck</h3><p><strong>Star：14k+</strong>｜免费开源 Windows 优化工具，聚焦性能、隐私与简洁<br><strong>开源地址</strong>：<a href="https://github.com/itsfatduck/optimizerDuck">https://github.com/itsfatduck/optimizerDuck</a><br><strong>适配场景</strong>：Windows 用户想一站式清理系统、关闭隐私追踪项、优化性能，又不想用广告弹窗满天飞或要付费的商业「管家」软件。<br><strong>核心亮点</strong>：1. 免费开源、界面清爽无广告，专注性能优化、隐私保护与简洁体验；2. 内置系统调优、隐私设置、清理等实用模块，官网提供中英文等多语言文档；3. C# 实现，本周持续活跃（pushed 截至 12-06），14k+ star 社区热度高。<br><strong>上手建议</strong>：从 Releases 下载安装包，先到官网 optimizerduck.app 核实唯一官方来源（作者强调其他域名均为仿冒）；首次使用先备份系统与注册表，逐项开启优化便于出问题回滚。</p><p><strong>Star：62k+</strong>｜一行命令把任意网页打包成轻量桌面应用</p><p><strong>开源地址</strong>：<a href="https://github.com/tw93/Pake">https://github.com/tw93/Pake</a></p><p><strong>适配场景</strong>：想把常用网页（如微信网页版、Notion、各类 SaaS 后台）变成独立窗口、脱离浏览器标签管理的用户；可作为 Electron 重应用的轻量替代。</p><p><strong>核心亮点</strong>：</p><ol><li>基于 Rust + 系统 WebView，包体小（通常 &lt; 5MB）、启动快、内存占用远低于 Electron；</li><li>一行命令即可打包，支持 macOS &#x2F; Windows &#x2F; Linux，可自定义窗口、快捷键与托盘；</li><li>支持注入 JS 实现去广告、暗黑模式、沉浸式阅读等个性化增强。</li></ol><p><strong>上手建议</strong>：需 Node.js 环境，安装 pake-cli 后执行 pake 加网址即可；深度定制参考官方配置项。</p><h2 id="三、个人私有化部署（自建各类服务）"><a href="#三、个人私有化部署（自建各类服务）" class="headerlink" title="三、个人私有化部署（自建各类服务）"></a>三、个人私有化部署（自建各类服务）</h2><p>收录可本地&#x2F;服务器自建的开源服务，含私有网盘、个人知识库、博客、记事簿、管理平台、私人工具站，主打自主可控、数据私有，适配所有想自建服务的用户。（持续更新中）</p><h3 id="1-WeKnora"><a href="#1-WeKnora" class="headerlink" title="1. WeKnora"></a>1. WeKnora</h3><h3 id="2-Coolify"><a href="#2-Coolify" class="headerlink" title="2. Coolify"></a>2. Coolify</h3><h3 id="3-LibreTranslate"><a href="#3-LibreTranslate" class="headerlink" title="3. LibreTranslate"></a>3. LibreTranslate</h3><h3 id="4-Sure"><a href="#4-Sure" class="headerlink" title="4. Sure"></a>4. Sure</h3><h3 id="5-Hindsight"><a href="#5-Hindsight" class="headerlink" title="5. Hindsight"></a>5. Hindsight</h3><p><strong>Star：72k+</strong>｜可自托管的 Agent 长期记忆系统：用 retain &#x2F; recall &#x2F; reflect 让智能体真正「越用越懂你」<br><strong>开源地址</strong>：<a href="https://github.com/hindsightai/hindsight">https://github.com/hindsightai/hindsight</a><br><strong>适配场景</strong>：开发带长期记忆的 AI Agent &#x2F; 客服 &#x2F; 助手，想让模型跨会话积累与检索知识，且要求记忆数据留在自己的服务器、不依赖第三方记忆服务。<br><strong>核心亮点</strong>：1. 专注长期记忆而非简单回放对话历史，官方称在 LongMemEval 基准上达到 SOTA，性能优于 RAG 与知识图谱方案；2. retain &#x2F; recall &#x2F; reflect 三操作模型，支持观察、心理模型与分页，已有 Fortune 500 企业在生产环境使用；3. 支持 Docker 一行命令自托管（HTTP API + Web UI），也提供 Python 嵌入式无服务模式与 Claude Code &#x2F; Cursor 文档技能。<br><strong>上手建议</strong>：配好模型 API Key 后用官方 Docker 镜像一行起服务（8888 端口 API），先用一个小场景验证记忆召回质量；对外暴露务必加反向代理与鉴权，数据卷记得持久化。</p><p><strong>Star：18k+</strong>｜完全自托管的开源个人财务应用：净资产、现金流、投资一站式追踪<br><strong>开源地址</strong>：<a href="https://github.com/we-promise/sure">https://github.com/we-promise/sure</a><br><strong>适配场景</strong>：想把银行账户、投资与支出集中到自建服务里做净资产与现金流分析，又不愿把财务数据交给第三方记账 App 的个人与家庭。<br><strong>核心亮点</strong>：1. 自托管优先，财务数据全部留在自己的服务器，支持净资产、现金流、支出与投资组合追踪；2. Ruby on Rails 实现，Docker 部署简单，界面友好，非技术用户也能上手；3. 社区活跃、迭代快，本周 GitHub 周榜在列（周增约 1.3k star），pushed 截至 11-30。<br><strong>上手建议</strong>：Docker Compose 部署后先接入一个银行或投资账户试跑，确认数据同步稳定再迁移全部账目；对外暴露时务必加反向代理与强认证。</p><p><strong>Star：17k+</strong>｜完全自托管、可离线运行的开源机器翻译 API，不依赖 Google&#x2F;Azure<br><strong>开源地址</strong>：<a href="https://github.com/LibreTranslate/LibreTranslate">https://github.com/LibreTranslate/LibreTranslate</a><br><strong>适配场景</strong>：个人&#x2F;团队要搭建私有翻译服务，为内容站、App、文档与本地化流程批量翻译，且不想把文本发给第三方云厂商。<br><strong>核心亮点</strong>：1. 基于 Argos Translate 自建翻译引擎，闭源 API 完全不参与，数据不出自己的服务器；2. Docker &#x2F; PyPI 两种部署方式，自带 Web 界面与 REST 接口，可离线运行；3. AGPL-3.0 开源、多语言模型可扩展，社区长期维护，本周仍有活跃提交。<br><strong>上手建议</strong>：Docker 一行命令起服务后调用 &#x2F;translate 接口；先确认所需语种模型已安装，对外提供服务时加反向代理与访问限流。</p><p><strong>Star：64k+</strong>｜开源可自托管 PaaS，Vercel&#x2F;Heroku&#x2F;Netlify 平替，一键部署静态站&#x2F;数据库&#x2F;全栈应用<br><strong>开源地址</strong>：<a href="https://github.com/coollabsio/coolify">https://github.com/coollabsio/coolify</a><br><strong>适配场景</strong>：想在自己服务器上自助部署网站、数据库与各类服务的个人或小团队；不愿被云平台绑定、希望数据自主可控的私有化部署场景。<br><strong>核心亮点</strong>：</p><ol><li>开源免费、可自托管，把 Vercel&#x2F;Heroku&#x2F;Netlify 的体验搬到自己服务器，内置 360+ 一键服务（数据库、缓存、监控等）；</li><li>支持静态站点、全栈应用、数据库、定时任务等，Git 推送即部署，自带 SSL 与反向代理；</li><li>数据自主可控，社区活跃（64k+ star），文档完善，适合做个人&#x2F;团队的轻量 DevOps 中台。<br><strong>上手建议</strong>：官方提供一键安装脚本与 Docker 部署；建议先在一台空闲云主机试装，把一个静态站或小应用跑通后再逐步迁移。</li></ol><p><strong>Star：34k+</strong>｜开源 LLM 知识平台，把原始文档变成可检索 RAG、自主推理 Agent 与自维护 Wiki</p><p><strong>开源地址</strong>：<a href="https://github.com/Tencent/WeKnora">https://github.com/Tencent/WeKnora</a></p><p><strong>适配场景</strong>：企业&#x2F;团队想把内部文档、知识库、PDF 与网页沉淀成可对话检索的系统；追求数据私有、自主可控的 RAG 部署。</p><p><strong>核心亮点</strong>：</p><ol><li>文档 → 可查询 RAG：自动切分、向量化、多轮检索，支持复杂问答；</li><li>内建自主推理 Agent，能跨文档推理并给出带引用的答案；</li><li>自维护 Wiki：知识库可随源文档更新自动演进，降低人工维护成本。</li></ol><p><strong>上手建议</strong>：Go 项目，支持 Docker 部署；数据源接入与向量库配置参考 README，建议先小批量文档试跑验证效果。</p><h2 id="四、办公-学习提效（全民通用场景）"><a href="#四、办公-学习提效（全民通用场景）" class="headerlink" title="四、办公 &amp; 学习提效（全民通用场景）"></a>四、办公 &amp; 学习提效（全民通用场景）</h2><h3 id="1-AFFiNE"><a href="#1-AFFiNE" class="headerlink" title="1. AFFiNE"></a>1. AFFiNE</h3><h3 id="2-OpenWorker"><a href="#2-OpenWorker" class="headerlink" title="2. OpenWorker"></a>2. OpenWorker</h3><h3 id="3-Univer"><a href="#3-Univer" class="headerlink" title="3. Univer"></a>3. Univer</h3><p><strong>Star：32k+</strong>｜开源 Office SDK：把表格&#x2F;文档编辑、公式计算与协作嵌入自己的产品<br><strong>开源地址</strong>：<a href="https://github.com/dream-num/univer">https://github.com/dream-num/univer</a><br><strong>适配场景</strong>：开发者给自己的 Web 产品或 AI Agent 内嵌电子表格、文档编辑与数据处理能力；团队搭建在线协作办公或报表系统，不想被商业 Office 套件绑定。<br><strong>核心亮点</strong>：1. 纯 TypeScript 实现，一套 SDK 覆盖电子表格、文档与公式引擎，可嵌入任意 Web 应用；2. 提供 Headless 模式供 AI Agent 直接读写表格与文档，是搭建「AI Office」的基础设施；3. 四年持续维护（32k+ star），插件体系完善，本周周榜高热度（单周 +7k star）。<br><strong>上手建议</strong>：npm 安装后在官方 Demo 里跑通一个表格场景，再按需引入公式&#x2F;协同插件；给 Agent 使用时优先走 Headless API。</p><p><strong>Star：19k+</strong>｜本地优先的桌面 AI 同事：研究、写作、审阅代码与跨工具执行任务，自带审批与沙箱<br><strong>开源地址</strong>：<a href="https://github.com/andrewyng/openworker">https://github.com/andrewyng/openworker</a><br><strong>适配场景</strong>：职场人与学生把笔记、文件、调研资料整理成简报、文档和表格；希望模型可本地运行、Agent 每一步动作都要人工确认的办公自动化场景。<br><strong>核心亮点</strong>：1. 桌面端开箱即用（macOS &#x2F; Windows），可填自有模型 Key 或指向本地 Ollama，数据可控；2. 内置权限与审批机制，命令可放进 NVIDIA OpenShell 沙箱执行，降低误操作风险；3. 同时提供 Harness SDK（TypeScript npm 包 + Rust 引擎），能把同一套 Agent 循环嵌进自己的应用。<br><strong>上手建议</strong>：下载对应系统安装包后配置模型 Key 或本地 Ollama，先从一个低风险任务（整理文件夹、生成简报）试起，再逐步放开工具集成权限。</p><p><strong>Star：73k+</strong>｜开源一体化知识库与笔记工作台（Notion &#x2F; Miro 本土替代）<br><strong>开源地址</strong>：<a href="https://github.com/toeverything/AFFiNE">https://github.com/toeverything/AFFiNE</a><br><strong>适配场景</strong>：学生、职场人、研究者做笔记、文档、思维导图与白板一体化的个人知识管理；需要数据私有、可本地优先、跨设备协作的笔记与项目管理场景。<br><strong>核心亮点</strong>：</p><ol><li>集笔记、文档、画布白板、表格于一体，块级编辑，既是 Notion 也是 Miro 的平替；</li><li>隐私优先、开源可自托管，数据本地优先存储，支持离线使用与端到端同步；</li><li>本地优先架构加富 AI 协作，可与 Agent 共建同一知识库，文档与脑图互通。<br><strong>上手建议</strong>：桌面端直接下载安装即可使用；团队或私有部署参考官方 Docker 方案；重度笔记用户建议先建一个知识库试迁移。</li></ol><p>&nbsp;&nbsp;&nbsp;&nbsp;覆盖日常办公、学生学习、资料整理、文档处理、流程自动化、台账统计、笔记管理工具，零代码门槛，适配所有职场人员与学生群体。（持续更新中）</p><h2 id="五、多媒体创作处理（音视频图通用）"><a href="#五、多媒体创作处理（音视频图通用）" class="headerlink" title="五、多媒体创作处理（音视频图通用）"></a>五、多媒体创作处理（音视频图通用）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;收录图片编辑、视频剪辑、音频处理、格式转换、素材生成、批量媒体处理开源工具，面向创作、剪辑、自媒体、日常修图全场景。（持续更新中）</p><h3 id="1-VideoHub"><a href="#1-VideoHub" class="headerlink" title="1. VideoHub"></a>1. VideoHub</h3><p><strong>Star：暂无公开大量Star</strong>｜本地视频智能转录与AI剪辑工作台</p><p><strong>开源地址</strong>：<a href="https://github.com/cacity/VideoHub">https://github.com/cacity/VideoHub</a></p><p><strong>适配场景</strong>：自媒体创作者、学习者、剪辑爱好者；用于网络视频下载、语音转字幕、翻译字幕、AI配音、长视频二次剪辑、剧集批量制作。</p><p><strong>核心亮点</strong>：</p><p>1.支持抖音&#x2F;B站&#x2F;Youtube&#x2F;X等多平台，基于Whisper完成语音转录，生成多格式双语字幕；</p><p>2.具备AI故事剪辑、影视解说、音乐卡点、批量剧集处理能力，支持断点续跑，复用中间缓存；</p><p>3.多TTS后端可选，包含本地Kokoro&#x2F;CosyVoice以及MiniMax云端配音，支持多音色试听；</p><p>4.配套Chrome扩展、手机局域网网页服务，闲时队列调度，还提供AI Agent Skills供Claude Code等调用；</p><p>5.内置五轨网页时间线，AI初剪之后可可视化手动精修切点、字幕、音量。</p><p><strong>上手建议</strong>：Python项目，依赖FFmpeg；基础转录字幕无需付费大模型，AI配音、故事剪辑需要配置对应API Key；仅处理自己拥有版权授权的媒体素材。</p><h3 id="2-VoiceStudio"><a href="#2-VoiceStudio" class="headerlink" title="2. VoiceStudio"></a>2. VoiceStudio</h3><h3 id="3-ComfyUI"><a href="#3-ComfyUI" class="headerlink" title="3. ComfyUI"></a>3. ComfyUI</h3><h3 id="4-FFmpeg-Skill"><a href="#4-FFmpeg-Skill" class="headerlink" title="4. FFmpeg Skill"></a>4. FFmpeg Skill</h3><h3 id="5-AutoClip"><a href="#5-AutoClip" class="headerlink" title="5. AutoClip"></a>5. AutoClip</h3><h3 id="6-Concat"><a href="#6-Concat" class="headerlink" title="6. Concat"></a>6. Concat</h3><p><strong>Star：25k+</strong>｜开源免费的 CapCut 替代品：本地优先、可脚本化的跨平台视频编辑器<br><strong>开源地址</strong>：<a href="https://github.com/jub0t/Concat">https://github.com/jub0t/Concat</a><br><strong>适配场景</strong>：自媒体与剪辑爱好者想要一款免费、开源、本地优先的视频剪辑工具替代 CapCut&#x2F;剪映，并希望通过 JSON-RPC &#x2F; MCP 把它编排进 AI Agent 自动化流水线。<br><strong>核心亮点</strong>：1. 开源免费、本地优先，定位 CapCut 平替，覆盖常见剪辑需求；2. 提供 JSON-RPC API 与 MCP 接口，可被 Agent 脚本化驱动；3. Rust 实现、跨平台，25k+ star，本周周榜在列（pushed 截至 12-04）。<br><strong>上手建议</strong>：从官网 concatapp.com 或 Releases 下载对应平台版本；先拿一段素材跑通剪辑流程，脚本化调用参考官方 API &#x2F; MCP 文档。</p><p><strong>Star：18k+</strong>｜开源 OpusClip 替代：一个链接把播客&#x2F;访谈&#x2F;课程自动剪成短视频，零订阅全本地<br><strong>开源地址</strong>：<a href="https://github.com/zhouxiaoka/autoclip">https://github.com/zhouxiaoka/autoclip</a><br><strong>适配场景</strong>：自媒体与知识博主把播客、访谈、课程等长视频批量切成适配抖音、小红书、TikTok、Reels 与 Shorts 的短视频，不想付 OpusClip 订阅费。<br><strong>核心亮点</strong>：1. 一个链接一键出片：自动选段剪辑、生成字幕、封面与发布文案，全流程本地优先；2. 内置 MCP Server，可被 Claude Code 等 Agent 直接编排进内容生产流水线；3. Python 桌面工具开箱即用，本周周榜高热度（周增约 5k star），pushed 截至 11-30。<br><strong>上手建议</strong>：按 README 安装后先拿一期播客试跑全流程，检查选段与字幕质量；批量生产前确认素材拥有版权授权。</p><p><strong>Star：6k+</strong>｜给编码 Agent 装一个本地 FFmpeg 视频编辑器：42 个工具、零云端、零 API Key<br><strong>开源地址</strong>：<a href="https://github.com/kajisho5/ffmpeg-skill">https://github.com/kajisho5/ffmpeg-skill</a><br><strong>适配场景</strong>：自媒体与剪辑爱好者用 Claude Code、Cursor、Codex 等 Agent 完成裁剪、字幕、竖屏重构、去静音与响度统一等批量视频处理。<br><strong>核心亮点</strong>：1. 42 个 FFmpeg 工具覆盖裁剪、拼接、去静音、字幕&#x2F;卡拉OK、叠加动效、HDR→SDR、多机位与响度归一化；2. 固定「探测 → 尽量无损编辑 → 检查 → 验证」工作流，Agent 会自检输出的时长、分辨率与帧率；3. 纯本地 Python 标准库实现，自带 MCP Server，无需云服务与 API Key，MIT 协议。<br><strong>上手建议</strong>：本机装好 FFmpeg 后执行 npx ffmpeg-skill 安装；先拿一段测试素材跑裁剪加字幕，确认输出参数符合预期再批量处理。</p><p><strong>Star：143k+</strong>｜节点式 AI 绘图&#x2F;视频生成 GUI 与本地推理引擎<br><strong>开源地址</strong>：<a href="https://github.com/Comfy-Org/ComfyUI">https://github.com/Comfy-Org/ComfyUI</a><br><strong>适配场景</strong>：创作者、设计师与 AI 绘画&#x2F;视频爱好者用节点工作流生成图片与视频；需要本地部署、可控、可复现的生图流程。<br><strong>核心亮点</strong>：</p><ol><li>节点&#x2F;图形界面把生图流程可视化，可控可复现，工作流可保存复用；</li><li>官方称全球最快本地推理引擎之一，支持图片、视频、音频、3D 多模态；</li><li>开源生态庞大，新开源模型基本第一时间支持，并带本地 API 供 Agent 调用。<br><strong>上手建议</strong>：Python 项目，按 README 装依赖后本地启动；首次需下载模型权重，4G 显存加 8G 内存即可跑基础模型，复杂工作流建议参考官方示例图。</li></ol><p><strong>Star：69k+</strong>｜完全本地运行的开源 ElevenLabs 替代品，覆盖语音克隆&#x2F;配音&#x2F;字幕&#x2F;有声书</p><p><strong>开源地址</strong>：<a href="https://github.com/debpalash/VoiceStudio">https://github.com/debpalash/VoiceStudio</a></p><p><strong>适配场景</strong>：自媒体、配音、有声书创作者，需要本地化语音克隆、视频配音、多语种字幕与听写，且重视数据隐私、不愿上传云端。</p><p><strong>核心亮点</strong>：</p><ol><li>全本地推理，支持 646 种语言的语音克隆、声音设计、视频配音、听写与转录；</li><li>提供字幕生成、翻译、有声书创作等完整工作流，对标商业 ElevenLabs；</li><li>开源可自部署，数据与模型不出本机，隐私可控。</li></ol><p><strong>上手建议</strong>：Python 项目，按 README 安装依赖后本地运行；首次使用需下载模型权重，克隆效果依赖参考音频质量。</p><h3 id="7-Unlimited-SVG"><a href="#7-Unlimited-SVG" class="headerlink" title="7. Unlimited-SVG"></a>7. Unlimited-SVG</h3><p><strong>Star：3.8k+</strong>｜百度开源：把任意图片重绘成结构化、可编辑 SVG 的多模态模型，0.5B 激活参数<br><strong>开源地址</strong>：<a href="https://github.com/baidu/Unlimited-SVG">https://github.com/baidu/Unlimited-SVG</a><br><strong>适配场景</strong>：设计师与前端需要把位图转成可无限缩放、可二次编辑的矢量图（图标、插画、CAD 示意图），又不想依赖闭源重模型 API、希望本地部署。<br><strong>核心亮点</strong>：1. 基于 DeepSeek-OCR 的 DeepEncoder 把 2048×2048 整图压到 1024 视觉 token，再靠 MoE 每 token 只激活约 0.5B 参数，让超过 10000 token 的复杂 SVG 生成能实时跑；2. 输出为带结构的可编辑 SVG，支持 Hugging Face 与 vLLM 两条推理路径，README 给出完整可运行脚本；3. MIT 协议、Python 实现，已在 Hugging Face Spaces 与 ModelScope 提供免 GPU &#x2F; 国内镜像入口。<br><strong>上手建议</strong>：x86-64 Linux + 兼容 NVIDIA 驱动 + 支持 BF16 的显卡，按 README 用 uv 建虚拟环境；CAD&#x2F;图表类把 temperature 压到 0–0.3 保几何精度，自然照片调到 0.5–0.8 避免重复笔画；项目 11 月底刚发布、仍在快速迭代，生产使用前先小图验证输出完整性。<br><strong>时效说明</strong>：2026-11-25 建仓、12-01 最后提交，MIT 协议，社区活跃（3.8k+ star &#x2F; 291 fork &#x2F; 24 open issues）。</p><h2 id="六、网络-连接工具（通用网络场景）"><a href="#六、网络-连接工具（通用网络场景）" class="headerlink" title="六、网络 &amp; 连接工具（通用网络场景）"></a>六、网络 &amp; 连接工具（通用网络场景）</h2><h3 id="1-yoinks"><a href="#1-yoinks" class="headerlink" title="1. yoinks"></a>1. yoinks</h3><h3 id="2-Mister-Download-Manager"><a href="#2-Mister-Download-Manager" class="headerlink" title="2. Mister Download Manager"></a>2. Mister Download Manager</h3><h3 id="3-Ghost-Downloader-3"><a href="#3-Ghost-Downloader-3" class="headerlink" title="3. Ghost Downloader 3"></a>3. Ghost Downloader 3</h3><h3 id="4-LangBot"><a href="#4-LangBot" class="headerlink" title="4. LangBot"></a>4. LangBot</h3><p><strong>Star：24k+</strong>｜开源多平台 AI 机器人平台：把大模型与 Agent 接入微信 &#x2F; 飞书 &#x2F; 钉钉 &#x2F; QQ &#x2F; Telegram &#x2F; Discord 等聊天工具<br><strong>开源地址</strong>：<a href="https://github.com/langbot-app/LangBot">https://github.com/langbot-app/LangBot</a><br><strong>适配场景</strong>：社群运营者、团队与企业想把 AI 助手塞进日常 IM 做客服问答、群管理、文档检索与定时提醒，不想每个平台各写一套机器人。<br><strong>核心亮点</strong>：1. 一套平台覆盖 Slack &#x2F; Discord &#x2F; Telegram &#x2F; 微信 &#x2F; 企业微信 &#x2F; 公众号 &#x2F; 飞书 &#x2F; 钉钉 &#x2F; QQ &#x2F; WhatsApp 等主流 IM，可接 ChatGPT、DeepSeek、Claude、Ollama 等多种模型；2. 内置 Workflow、Agent、知识库与插件体系，支持定时提醒、活动报名、告警转发等自动化，还能对接 n8n &#x2F; Dify；3. 一行脚本或 Docker Compose 即可自托管，也有免服务器的云版本，本周周榜高热度（周增约 5k star，pushed 截至 12-14）。<br><strong>上手建议</strong>：新手先用 cloud.langbot.app 免费版扫码接入 QQ 试跑；自托管用官方一行安装脚本或进入 docker 目录执行 <code>docker compose --profile all up -d</code>，先配一个模型 Key 与一个测试群验证回答质量。</p><p><strong>Star：21k+</strong>｜多协议下载器的集大成者：HTTP&#x2F;磁力&#x2F;FTP&#x2F;M3U8&#x2F;DASH 全支持、无广告<br><strong>开源地址</strong>：<a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">https://github.com/XiaoYouChR/Ghost-Downloader-3</a><br><strong>适配场景</strong>：需要一款无广告、跨平台、支持磁力链与流媒体地址下载的工具，替代弹窗满天飞或要注册付费的商业下载器；普通用户与进阶用户都可用。<br><strong>核心亮点</strong>：1. 多协议覆盖：HTTP、磁力链接、FTP、M3U8、MPEG-DASH，集成 YouTube、B站等平台视频下载；2. 智能分块下载提升速度，兼容 aria2 的 RPC API，可无缝接入现有下载工具链；3. Windows &#x2F; macOS &#x2F; Linux &#x2F; Android 四端覆盖，配套浏览器扩展做媒体嗅探，本周周榜在列（周增约 6k star）。<br><strong>上手建议</strong>：从 Releases 下载对应平台安装包，装上浏览器扩展即可嗅探下载；先用小文件验证速度与断点续传，下载内容请遵守版权规定。</p><p><strong>Star：10k+</strong>｜纯 Rust 从零写的跨平台下载管理器，免费无广告，完整支持 BT 种子<br><strong>开源地址</strong>：<a href="https://github.com/anefzaoui/misterdownloadmanager">https://github.com/anefzaoui/misterdownloadmanager</a><br><strong>适配场景</strong>：需要高速稳定下载大文件、magnet 链接与种子，又不想用广告弹窗满天飞或要注册付费的下载工具的 Windows &#x2F; macOS &#x2F; Linux 用户。<br><strong>核心亮点</strong>：1. 纯 Rust 清洁室实现，官方测速约为 IDM 的 5 倍，无广告、无试用、无注册；2. Windows 10&#x2F;11（含 ARM64、32 位）、主流 Linux 发行版、macOS 多平台覆盖，界面支持 86 种语言；3. 完整 BT 支持（magnet、.torrent、做种），并有 Chrome&#x2F;Firefox 扩展接管浏览器下载。<br><strong>上手建议</strong>：从 Releases 下载对应平台安装包并装上浏览器扩展；先下一个小文件验证速度与断点续传，下载内容请遵守版权与合理使用规定。</p><p><strong>Star：6k+</strong>｜终端一行命令下载任意平台视频，无广告无套路<br><strong>开源地址</strong>：<a href="https://github.com/pablostanley/yoinks">https://github.com/pablostanley/yoinks</a><br><strong>适配场景</strong>：内容创作者、普通用户想把 B 站 &#x2F; YouTube 等平台视频保存到本地做素材归档、离线观看或二次剪辑，又不想用满屏广告的网页下载站。<br><strong>核心亮点</strong>：</p><ol><li>终端直接 yoink 加链接即可抓取，零广告、零弹窗，干净利落；</li><li>多平台覆盖，支持常见视频站点，自动选清晰度与格式；</li><li>开源 TypeScript 实现，可本地运行、可二次扩展，无隐私上传风险。<br><strong>上手建议</strong>：需 Node.js 环境，npm 全局安装后终端调用；下载内容请确保拥有版权或处在合理使用范围。</li></ol><p>&nbsp;&nbsp;&nbsp;&nbsp;包含网络测速、网络调试、内网穿透、局域网工具、网络优化、联网辅助工具，不局限运维，普通用户也可用于日常网络问题排查。（持续更新中）</p><h2 id="七、数据-文件处理（通用整理工具）"><a href="#七、数据-文件处理（通用整理工具）" class="headerlink" title="七、数据 &amp; 文件处理（通用整理工具）"></a>七、数据 &amp; 文件处理（通用整理工具）</h2><h3 id="1-liteparse"><a href="#1-liteparse" class="headerlink" title="1. liteparse"></a>1. liteparse</h3><h3 id="2-Graphify"><a href="#2-Graphify" class="headerlink" title="2. Graphify"></a>2. Graphify</h3><h3 id="3-MarkItDown"><a href="#3-MarkItDown" class="headerlink" title="3. MarkItDown"></a>3. MarkItDown</h3><h3 id="4-World-Monitor"><a href="#4-World-Monitor" class="headerlink" title="4. World Monitor"></a>4. World Monitor</h3><p><strong>Star：94k+</strong>｜开源实时全球情报态势面板：把地缘政治、冲突、航运要道、市场与国别风险聚合成一块可交互看板<br><strong>开源地址</strong>：<a href="https://github.com/koala73/worldmonitor">https://github.com/koala73/worldmonitor</a><br><strong>适配场景</strong>：关注国际局势、市场与供应链的研究者、从业者和极客，想在一个界面里实时汇总全球新闻、冲突、军事动态、气候与预测市场，并把它接入自己的分析或 Agent 工作流。<br><strong>核心亮点</strong>：1. AI 聚合全球与区域新闻并生成简报，3D 地球（globe.gl）与 WebGL 平面地图（deck.gl）双引擎，地图图层可自由组合；2. 形态极其丰富——Web 应用、Tauri 桌面端、终端看板（<code>npx worldmonitor</code>）、CLI、多语言 SDK 与 MCP Server，数据可直连 Agent；3. 覆盖新闻、市场、冲突、军机、网络、气候、预测市场与直播等多面板，本周周榜高位（周增约 2.3k star，pushed 截至 12-13）。<br><strong>上手建议</strong>：先打开 worldmonitor.app 在线版体验，想本地用可下载桌面端或执行 <code>npx worldmonitor</code> 跑终端看板；接入自己的 Agent 时用官方 MCP endpoint，注意部分实时数据源依赖联网与第三方接口。</p><p><strong>Star：200k+</strong>｜微软开源的文件转 Markdown 工具：PDF&#x2F;Office&#x2F;图片&#x2F;音频&#x2F;网页统一转成 LLM 友好文本<br><strong>开源地址</strong>：<a href="https://github.com/microsoft/markitdown">https://github.com/microsoft/markitdown</a><br><strong>适配场景</strong>：开发者、数据工程师、研究者要把 PDF、Word、PPT、Excel、图片、音频、HTML、CSV、EPub 等各类文件批量转成干净的 Markdown，喂给大模型或做文本分析 &#x2F; RAG 入库。<br><strong>核心亮点</strong>：1. 微软开源，支持 PDF &#x2F; PowerPoint &#x2F; Word &#x2F; Excel &#x2F; 图片 &#x2F; 音频 &#x2F; HTML &#x2F; CSV &#x2F; JSON &#x2F; XML &#x2F; ZIP &#x2F; YouTube &#x2F; EPub 等多种格式；2. 输出贴近纯文本却保留文档结构，token 效率高，天然契合主流 LLM；3. Python 轻量工具，pip 即可安装，200k+ star，本周仍有活跃提交。<br><strong>上手建议</strong>：Python 3.10–3.14 环境，建议用虚拟环境或 uv 安装；注意图片描述与语音转写依赖在线服务，处理敏感文件前先评估数据外发风险。</p><p><strong>Star：135k+</strong>｜把代码库&#x2F;文档&#x2F;SQL&#x2F;PDF 变成可查询知识图谱的 Agent 技能<br><strong>开源地址</strong>：<a href="https://github.com/Graphify-Labs/graphify">https://github.com/Graphify-Labs/graphify</a><br><strong>适配场景</strong>：开发者、技术团队想快速理解大型代码库、梳理依赖与关系、做代码检索与知识沉淀；也可把文档&#x2F;PDF 转成结构化知识图谱。<br><strong>核心亮点</strong>：</p><ol><li>本地确定性 AST 解析，把代码库变成带关系的知识图谱，每条边都有解释，无需向量库；</li><li>兼容 Claude Code、Cursor、Codex、Gemini CLI 等，作为 &#x2F;graphify 技能即插即用；</li><li>文档、SQL schema、配置、PDF 一并纳入，适合 onboarding 与大型仓库检索。<br><strong>上手建议</strong>：按 README 安装后对自己项目目录运行；先小仓库试跑看图谱质量，再用于大型遗留代码库的可视化检索。</li></ol><p><strong>Star：13k+</strong>｜高速开源文档解析器，把 PDF&#x2F;文档变成干净结构化数据<br><strong>开源地址</strong>：<a href="https://github.com/run-llama/liteparse">https://github.com/run-llama/liteparse</a><br><strong>适配场景</strong>：开发者、数据工程师、研究者需要把合同、论文、扫描件、报表等非结构化文档批量解析成可检索、可入库的文本与表格，喂给 RAG、知识库或数据分析流程。<br><strong>核心亮点</strong>：</p><ol><li>解析速度快，Rust 底层，批量处理大文档也能稳定输出；</li><li>输出结构化结果（文本加表格加版面），可直接对接向量库与 LLM 管线；</li><li>开源可自部署，配套 LlamaIndex 生态，文档解析这一环彻底本地可控。<br><strong>上手建议</strong>：Python 调用或本地服务部署均可；先拿几份真实 PDF 试解析验证版面还原度，再接入正式数据管线。</li></ol><p>&nbsp;&nbsp;&nbsp;&nbsp;收录文件批量处理、数据清洗、格式转换、文档解析、表格处理、数据可视化工具，适用于任何人整理文件、处理数据，非专业专属。（持续更新中）</p><h2 id="八、开发-编程工具（纯技术专属）"><a href="#八、开发-编程工具（纯技术专属）" class="headerlink" title="八、开发 &amp; 编程工具（纯技术专属）"></a>八、开发 &amp; 编程工具（纯技术专属）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;唯一垂直技术分类，仅收纳程序员专属工具：脚手架、IDE插件、代码生成、调试工具、后端&#x2F;前端开发辅助类项目，与普通用户场景完全隔离。（持续更新中）</p><h3 id="1-OpenCodeReview"><a href="#1-OpenCodeReview" class="headerlink" title="1. OpenCodeReview"></a>1. OpenCodeReview</h3><h3 id="2-OpenShell"><a href="#2-OpenShell" class="headerlink" title="2. OpenShell"></a>2. OpenShell</h3><h3 id="3-CLI-Anything"><a href="#3-CLI-Anything" class="headerlink" title="3. CLI-Anything"></a>3. CLI-Anything</h3><h3 id="4-Orca"><a href="#4-Orca" class="headerlink" title="4. Orca"></a>4. Orca</h3><h3 id="5-Forma"><a href="#5-Forma" class="headerlink" title="5. Forma"></a>5. Forma</h3><h3 id="6-Archify"><a href="#6-Archify" class="headerlink" title="6. Archify"></a>6. Archify</h3><p><strong>Star：109k+</strong>｜给编码 Agent 装一个可视化表达技能：一句话把想法 &#x2F; 方案 &#x2F; 代码库变成可交互、可分享的 HTML 图解<br><strong>开源地址</strong>：<a href="https://github.com/tt-a1i/archify">https://github.com/tt-a1i/archify</a><br><strong>适配场景</strong>：开发者、架构师与技术负责人想快速把架构、流程、PR 变更或方案讲清楚，产出可交互、可定制、可分享的图解，替代手画 Mermaid 与截图。<br><strong>核心亮点</strong>：1. 支持 10 种图解类型、4 种单页回答风格，含架构诊断、带 1080p 视频的故事化讲解与 PR &#x2F; MR 变更走查；2. 以 Agent Skill 形式工作，兼容 Claude Code、Codex、Cursor、OpenCode、Copilot，一句描述即可生成，skills.sh 安装量 20 万+；3. Apache-2.0 开源、免费使用，多语言文档齐全，本周周榜前列（周增约 5.3k star，pushed 截至 12-14）。<br><strong>上手建议</strong>：按 README 的 Installation 章节把技能添加进你用的编码 Agent，先拿一个小仓库试「一句话画图」；复杂场景参考 archify.si 的场景指南与在线画廊示例。</p><p><strong>Star：11k+</strong>｜纯 Rust 编写的 1.2MB headless 3D 建模引擎，专为 AI Agent 打造（CLI + WASM + MCP）<br><strong>开源地址</strong>：<a href="https://github.com/wrong-nebula/forma">https://github.com/wrong-nebula/forma</a><br><strong>适配场景</strong>：开发者与 AI Agent 需要程序化生成 3D 模型（布尔运算、倒角、抽壳、渲染预览）并导出 GLB &#x2F; OBJ &#x2F; STL，替代笨重脆弱的 headless Blender 流程。<br><strong>核心亮点</strong>：1. 单个纯 Rust 二进制（约 1.7MB，WASM 约 0.8MB），冷启动比 headless Blender 快 77–89 倍、体积缩小约 530 倍；2. 声明式 Forma-Pipe 管道语言，内置布尔运算、空间约束、零 GPU 渲染与网格抽减；3. 提供 CLI &#x2F; WASM &#x2F; MCP Server，4 个工具约 900 token schema，方便 Agent 直接调用。<br><strong>上手建议</strong>：免安装可用 npx -y forma-3d eval 快速试跑；深度使用可 cargo build 编 native 二进制，管道写法参考 README 的 flange 用例。</p><p><strong>Star：145k+</strong>｜一套界面统管你的编程 Agent 舰队：Claude Code &#x2F; Codex &#x2F; Grok 并行干活<br><strong>开源地址</strong>：<a href="https://github.com/stablyai/orca">https://github.com/stablyai/orca</a><br><strong>适配场景</strong>：开发者同时开着 Claude Code、Codex、Grok 等多个编程 Agent，想在统一的桌面&#x2F;手机界面上分配任务、隔离工作区并对比各家产出。<br><strong>核心亮点</strong>：1. 用自己的订阅同时驱动一队 Agent，桌面、移动端与远程运行时三端可用；2. 每个 Agent 独立沙箱工作区，同一需求可让多个助手各做一版并排对比差异；3. 本周 GitHub 周榜增速前三（周增约 1.2 万 star），社区热度极高，pushed 截至 11-30。<br><strong>上手建议</strong>：桌面端安装后先接入一个已订阅的 Agent 试跑单任务，熟悉工作区隔离机制后再并行多 Agent；注意各订阅的用量与配额。</p><p><strong>Star：57k+</strong>｜给任意软件套一层命令行外壳，让传统应用变成 Agent 可驱动的工具<br><strong>开源地址</strong>：<a href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a><br><strong>适配场景</strong>：开发者想让 AI Agent 直接操作 GIMP、Blender、LibreOffice、FreeCAD 等桌面软件；做自动化设计、批处理、跨应用工作流。<br><strong>核心亮点</strong>：</p><ol><li>把任意软件包装成命令行外壳，Agent 用自然语言驱动传统 GUI 程序；</li><li>已有 GIMP、Blender、LibreOffice、FreeCAD 乃至游戏的现成适配，开箱即用；</li><li>让「非 API 软件」也能进入 Agent 工作流，扩展自动化边界。<br><strong>上手建议</strong>：参考官网 clianything.cc 与 README 安装；先在已适配软件上试一条指令，确认外壳可用后再写自动化脚本。</li></ol><p><strong>Star：17k+</strong>｜面向自主 AI Agent 的安全私有运行时（NVIDIA 开源）<br><strong>开源地址</strong>：<a href="https://github.com/NVIDIA/OpenShell">https://github.com/NVIDIA/OpenShell</a><br><strong>适配场景</strong>：开发者、平台团队想让 AI Agent 真正动手执行命令、调用工具，又要求沙箱隔离、权限收敛、审计可控，避免放权即失控。<br><strong>核心亮点</strong>：</p><ol><li>NVIDIA 开源，Rust 实现，为自主 Agent 提供安全、私有的执行运行时；</li><li>内置沙箱与权限边界，把 Agent 能做什么、能碰什么资源管起来；</li><li>本周趋势榜高热度（周增约 3.7k star），对接主流 Agent 框架，落地门槛低。<br><strong>上手建议</strong>：Rust 项目，参考官方文档与 Docker 部署；建议先在受限环境试运行 Agent 任务，确认隔离策略符合预期再扩大权限。</li></ol><p><strong>Star：47k+</strong>｜阿里大规模验证的混合架构 AI 代码审查工具</p><p><strong>开源地址</strong>：<a href="https://github.com/alibaba/open-code-review">https://github.com/alibaba/open-code-review</a></p><p><strong>适配场景</strong>：研发团队想把代码审查自动化、统一多语言规范（空指针&#x2F;线程安全&#x2F;XSS&#x2F;SQL 注入等），在 PR 阶段拿到精准行级评论。</p><p><strong>核心亮点</strong>：</p><ol><li>确定性流水线 + LLM Agent 混合架构，兼具规则稳定与智能判断；</li><li>精确到行级的审查评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入）；</li><li>兼容 OpenAI 与 Anthropic，可接入团队既有模型。</li></ol><p><strong>上手建议</strong>：Go 项目，参考官方文档接入 CI；规则集可按团队规范自定义，建议先在测试仓库试点再推广。</p><h2 id="九、安全-隐私防护（全民安全通用）"><a href="#九、安全-隐私防护（全民安全通用）" class="headerlink" title="九、安全 &amp; 隐私防护（全民安全通用）"></a>九、安全 &amp; 隐私防护（全民安全通用）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;面向全员的隐私保护、文件加密、风险检测、权限管理、数据防泄露工具，兼顾个人日常安全与基础设备防护场景。（持续更新中）</p><h3 id="1-CipherTalk"><a href="#1-CipherTalk" class="headerlink" title="1.CipherTalk"></a>1.CipherTalk</h3><h3 id="2-Security-Audit-Skill"><a href="#2-Security-Audit-Skill" class="headerlink" title="2. Security Audit Skill"></a>2. Security Audit Skill</h3><h3 id="3-ARTEX"><a href="#3-ARTEX" class="headerlink" title="3. ARTEX"></a>3. ARTEX</h3><p><strong>Star：33k+</strong>｜自托管、模型无关的 AI 自主渗透测试平台，每个发现都有证据支撑<br><strong>开源地址</strong>：<a href="https://github.com/BaaRai/ARTEX">https://github.com/BaaRai/ARTEX</a><br><strong>适配场景</strong>：安全团队与渗透测试人员想用 LLM 驱动的多 Agent 自动化攻防测试，且要求自托管、结果可审计、每个漏洞都绑定真实 HTTP 流量证据。<br><strong>核心亮点</strong>：1. 不是简单聊天套壳：planner 拆解目标、worker 调用真实工具执行，结果写入资产图与探索图双图谱；2. 每个发现附带捕获的请求&#x2F;响应证据并可复测，全程有 scope 规则、人工审批与预算闸门；3. 单个 Go 二进制内嵌 Next.js UI，支持自有 OpenAI&#x2F;Anthropic 兼容端点或本地 Ollama，AGPL-3.0 开源。<br><strong>上手建议</strong>：按 README 用 docker compose 三步起服务，首次访问 localhost:8787 用一次性 setup token 登录；务必只在授权目标与隔离环境中使用，worker&#x2F;egress-proxy 镜像需先按 README 以 –profile build-only 构建。</p><p><strong>Star：47k+</strong>｜Cloudflare 出品的编码 Agent 安全审计技能，多阶段产出可验证结果<br><strong>开源地址</strong>：<a href="https://github.com/cloudflare/security-audit-skill">https://github.com/cloudflare/security-audit-skill</a><br><strong>适配场景</strong>：开发者、安全工程师用 AI 编码 Agent 对代码做多阶段安全审计，定位漏洞并产出机器可读、可独立验证的审计结论。<br><strong>核心亮点</strong>：</p><ol><li>多阶段安全审计流程，覆盖常见漏洞模式，产出结构化、可复核的发现；</li><li>Cloudflare 官方出品，本周 GitHub 周榜登顶（周增约 11k star），社区热度极高；</li><li>机器可读结果便于接入 CI&#x2F;工单，把安全审计嵌入 Agent 开发工作流。<br><strong>上手建议</strong>：作为 Claude Code 等编码 Agent 的 skill 添加即可使用；建议在测试仓库先跑一轮，确认审计粒度符合团队需求再纳入正式流程。</li></ol><p><strong>GitHub 地址</strong>：<a href="https://github.com/ILoveBingLu/CipherTalk">https://github.com/ILoveBingLu/CipherTalk</a></p><p><strong>Star</strong>：⭐ 项目页查看</p><p><strong>技术栈</strong>：Vue3 + Go</p><p><strong>项目简介</strong>：端到端加密即时聊天工具，主打隐私安全通信，消息经过加密处理，服务端无法解析聊天明文内容，支持私聊，开箱即可部署自用，适合搭建私有安全聊天服务。</p><p><strong>核心亮点</strong></p><ol><li>端到端加密机制，服务端只转发密文，不保存可读聊天内容</li><li>前后端分离架构，前端 Vue3，后端 Go 语言，部署轻量化</li><li>支持 Docker 快速部署，降低私有服务搭建成本</li></ol><p><strong>适用场景</strong>：搭建个人私有加密聊天服务、学习 E2EE 端到端加密通信实现原理</p><p><strong>注意事项</strong>：仅用于学习与私有部署，请勿用于非法通信场景；网络环境会影响加密消息传输稳定性。</p><h2 id="十、趣味-实用黑科技（小众便民神器）"><a href="#十、趣味-实用黑科技（小众便民神器）" class="headerlink" title="十、趣味 &amp; 实用黑科技（小众便民神器）"></a>十、趣味 &amp; 实用黑科技（小众便民神器）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;各类小众、轻量化、高实用性黑科技开源工具，涵盖趣味娱乐、效率便民、小众辅助工具，无领域限制、无人群限制。（持续更新中）</p><h3 id="1-God’s-Eye-View"><a href="#1-God’s-Eye-View" class="headerlink" title="1. God’s Eye View"></a>1. God’s Eye View</h3><h3 id="2-REA"><a href="#2-REA" class="headerlink" title="2. REA"></a>2. REA</h3><p><strong>Star：462k+</strong>｜用 Agent 逆向一切：一套 MCP 打通从应用行为到原生二进制的逆向分析<br><strong>开源地址</strong>：<a href="https://github.com/morluto/rea">https://github.com/morluto/rea</a><br><strong>适配场景</strong>：安全研究者、逆向工程师与技术极客想搞懂某个软件功能到底怎么实现；用于学习实现原理、协议分析与兼容性研究。<br><strong>核心亮点</strong>：1. 一个 MCP 覆盖应用行为、运行时与原生二进制的逆向流程，可从「看到功能」一路追到「二进制实现」；2. npx rea-agents setup 快速起手，提供机器可读的 MCP 工具契约与包括中文在内的多语言文档；3. MIT 协议、社区极活跃（本周 star 增速登顶趋势榜），配套指南与 Showcase 便于照着上手。<br><strong>上手建议</strong>：Node.js 环境执行 npx rea-agents setup，按官方 rea.tools 文档先分析一个简单的自有程序；仅在拥有合法授权的软件上使用，勿用于破解或恶意目的。</p><p><strong>Star：57k+</strong>｜浏览器里的”间谍卫星”模拟器，数据却是真实的</p><p><strong>开源地址</strong>：<a href="https://github.com/bilawalsidhu/gods-eye-view">https://github.com/bilawalsidhu/gods-eye-view</a></p><p><strong>适配场景</strong>：对地理空间、数据可视化、实时空间智能感兴趣的技术爱好者；可用于科普演示、创意可视化，或纯好玩的沉浸式体验。</p><p><strong>核心亮点</strong>：</p><ol><li>基于真实地理数据，在逼真 3D 地球上实时呈现空间智能；</li><li>纯浏览器运行，零安装、打开即玩；</li><li>把”卫星视角”变成可交互的可视化实验场，适合演示与探索。</li></ol><p><strong>上手建议</strong>：直接访问在线 Demo 即可体验；想二次开发按 README 本地启动，需联网加载地图与空间数据。</p><p><strong>征集与<strong><strong>长期</strong></strong>更新说明</strong></p><p>&nbsp;&nbsp;&nbsp;&nbsp;本文为<strong>永久更新、可无限扩容</strong>的GitHub开源项目索引库，10大分类覆盖全技术场景，专属长文优化架构可轻松承载上千个项目收录。后续将持续迭代新增优质项目、精简低效内容、规整排版结构。欢迎推荐优质小众开源项目，审核通过后统一收录入库。</p></div>]]></content>
+        <content type="html"><![CDATA[<div id="postchat_postcontent"><h2 id="持续更新｜精选GitHub优质开源项目合集（高效开发-AI工具-实用神器汇总）"><a href="#持续更新｜精选GitHub优质开源项目合集（高效开发-AI工具-实用神器汇总）" class="headerlink" title="持续更新｜精选GitHub优质开源项目合集（高效开发&#x2F;AI工具&#x2F;实用神器汇总）"></a>持续更新｜精选GitHub优质开源项目合集（高效开发&#x2F;AI工具&#x2F;实用神器汇总）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;前言：GitHub 开源项目数量庞大、良莠不齐，大量小众优质项目被海量内容淹没。本文为<strong>长期持续更新的GitHub优质开源项目索引库</strong>，严格筛选高 Star、持续维护、实用性强、落地性高的开源项目，划分10大技术方向分类，覆盖全场景开发需求。本文专为海量项目收录设计架构，适配后续300+、500+、1000+项目增量，通过结构化排版、精简模块、层级布局，彻底解决长文臃肿、阅读困难问题，是开发者可长期收藏的开源工具手册。</p><p><strong>阅读与收录架构设计（适配千级项目增量）</strong></p><p><strong>一、核心阅读优化方案（解决长文臃肿问题）</strong></p><ul><li><strong>全量锚点目录</strong>：顶部增设固定导航目录，10大分类独立锚点，可一键跳转对应板块，无需滚动翻页。</li><li><strong>分级轻量化排版</strong>：统一项目模块尺寸，去除冗余赘述，每个项目介绍固定篇幅、结构化展示，杜绝单项目内容过长；同类项目规整统一，视觉极简。</li><li><strong>增量分区机制</strong>：每个大类下按「热门精选｜新晋优质｜小众神器」二级分区，项目数量过多时自动分页&#x2F;分区块展示，避免单一板块堆叠上千内容。</li><li><strong>汰旧精简机制</strong>：定期清理停更、失效、低质项目，仅留存优质内容，控制整体有效篇幅，保证阅读流畅度。</li><li><strong>轻量化更新逻辑</strong>：新增项目统一后置归档，不打乱原有排版结构，长期保持全文整洁有序。</li></ul><p><strong>二、项目收录通用模板（极简标准化，适配海量收录）</strong></p><p>【项目名称】Star｜核心定位<br>【开源地址】GitHub链接<br>【适配场景】核心适用场景<br>【核心亮点】精简核心优势（3-5点）<br>【上手建议】部署&#x2F;使用简易提示</p><p><strong>三、更新规则</strong></p><ul><li>常态化更新：不定期收录新晋优质开源项目，同步更新Star数据、适配最新版本</li><li>汰旧换新：移除长期停更、功能过时、存在漏洞的劣质项目</li><li>筛选标准：优先开源免费、社区活跃、文档完善、可落地的实用项目</li></ul><hr><h2 id="一、AI-智能生产力（全场景AI工具）"><a href="#一、AI-智能生产力（全场景AI工具）" class="headerlink" title="一、AI 智能生产力（全场景AI工具）"></a>一、AI 智能生产力（全场景AI工具）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;覆盖AI绘图、AI文档处理、AI编程辅助、AI自动化、大模型本地化部署、智能图表生成等全品类AI开源工具，适配开发者、职场人、学生全人群智能提效场景，不限单一技术领域。（持续更新中）</p><h3 id="1-Next-AI-Draw-io"><a href="#1-Next-AI-Draw-io" class="headerlink" title="1. Next AI Draw.io"></a>1. Next AI Draw.io</h3><p><strong>Star：35k+</strong>｜AI 智能生成可编辑架构图&#x2F;流程图工具</p><p><strong>开源地址</strong>：<a href="https://github.com/DayuanJiang/next-ai-draw-io">https://github.com/DayuanJiang/next-ai-draw-io</a></p><p><strong>适配场景</strong>：开发者、架构师、职场办公人员、学生，快速绘制架构图、流程图、业务图、方案配图，适配文档撰写、汇报答辩、项目评审等场景。</p><p><strong>核心亮点</strong>：</p><p>1. 摒弃传统AI图片生成模式，产出原生draw.io可编辑图表，支持全程迭代修改；</p><p>2. 支持文字生成、图片&#x2F;PDF复刻旧图表，适配多场景制图需求；</p><p>3. 兼容全品类大模型，支持本地私有化部署，安全无数据泄露；</p><p>4. 自带版本回溯，支持实时AI交互式改图，适配云架构专属绘图。</p><p><strong>上手建议</strong>：零学习成本，支持在线极速体验；企业&#x2F;私密资料建议本地Docker部署，AI生成初稿后微调细节，大幅降低制图成本。</p><h3 id="2-DeepSeek-Harness"><a href="#2-DeepSeek-Harness" class="headerlink" title="2. DeepSeek Harness"></a>2. DeepSeek Harness</h3><h3 id="3-openrig"><a href="#3-openrig" class="headerlink" title="3. openrig"></a>3. openrig</h3><h3 id="4-Strata"><a href="#4-Strata" class="headerlink" title="4. Strata"></a>4. Strata</h3><p><strong>Star：62k+</strong>｜在任何消费级电脑上本地运行大模型的推理引擎与桌面应用，一键安装、零账号<br><strong>开源地址</strong>：<a href="https://github.com/Niko1221/Strata">https://github.com/Niko1221/Strata</a><br><strong>适配场景</strong>：想在自有 Windows &#x2F; Mac &#x2F; Linux 电脑上离线聊天、编码、处理图片，又不愿把数据上传云端、也不想折腾环境配置的普通用户与开发者。<br><strong>核心亮点</strong>：1. 一键安装包覆盖 Intel &#x2F; AMD &#x2F; NVIDIA &#x2F; Apple 全平台硬件，最低 6 GiB 显存或 16 GiB 内存的 Mac 即可起步；2. 桌面端开箱即用，也可接入常用编码工具，聊天、编码、看图全本地完成，无需注册账号；3. 提供简体中文等多语言文档，Qwen、混元等主流模型有预置量化包，本周周榜高位（周增约 9.6k star，pushed 截至 12-12）。<br><strong>上手建议</strong>：从 Releases 下载对应平台安装包，按 README 选一个 Compact 模型包先跑通本地对话；显存越小选越紧凑的量化档，深度使用参考 docs&#x2F;MODELS.md 的硬件对照表。</p><p><strong>Star：8k+</strong>｜把 Claude Code &#x2F; Codex &#x2F; Pi 组装成一支持久化 AI Agent 团队<br><strong>开源地址</strong>：<a href="https://github.com/mvschwarz/openrig">https://github.com/mvschwarz/openrig</a><br><strong>适配场景</strong>：AI 开发者、技术团队想用多个角色明确、共享上下文、各管一块工作的 Agent 搭出虚拟团队，自动推进调研、编码、测试等多步任务。<br><strong>核心亮点</strong>：</p><ol><li>从 Claude Code、Codex、Pi 等主流编码 Agent 组装网络，每个 Agent 有角色与专属工作区；</li><li>持久化团队与共享上下文，跨会话保留状态，任务可追溯、可交接；</li><li>本周 GitHub 趋势榜登顶级热度（周增近 3k star），社区活跃、迭代快。<br><strong>上手建议</strong>：需 Node.js 环境，按 README 配置所用 Agent 的 API Key；适合做多 Agent 协作预研，生产使用先小规模试点。</li></ol><p><strong>Star：数万 +｜AI‑Agent 可插拔运行框架（dsh）</strong></p><p><strong>开源地址</strong>：<a href="https://link.wtturl.cn/?target=https://github.com/deepseek&scene=im&aid=582478&lang=zh" title="autolink">https://github.com/deepseek</a>‑ai&#x2F;deepseek‑harness</p><p><strong>适配场景</strong>：AI 开发者，用于构建、编排、调试 AI 智能体；实现模型调用本地文件、终端、各类工具，开发自定义 Agent 工作流。</p><p><strong>核心亮点</strong>：</p><ol><li>贯彻「一切皆插件」设计，底层基于 Cordis 内核；模型、工具、会话、沙箱、UI、调度全部可作为插件替换扩展，无需修改框架源码DeepSeek。</li><li>提供 WebUI、命令行 dsh、Python SDK 多种使用形态，支持 npx 直接快速拉起 web 服务，也支持源码部署开发。</li><li>负责 Agent 运行时能力：会话管理、工具调用、沙箱隔离、多步骤任务编排，承接大模型推理之外的执行环节（Agent &#x3D; Model + Harness）。</li><li>社区插件生态，插件仓库可打上 <code>dsh‑plugin</code> 标签被检索发现，MIT 开源协议DeepSeek。<br><strong>上手建议</strong>：当前属于开发者预览版，会存在不兼容破坏性更新，<strong>不要直接上生产环境</strong>；适合做 Agent 技术预研、实验开发；需要 Node.js 环境。</li></ol><hr><h2 id="二、系统-桌面增强（通用电脑体验）"><a href="#二、系统-桌面增强（通用电脑体验）" class="headerlink" title="二、系统 &amp; 桌面增强（通用电脑体验）"></a>二、系统 &amp; 桌面增强（通用电脑体验）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;面向所有电脑用户，收录系统优化、桌面美化、窗口增强、硬件调度、系统工具箱、轻量化系统辅助工具，无职业、无技术门槛，全民通用。（持续更新中）</p><h3 id="1-Pake"><a href="#1-Pake" class="headerlink" title="1. Pake"></a>1. Pake</h3><h3 id="2-optimizerDuck"><a href="#2-optimizerDuck" class="headerlink" title="2. optimizerDuck"></a>2. optimizerDuck</h3><h3 id="3-Argus"><a href="#3-Argus" class="headerlink" title="3. Argus"></a>3. Argus</h3><p><strong>Star：29.7k+</strong>｜Rust 原生 Windows 任务管理器：进程树、硬件传感器、30 天资源历史与文件占用排查<br><strong>开源地址</strong>：<a href="https://github.com/Ray-lea/Argus">https://github.com/Ray-lea/Argus</a><br><strong>适配场景</strong>：Windows 10&#x2F;11 用户想看懂电脑为什么卡、哪个进程占用文件或端口，以及回看某段时间的资源异常；适合开发者和进阶用户替代系统任务管理器。<br><strong>核心亮点</strong>：1. 进程树、批量结束、优先级与 CPU 核心调度集中在一个界面，文件拖入即可查占用、端口可反查进程；2. 性能页覆盖每核心 CPU、温度&#x2F;功耗、内存、磁盘 SMART 与显卡，历史默认保留 30 天，可回看任一时刻最忙进程；3. Rust + GPUI 原生界面，无遥测，支持 Mica 与 14 种语言，还可通过默认关闭的只读 MCP 供本机 AI 查询。<br><strong>上手建议</strong>：从 Releases 下载 x64&#x2F;ARM64 安装包，先用标准权限体验；确需内核传感器、服务管理等高级能力时再按需开启管理员权限，结束进程前先核对进程树。</p><p><strong>Star：14k+</strong>｜免费开源 Windows 优化工具，聚焦性能、隐私与简洁<br><strong>开源地址</strong>：<a href="https://github.com/itsfatduck/optimizerDuck">https://github.com/itsfatduck/optimizerDuck</a><br><strong>适配场景</strong>：Windows 用户想一站式清理系统、关闭隐私追踪项、优化性能，又不想用广告弹窗满天飞或要付费的商业「管家」软件。<br><strong>核心亮点</strong>：1. 免费开源、界面清爽无广告，专注性能优化、隐私保护与简洁体验；2. 内置系统调优、隐私设置、清理等实用模块，官网提供中英文等多语言文档；3. C# 实现，本周持续活跃（pushed 截至 12-06），14k+ star 社区热度高。<br><strong>上手建议</strong>：从 Releases 下载安装包，先到官网 optimizerduck.app 核实唯一官方来源（作者强调其他域名均为仿冒）；首次使用先备份系统与注册表，逐项开启优化便于出问题回滚。</p><p><strong>Star：62k+</strong>｜一行命令把任意网页打包成轻量桌面应用</p><p><strong>开源地址</strong>：<a href="https://github.com/tw93/Pake">https://github.com/tw93/Pake</a></p><p><strong>适配场景</strong>：想把常用网页（如微信网页版、Notion、各类 SaaS 后台）变成独立窗口、脱离浏览器标签管理的用户；可作为 Electron 重应用的轻量替代。</p><p><strong>核心亮点</strong>：</p><ol><li>基于 Rust + 系统 WebView，包体小（通常 &lt; 5MB）、启动快、内存占用远低于 Electron；</li><li>一行命令即可打包，支持 macOS &#x2F; Windows &#x2F; Linux，可自定义窗口、快捷键与托盘；</li><li>支持注入 JS 实现去广告、暗黑模式、沉浸式阅读等个性化增强。</li></ol><p><strong>上手建议</strong>：需 Node.js 环境，安装 pake-cli 后执行 pake 加网址即可；深度定制参考官方配置项。</p><h2 id="三、个人私有化部署（自建各类服务）"><a href="#三、个人私有化部署（自建各类服务）" class="headerlink" title="三、个人私有化部署（自建各类服务）"></a>三、个人私有化部署（自建各类服务）</h2><p>收录可本地&#x2F;服务器自建的开源服务，含私有网盘、个人知识库、博客、记事簿、管理平台、私人工具站，主打自主可控、数据私有，适配所有想自建服务的用户。（持续更新中）</p><h3 id="1-WeKnora"><a href="#1-WeKnora" class="headerlink" title="1. WeKnora"></a>1. WeKnora</h3><h3 id="2-Coolify"><a href="#2-Coolify" class="headerlink" title="2. Coolify"></a>2. Coolify</h3><h3 id="3-LibreTranslate"><a href="#3-LibreTranslate" class="headerlink" title="3. LibreTranslate"></a>3. LibreTranslate</h3><h3 id="4-Sure"><a href="#4-Sure" class="headerlink" title="4. Sure"></a>4. Sure</h3><h3 id="5-Hindsight"><a href="#5-Hindsight" class="headerlink" title="5. Hindsight"></a>5. Hindsight</h3><p><strong>Star：72k+</strong>｜可自托管的 Agent 长期记忆系统：用 retain &#x2F; recall &#x2F; reflect 让智能体真正「越用越懂你」<br><strong>开源地址</strong>：<a href="https://github.com/hindsightai/hindsight">https://github.com/hindsightai/hindsight</a><br><strong>适配场景</strong>：开发带长期记忆的 AI Agent &#x2F; 客服 &#x2F; 助手，想让模型跨会话积累与检索知识，且要求记忆数据留在自己的服务器、不依赖第三方记忆服务。<br><strong>核心亮点</strong>：1. 专注长期记忆而非简单回放对话历史，官方称在 LongMemEval 基准上达到 SOTA，性能优于 RAG 与知识图谱方案；2. retain &#x2F; recall &#x2F; reflect 三操作模型，支持观察、心理模型与分页，已有 Fortune 500 企业在生产环境使用；3. 支持 Docker 一行命令自托管（HTTP API + Web UI），也提供 Python 嵌入式无服务模式与 Claude Code &#x2F; Cursor 文档技能。<br><strong>上手建议</strong>：配好模型 API Key 后用官方 Docker 镜像一行起服务（8888 端口 API），先用一个小场景验证记忆召回质量；对外暴露务必加反向代理与鉴权，数据卷记得持久化。</p><p><strong>Star：18k+</strong>｜完全自托管的开源个人财务应用：净资产、现金流、投资一站式追踪<br><strong>开源地址</strong>：<a href="https://github.com/we-promise/sure">https://github.com/we-promise/sure</a><br><strong>适配场景</strong>：想把银行账户、投资与支出集中到自建服务里做净资产与现金流分析，又不愿把财务数据交给第三方记账 App 的个人与家庭。<br><strong>核心亮点</strong>：1. 自托管优先，财务数据全部留在自己的服务器，支持净资产、现金流、支出与投资组合追踪；2. Ruby on Rails 实现，Docker 部署简单，界面友好，非技术用户也能上手；3. 社区活跃、迭代快，本周 GitHub 周榜在列（周增约 1.3k star），pushed 截至 11-30。<br><strong>上手建议</strong>：Docker Compose 部署后先接入一个银行或投资账户试跑，确认数据同步稳定再迁移全部账目；对外暴露时务必加反向代理与强认证。</p><p><strong>Star：17k+</strong>｜完全自托管、可离线运行的开源机器翻译 API，不依赖 Google&#x2F;Azure<br><strong>开源地址</strong>：<a href="https://github.com/LibreTranslate/LibreTranslate">https://github.com/LibreTranslate/LibreTranslate</a><br><strong>适配场景</strong>：个人&#x2F;团队要搭建私有翻译服务，为内容站、App、文档与本地化流程批量翻译，且不想把文本发给第三方云厂商。<br><strong>核心亮点</strong>：1. 基于 Argos Translate 自建翻译引擎，闭源 API 完全不参与，数据不出自己的服务器；2. Docker &#x2F; PyPI 两种部署方式，自带 Web 界面与 REST 接口，可离线运行；3. AGPL-3.0 开源、多语言模型可扩展，社区长期维护，本周仍有活跃提交。<br><strong>上手建议</strong>：Docker 一行命令起服务后调用 &#x2F;translate 接口；先确认所需语种模型已安装，对外提供服务时加反向代理与访问限流。</p><p><strong>Star：64k+</strong>｜开源可自托管 PaaS，Vercel&#x2F;Heroku&#x2F;Netlify 平替，一键部署静态站&#x2F;数据库&#x2F;全栈应用<br><strong>开源地址</strong>：<a href="https://github.com/coollabsio/coolify">https://github.com/coollabsio/coolify</a><br><strong>适配场景</strong>：想在自己服务器上自助部署网站、数据库与各类服务的个人或小团队；不愿被云平台绑定、希望数据自主可控的私有化部署场景。<br><strong>核心亮点</strong>：</p><ol><li>开源免费、可自托管，把 Vercel&#x2F;Heroku&#x2F;Netlify 的体验搬到自己服务器，内置 360+ 一键服务（数据库、缓存、监控等）；</li><li>支持静态站点、全栈应用、数据库、定时任务等，Git 推送即部署，自带 SSL 与反向代理；</li><li>数据自主可控，社区活跃（64k+ star），文档完善，适合做个人&#x2F;团队的轻量 DevOps 中台。<br><strong>上手建议</strong>：官方提供一键安装脚本与 Docker 部署；建议先在一台空闲云主机试装，把一个静态站或小应用跑通后再逐步迁移。</li></ol><p><strong>Star：34k+</strong>｜开源 LLM 知识平台，把原始文档变成可检索 RAG、自主推理 Agent 与自维护 Wiki</p><p><strong>开源地址</strong>：<a href="https://github.com/Tencent/WeKnora">https://github.com/Tencent/WeKnora</a></p><p><strong>适配场景</strong>：企业&#x2F;团队想把内部文档、知识库、PDF 与网页沉淀成可对话检索的系统；追求数据私有、自主可控的 RAG 部署。</p><p><strong>核心亮点</strong>：</p><ol><li>文档 → 可查询 RAG：自动切分、向量化、多轮检索，支持复杂问答；</li><li>内建自主推理 Agent，能跨文档推理并给出带引用的答案；</li><li>自维护 Wiki：知识库可随源文档更新自动演进，降低人工维护成本。</li></ol><p><strong>上手建议</strong>：Go 项目，支持 Docker 部署；数据源接入与向量库配置参考 README，建议先小批量文档试跑验证效果。</p><h2 id="四、办公-学习提效（全民通用场景）"><a href="#四、办公-学习提效（全民通用场景）" class="headerlink" title="四、办公 &amp; 学习提效（全民通用场景）"></a>四、办公 &amp; 学习提效（全民通用场景）</h2><h3 id="1-AFFiNE"><a href="#1-AFFiNE" class="headerlink" title="1. AFFiNE"></a>1. AFFiNE</h3><h3 id="2-OpenWorker"><a href="#2-OpenWorker" class="headerlink" title="2. OpenWorker"></a>2. OpenWorker</h3><h3 id="3-Univer"><a href="#3-Univer" class="headerlink" title="3. Univer"></a>3. Univer</h3><h3 id="4-LibreDesk"><a href="#4-LibreDesk" class="headerlink" title="4. LibreDesk"></a>4. LibreDesk</h3><p><strong>Star：5.6k+</strong>｜单二进制自托管客服工作台：邮件、在线聊天与 WhatsApp 统一进一个收件箱<br><strong>开源地址</strong>：<a href="https://github.com/abhinavxd/libredesk">https://github.com/abhinavxd/libredesk</a><br><strong>适配场景</strong>：外贸团队、小微企业想自建客户支持系统，把官网询盘邮件、网站聊天与 WhatsApp 咨询集中处理，避免按坐席付费的闭源 SaaS。<br><strong>核心亮点</strong>：1. 共享收件箱支持团队、标签、自定义状态、 snooze 与搜索，内置知识库和多语言帮助中心；2. AI 助手基于知识库回答实时聊天，Agent Copilot 可起草回复、总结会话，并提供规则路由、自动分配、SLA 与 CSAT 报表；3. Go 后端 + Vue 3 前端，Docker Compose 或单二进制部署，支持角色权限、SSO、操作日志、API 与 webhooks。<br><strong>上手建议</strong>：先用官方在线 Demo 走一遍询盘分配与回复，再按 README 用 Docker Compose 自托管并设置 System 管理员密码；正式启用前配置邮箱&#x2F;WhatsApp、SSL、备份与访问鉴权。</p><p><strong>Star：32k+</strong>｜开源 Office SDK：把表格&#x2F;文档编辑、公式计算与协作嵌入自己的产品<br><strong>开源地址</strong>：<a href="https://github.com/dream-num/univer">https://github.com/dream-num/univer</a><br><strong>适配场景</strong>：开发者给自己的 Web 产品或 AI Agent 内嵌电子表格、文档编辑与数据处理能力；团队搭建在线协作办公或报表系统，不想被商业 Office 套件绑定。<br><strong>核心亮点</strong>：1. 纯 TypeScript 实现，一套 SDK 覆盖电子表格、文档与公式引擎，可嵌入任意 Web 应用；2. 提供 Headless 模式供 AI Agent 直接读写表格与文档，是搭建「AI Office」的基础设施；3. 四年持续维护（32k+ star），插件体系完善，本周周榜高热度（单周 +7k star）。<br><strong>上手建议</strong>：npm 安装后在官方 Demo 里跑通一个表格场景，再按需引入公式&#x2F;协同插件；给 Agent 使用时优先走 Headless API。</p><p><strong>Star：19k+</strong>｜本地优先的桌面 AI 同事：研究、写作、审阅代码与跨工具执行任务，自带审批与沙箱<br><strong>开源地址</strong>：<a href="https://github.com/andrewyng/openworker">https://github.com/andrewyng/openworker</a><br><strong>适配场景</strong>：职场人与学生把笔记、文件、调研资料整理成简报、文档和表格；希望模型可本地运行、Agent 每一步动作都要人工确认的办公自动化场景。<br><strong>核心亮点</strong>：1. 桌面端开箱即用（macOS &#x2F; Windows），可填自有模型 Key 或指向本地 Ollama，数据可控；2. 内置权限与审批机制，命令可放进 NVIDIA OpenShell 沙箱执行，降低误操作风险；3. 同时提供 Harness SDK（TypeScript npm 包 + Rust 引擎），能把同一套 Agent 循环嵌进自己的应用。<br><strong>上手建议</strong>：下载对应系统安装包后配置模型 Key 或本地 Ollama，先从一个低风险任务（整理文件夹、生成简报）试起，再逐步放开工具集成权限。</p><p><strong>Star：73k+</strong>｜开源一体化知识库与笔记工作台（Notion &#x2F; Miro 本土替代）<br><strong>开源地址</strong>：<a href="https://github.com/toeverything/AFFiNE">https://github.com/toeverything/AFFiNE</a><br><strong>适配场景</strong>：学生、职场人、研究者做笔记、文档、思维导图与白板一体化的个人知识管理；需要数据私有、可本地优先、跨设备协作的笔记与项目管理场景。<br><strong>核心亮点</strong>：</p><ol><li>集笔记、文档、画布白板、表格于一体，块级编辑，既是 Notion 也是 Miro 的平替；</li><li>隐私优先、开源可自托管，数据本地优先存储，支持离线使用与端到端同步；</li><li>本地优先架构加富 AI 协作，可与 Agent 共建同一知识库，文档与脑图互通。<br><strong>上手建议</strong>：桌面端直接下载安装即可使用；团队或私有部署参考官方 Docker 方案；重度笔记用户建议先建一个知识库试迁移。</li></ol><p>&nbsp;&nbsp;&nbsp;&nbsp;覆盖日常办公、学生学习、资料整理、文档处理、流程自动化、台账统计、笔记管理工具，零代码门槛，适配所有职场人员与学生群体。（持续更新中）</p><h2 id="五、多媒体创作处理（音视频图通用）"><a href="#五、多媒体创作处理（音视频图通用）" class="headerlink" title="五、多媒体创作处理（音视频图通用）"></a>五、多媒体创作处理（音视频图通用）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;收录图片编辑、视频剪辑、音频处理、格式转换、素材生成、批量媒体处理开源工具，面向创作、剪辑、自媒体、日常修图全场景。（持续更新中）</p><h3 id="1-VideoHub"><a href="#1-VideoHub" class="headerlink" title="1. VideoHub"></a>1. VideoHub</h3><p><strong>Star：暂无公开大量Star</strong>｜本地视频智能转录与AI剪辑工作台</p><p><strong>开源地址</strong>：<a href="https://github.com/cacity/VideoHub">https://github.com/cacity/VideoHub</a></p><p><strong>适配场景</strong>：自媒体创作者、学习者、剪辑爱好者；用于网络视频下载、语音转字幕、翻译字幕、AI配音、长视频二次剪辑、剧集批量制作。</p><p><strong>核心亮点</strong>：</p><p>1.支持抖音&#x2F;B站&#x2F;Youtube&#x2F;X等多平台，基于Whisper完成语音转录，生成多格式双语字幕；</p><p>2.具备AI故事剪辑、影视解说、音乐卡点、批量剧集处理能力，支持断点续跑，复用中间缓存；</p><p>3.多TTS后端可选，包含本地Kokoro&#x2F;CosyVoice以及MiniMax云端配音，支持多音色试听；</p><p>4.配套Chrome扩展、手机局域网网页服务，闲时队列调度，还提供AI Agent Skills供Claude Code等调用；</p><p>5.内置五轨网页时间线，AI初剪之后可可视化手动精修切点、字幕、音量。</p><p><strong>上手建议</strong>：Python项目，依赖FFmpeg；基础转录字幕无需付费大模型，AI配音、故事剪辑需要配置对应API Key；仅处理自己拥有版权授权的媒体素材。</p><h3 id="2-VoiceStudio"><a href="#2-VoiceStudio" class="headerlink" title="2. VoiceStudio"></a>2. VoiceStudio</h3><h3 id="3-ComfyUI"><a href="#3-ComfyUI" class="headerlink" title="3. ComfyUI"></a>3. ComfyUI</h3><h3 id="4-FFmpeg-Skill"><a href="#4-FFmpeg-Skill" class="headerlink" title="4. FFmpeg Skill"></a>4. FFmpeg Skill</h3><h3 id="5-AutoClip"><a href="#5-AutoClip" class="headerlink" title="5. AutoClip"></a>5. AutoClip</h3><h3 id="6-Concat"><a href="#6-Concat" class="headerlink" title="6. Concat"></a>6. Concat</h3><p><strong>Star：25k+</strong>｜开源免费的 CapCut 替代品：本地优先、可脚本化的跨平台视频编辑器<br><strong>开源地址</strong>：<a href="https://github.com/jub0t/Concat">https://github.com/jub0t/Concat</a><br><strong>适配场景</strong>：自媒体与剪辑爱好者想要一款免费、开源、本地优先的视频剪辑工具替代 CapCut&#x2F;剪映，并希望通过 JSON-RPC &#x2F; MCP 把它编排进 AI Agent 自动化流水线。<br><strong>核心亮点</strong>：1. 开源免费、本地优先，定位 CapCut 平替，覆盖常见剪辑需求；2. 提供 JSON-RPC API 与 MCP 接口，可被 Agent 脚本化驱动；3. Rust 实现、跨平台，25k+ star，本周周榜在列（pushed 截至 12-04）。<br><strong>上手建议</strong>：从官网 concatapp.com 或 Releases 下载对应平台版本；先拿一段素材跑通剪辑流程，脚本化调用参考官方 API &#x2F; MCP 文档。</p><p><strong>Star：18k+</strong>｜开源 OpusClip 替代：一个链接把播客&#x2F;访谈&#x2F;课程自动剪成短视频，零订阅全本地<br><strong>开源地址</strong>：<a href="https://github.com/zhouxiaoka/autoclip">https://github.com/zhouxiaoka/autoclip</a><br><strong>适配场景</strong>：自媒体与知识博主把播客、访谈、课程等长视频批量切成适配抖音、小红书、TikTok、Reels 与 Shorts 的短视频，不想付 OpusClip 订阅费。<br><strong>核心亮点</strong>：1. 一个链接一键出片：自动选段剪辑、生成字幕、封面与发布文案，全流程本地优先；2. 内置 MCP Server，可被 Claude Code 等 Agent 直接编排进内容生产流水线；3. Python 桌面工具开箱即用，本周周榜高热度（周增约 5k star），pushed 截至 11-30。<br><strong>上手建议</strong>：按 README 安装后先拿一期播客试跑全流程，检查选段与字幕质量；批量生产前确认素材拥有版权授权。</p><p><strong>Star：6k+</strong>｜给编码 Agent 装一个本地 FFmpeg 视频编辑器：42 个工具、零云端、零 API Key<br><strong>开源地址</strong>：<a href="https://github.com/kajisho5/ffmpeg-skill">https://github.com/kajisho5/ffmpeg-skill</a><br><strong>适配场景</strong>：自媒体与剪辑爱好者用 Claude Code、Cursor、Codex 等 Agent 完成裁剪、字幕、竖屏重构、去静音与响度统一等批量视频处理。<br><strong>核心亮点</strong>：1. 42 个 FFmpeg 工具覆盖裁剪、拼接、去静音、字幕&#x2F;卡拉OK、叠加动效、HDR→SDR、多机位与响度归一化；2. 固定「探测 → 尽量无损编辑 → 检查 → 验证」工作流，Agent 会自检输出的时长、分辨率与帧率；3. 纯本地 Python 标准库实现，自带 MCP Server，无需云服务与 API Key，MIT 协议。<br><strong>上手建议</strong>：本机装好 FFmpeg 后执行 npx ffmpeg-skill 安装；先拿一段测试素材跑裁剪加字幕，确认输出参数符合预期再批量处理。</p><p><strong>Star：143k+</strong>｜节点式 AI 绘图&#x2F;视频生成 GUI 与本地推理引擎<br><strong>开源地址</strong>：<a href="https://github.com/Comfy-Org/ComfyUI">https://github.com/Comfy-Org/ComfyUI</a><br><strong>适配场景</strong>：创作者、设计师与 AI 绘画&#x2F;视频爱好者用节点工作流生成图片与视频；需要本地部署、可控、可复现的生图流程。<br><strong>核心亮点</strong>：</p><ol><li>节点&#x2F;图形界面把生图流程可视化，可控可复现，工作流可保存复用；</li><li>官方称全球最快本地推理引擎之一，支持图片、视频、音频、3D 多模态；</li><li>开源生态庞大，新开源模型基本第一时间支持，并带本地 API 供 Agent 调用。<br><strong>上手建议</strong>：Python 项目，按 README 装依赖后本地启动；首次需下载模型权重，4G 显存加 8G 内存即可跑基础模型，复杂工作流建议参考官方示例图。</li></ol><p><strong>Star：69k+</strong>｜完全本地运行的开源 ElevenLabs 替代品，覆盖语音克隆&#x2F;配音&#x2F;字幕&#x2F;有声书</p><p><strong>开源地址</strong>：<a href="https://github.com/debpalash/VoiceStudio">https://github.com/debpalash/VoiceStudio</a></p><p><strong>适配场景</strong>：自媒体、配音、有声书创作者，需要本地化语音克隆、视频配音、多语种字幕与听写，且重视数据隐私、不愿上传云端。</p><p><strong>核心亮点</strong>：</p><ol><li>全本地推理，支持 646 种语言的语音克隆、声音设计、视频配音、听写与转录；</li><li>提供字幕生成、翻译、有声书创作等完整工作流，对标商业 ElevenLabs；</li><li>开源可自部署，数据与模型不出本机，隐私可控。</li></ol><p><strong>上手建议</strong>：Python 项目，按 README 安装依赖后本地运行；首次使用需下载模型权重，克隆效果依赖参考音频质量。</p><h3 id="7-Unlimited-SVG"><a href="#7-Unlimited-SVG" class="headerlink" title="7. Unlimited-SVG"></a>7. Unlimited-SVG</h3><h3 id="8-Cinetic"><a href="#8-Cinetic" class="headerlink" title="8. Cinetic"></a>8. Cinetic</h3><p><strong>Star：7.3k+</strong>｜让编码 Agent 当导演：从简报到脚本、动画、配乐与成片检查的代码化动效工作流<br><strong>开源地址</strong>：<a href="https://github.com/Leonxlnx/cinetic">https://github.com/Leonxlnx/cinetic</a><br><strong>适配场景</strong>：自媒体、产品运营与设计师要快速制作产品发布片、功能演示、更新宣传或知识讲解视频，并希望保留可编辑源码而不是一次性黑盒渲染。<br><strong>核心亮点</strong>：1. Cinetic Studio 把创意简报拆成定时脚本、字体与动效设计、八种合成效果和音乐音效搭配，Agent 可全程协作；2. 默认输出 1920×1080 &#x2F; 60fps，提供本地 Python + FFmpeg 渲染、逐帧对比、节奏审查与导出检查；3. MIT 协议，既有独立 Skill 也有 Claude Code &#x2F; Codex 插件，成片与可编辑代码一同交付。<br><strong>上手建议</strong>：执行 npx skills add Leonxlnx&#x2F;cinetic –skill cinetic-studio 安装，先按示例改一个词或一种颜色渲染单帧，再制作 20 秒短片；音乐素材需分别遵守其授权与署名要求。</p><p><strong>Star：3.8k+</strong>｜百度开源：把任意图片重绘成结构化、可编辑 SVG 的多模态模型，0.5B 激活参数<br><strong>开源地址</strong>：<a href="https://github.com/baidu/Unlimited-SVG">https://github.com/baidu/Unlimited-SVG</a><br><strong>适配场景</strong>：设计师与前端需要把位图转成可无限缩放、可二次编辑的矢量图（图标、插画、CAD 示意图），又不想依赖闭源重模型 API、希望本地部署。<br><strong>核心亮点</strong>：1. 基于 DeepSeek-OCR 的 DeepEncoder 把 2048×2048 整图压到 1024 视觉 token，再靠 MoE 每 token 只激活约 0.5B 参数，让超过 10000 token 的复杂 SVG 生成能实时跑；2. 输出为带结构的可编辑 SVG，支持 Hugging Face 与 vLLM 两条推理路径，README 给出完整可运行脚本；3. MIT 协议、Python 实现，已在 Hugging Face Spaces 与 ModelScope 提供免 GPU &#x2F; 国内镜像入口。<br><strong>上手建议</strong>：x86-64 Linux + 兼容 NVIDIA 驱动 + 支持 BF16 的显卡，按 README 用 uv 建虚拟环境；CAD&#x2F;图表类把 temperature 压到 0–0.3 保几何精度，自然照片调到 0.5–0.8 避免重复笔画；项目 11 月底刚发布、仍在快速迭代，生产使用前先小图验证输出完整性。<br><strong>时效说明</strong>：2026-11-25 建仓、12-01 最后提交，MIT 协议，社区活跃（3.8k+ star &#x2F; 291 fork &#x2F; 24 open issues）。</p><h2 id="六、网络-连接工具（通用网络场景）"><a href="#六、网络-连接工具（通用网络场景）" class="headerlink" title="六、网络 &amp; 连接工具（通用网络场景）"></a>六、网络 &amp; 连接工具（通用网络场景）</h2><h3 id="1-yoinks"><a href="#1-yoinks" class="headerlink" title="1. yoinks"></a>1. yoinks</h3><h3 id="2-Mister-Download-Manager"><a href="#2-Mister-Download-Manager" class="headerlink" title="2. Mister Download Manager"></a>2. Mister Download Manager</h3><h3 id="3-Ghost-Downloader-3"><a href="#3-Ghost-Downloader-3" class="headerlink" title="3. Ghost Downloader 3"></a>3. Ghost Downloader 3</h3><h3 id="4-LangBot"><a href="#4-LangBot" class="headerlink" title="4. LangBot"></a>4. LangBot</h3><p><strong>Star：24k+</strong>｜开源多平台 AI 机器人平台：把大模型与 Agent 接入微信 &#x2F; 飞书 &#x2F; 钉钉 &#x2F; QQ &#x2F; Telegram &#x2F; Discord 等聊天工具<br><strong>开源地址</strong>：<a href="https://github.com/langbot-app/LangBot">https://github.com/langbot-app/LangBot</a><br><strong>适配场景</strong>：社群运营者、团队与企业想把 AI 助手塞进日常 IM 做客服问答、群管理、文档检索与定时提醒，不想每个平台各写一套机器人。<br><strong>核心亮点</strong>：1. 一套平台覆盖 Slack &#x2F; Discord &#x2F; Telegram &#x2F; 微信 &#x2F; 企业微信 &#x2F; 公众号 &#x2F; 飞书 &#x2F; 钉钉 &#x2F; QQ &#x2F; WhatsApp 等主流 IM，可接 ChatGPT、DeepSeek、Claude、Ollama 等多种模型；2. 内置 Workflow、Agent、知识库与插件体系，支持定时提醒、活动报名、告警转发等自动化，还能对接 n8n &#x2F; Dify；3. 一行脚本或 Docker Compose 即可自托管，也有免服务器的云版本，本周周榜高热度（周增约 5k star，pushed 截至 12-14）。<br><strong>上手建议</strong>：新手先用 cloud.langbot.app 免费版扫码接入 QQ 试跑；自托管用官方一行安装脚本或进入 docker 目录执行 <code>docker compose --profile all up -d</code>，先配一个模型 Key 与一个测试群验证回答质量。</p><p><strong>Star：21k+</strong>｜多协议下载器的集大成者：HTTP&#x2F;磁力&#x2F;FTP&#x2F;M3U8&#x2F;DASH 全支持、无广告<br><strong>开源地址</strong>：<a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">https://github.com/XiaoYouChR/Ghost-Downloader-3</a><br><strong>适配场景</strong>：需要一款无广告、跨平台、支持磁力链与流媒体地址下载的工具，替代弹窗满天飞或要注册付费的商业下载器；普通用户与进阶用户都可用。<br><strong>核心亮点</strong>：1. 多协议覆盖：HTTP、磁力链接、FTP、M3U8、MPEG-DASH，集成 YouTube、B站等平台视频下载；2. 智能分块下载提升速度，兼容 aria2 的 RPC API，可无缝接入现有下载工具链；3. Windows &#x2F; macOS &#x2F; Linux &#x2F; Android 四端覆盖，配套浏览器扩展做媒体嗅探，本周周榜在列（周增约 6k star）。<br><strong>上手建议</strong>：从 Releases 下载对应平台安装包，装上浏览器扩展即可嗅探下载；先用小文件验证速度与断点续传，下载内容请遵守版权规定。</p><p><strong>Star：10k+</strong>｜纯 Rust 从零写的跨平台下载管理器，免费无广告，完整支持 BT 种子<br><strong>开源地址</strong>：<a href="https://github.com/anefzaoui/misterdownloadmanager">https://github.com/anefzaoui/misterdownloadmanager</a><br><strong>适配场景</strong>：需要高速稳定下载大文件、magnet 链接与种子，又不想用广告弹窗满天飞或要注册付费的下载工具的 Windows &#x2F; macOS &#x2F; Linux 用户。<br><strong>核心亮点</strong>：1. 纯 Rust 清洁室实现，官方测速约为 IDM 的 5 倍，无广告、无试用、无注册；2. Windows 10&#x2F;11（含 ARM64、32 位）、主流 Linux 发行版、macOS 多平台覆盖，界面支持 86 种语言；3. 完整 BT 支持（magnet、.torrent、做种），并有 Chrome&#x2F;Firefox 扩展接管浏览器下载。<br><strong>上手建议</strong>：从 Releases 下载对应平台安装包并装上浏览器扩展；先下一个小文件验证速度与断点续传，下载内容请遵守版权与合理使用规定。</p><p><strong>Star：6k+</strong>｜终端一行命令下载任意平台视频，无广告无套路<br><strong>开源地址</strong>：<a href="https://github.com/pablostanley/yoinks">https://github.com/pablostanley/yoinks</a><br><strong>适配场景</strong>：内容创作者、普通用户想把 B 站 &#x2F; YouTube 等平台视频保存到本地做素材归档、离线观看或二次剪辑，又不想用满屏广告的网页下载站。<br><strong>核心亮点</strong>：</p><ol><li>终端直接 yoink 加链接即可抓取，零广告、零弹窗，干净利落；</li><li>多平台覆盖，支持常见视频站点，自动选清晰度与格式；</li><li>开源 TypeScript 实现，可本地运行、可二次扩展，无隐私上传风险。<br><strong>上手建议</strong>：需 Node.js 环境，npm 全局安装后终端调用；下载内容请确保拥有版权或处在合理使用范围。</li></ol><p>&nbsp;&nbsp;&nbsp;&nbsp;包含网络测速、网络调试、内网穿透、局域网工具、网络优化、联网辅助工具，不局限运维，普通用户也可用于日常网络问题排查。（持续更新中）</p><h2 id="七、数据-文件处理（通用整理工具）"><a href="#七、数据-文件处理（通用整理工具）" class="headerlink" title="七、数据 &amp; 文件处理（通用整理工具）"></a>七、数据 &amp; 文件处理（通用整理工具）</h2><h3 id="1-liteparse"><a href="#1-liteparse" class="headerlink" title="1. liteparse"></a>1. liteparse</h3><h3 id="2-Graphify"><a href="#2-Graphify" class="headerlink" title="2. Graphify"></a>2. Graphify</h3><h3 id="3-MarkItDown"><a href="#3-MarkItDown" class="headerlink" title="3. MarkItDown"></a>3. MarkItDown</h3><h3 id="4-World-Monitor"><a href="#4-World-Monitor" class="headerlink" title="4. World Monitor"></a>4. World Monitor</h3><p><strong>Star：94k+</strong>｜开源实时全球情报态势面板：把地缘政治、冲突、航运要道、市场与国别风险聚合成一块可交互看板<br><strong>开源地址</strong>：<a href="https://github.com/koala73/worldmonitor">https://github.com/koala73/worldmonitor</a><br><strong>适配场景</strong>：关注国际局势、市场与供应链的研究者、从业者和极客，想在一个界面里实时汇总全球新闻、冲突、军事动态、气候与预测市场，并把它接入自己的分析或 Agent 工作流。<br><strong>核心亮点</strong>：1. AI 聚合全球与区域新闻并生成简报，3D 地球（globe.gl）与 WebGL 平面地图（deck.gl）双引擎，地图图层可自由组合；2. 形态极其丰富——Web 应用、Tauri 桌面端、终端看板（<code>npx worldmonitor</code>）、CLI、多语言 SDK 与 MCP Server，数据可直连 Agent；3. 覆盖新闻、市场、冲突、军机、网络、气候、预测市场与直播等多面板，本周周榜高位（周增约 2.3k star，pushed 截至 12-13）。<br><strong>上手建议</strong>：先打开 worldmonitor.app 在线版体验，想本地用可下载桌面端或执行 <code>npx worldmonitor</code> 跑终端看板；接入自己的 Agent 时用官方 MCP endpoint，注意部分实时数据源依赖联网与第三方接口。</p><p><strong>Star：200k+</strong>｜微软开源的文件转 Markdown 工具：PDF&#x2F;Office&#x2F;图片&#x2F;音频&#x2F;网页统一转成 LLM 友好文本<br><strong>开源地址</strong>：<a href="https://github.com/microsoft/markitdown">https://github.com/microsoft/markitdown</a><br><strong>适配场景</strong>：开发者、数据工程师、研究者要把 PDF、Word、PPT、Excel、图片、音频、HTML、CSV、EPub 等各类文件批量转成干净的 Markdown，喂给大模型或做文本分析 &#x2F; RAG 入库。<br><strong>核心亮点</strong>：1. 微软开源，支持 PDF &#x2F; PowerPoint &#x2F; Word &#x2F; Excel &#x2F; 图片 &#x2F; 音频 &#x2F; HTML &#x2F; CSV &#x2F; JSON &#x2F; XML &#x2F; ZIP &#x2F; YouTube &#x2F; EPub 等多种格式；2. 输出贴近纯文本却保留文档结构，token 效率高，天然契合主流 LLM；3. Python 轻量工具，pip 即可安装，200k+ star，本周仍有活跃提交。<br><strong>上手建议</strong>：Python 3.10–3.14 环境，建议用虚拟环境或 uv 安装；注意图片描述与语音转写依赖在线服务，处理敏感文件前先评估数据外发风险。</p><p><strong>Star：135k+</strong>｜把代码库&#x2F;文档&#x2F;SQL&#x2F;PDF 变成可查询知识图谱的 Agent 技能<br><strong>开源地址</strong>：<a href="https://github.com/Graphify-Labs/graphify">https://github.com/Graphify-Labs/graphify</a><br><strong>适配场景</strong>：开发者、技术团队想快速理解大型代码库、梳理依赖与关系、做代码检索与知识沉淀；也可把文档&#x2F;PDF 转成结构化知识图谱。<br><strong>核心亮点</strong>：</p><ol><li>本地确定性 AST 解析，把代码库变成带关系的知识图谱，每条边都有解释，无需向量库；</li><li>兼容 Claude Code、Cursor、Codex、Gemini CLI 等，作为 &#x2F;graphify 技能即插即用；</li><li>文档、SQL schema、配置、PDF 一并纳入，适合 onboarding 与大型仓库检索。<br><strong>上手建议</strong>：按 README 安装后对自己项目目录运行；先小仓库试跑看图谱质量，再用于大型遗留代码库的可视化检索。</li></ol><p><strong>Star：13k+</strong>｜高速开源文档解析器，把 PDF&#x2F;文档变成干净结构化数据<br><strong>开源地址</strong>：<a href="https://github.com/run-llama/liteparse">https://github.com/run-llama/liteparse</a><br><strong>适配场景</strong>：开发者、数据工程师、研究者需要把合同、论文、扫描件、报表等非结构化文档批量解析成可检索、可入库的文本与表格，喂给 RAG、知识库或数据分析流程。<br><strong>核心亮点</strong>：</p><ol><li>解析速度快，Rust 底层，批量处理大文档也能稳定输出；</li><li>输出结构化结果（文本加表格加版面），可直接对接向量库与 LLM 管线；</li><li>开源可自部署，配套 LlamaIndex 生态，文档解析这一环彻底本地可控。<br><strong>上手建议</strong>：Python 调用或本地服务部署均可；先拿几份真实 PDF 试解析验证版面还原度，再接入正式数据管线。</li></ol><p>&nbsp;&nbsp;&nbsp;&nbsp;收录文件批量处理、数据清洗、格式转换、文档解析、表格处理、数据可视化工具，适用于任何人整理文件、处理数据，非专业专属。（持续更新中）</p><h2 id="八、开发-编程工具（纯技术专属）"><a href="#八、开发-编程工具（纯技术专属）" class="headerlink" title="八、开发 &amp; 编程工具（纯技术专属）"></a>八、开发 &amp; 编程工具（纯技术专属）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;唯一垂直技术分类，仅收纳程序员专属工具：脚手架、IDE插件、代码生成、调试工具、后端&#x2F;前端开发辅助类项目，与普通用户场景完全隔离。（持续更新中）</p><h3 id="1-OpenCodeReview"><a href="#1-OpenCodeReview" class="headerlink" title="1. OpenCodeReview"></a>1. OpenCodeReview</h3><h3 id="2-OpenShell"><a href="#2-OpenShell" class="headerlink" title="2. OpenShell"></a>2. OpenShell</h3><h3 id="3-CLI-Anything"><a href="#3-CLI-Anything" class="headerlink" title="3. CLI-Anything"></a>3. CLI-Anything</h3><h3 id="4-Orca"><a href="#4-Orca" class="headerlink" title="4. Orca"></a>4. Orca</h3><h3 id="5-Forma"><a href="#5-Forma" class="headerlink" title="5. Forma"></a>5. Forma</h3><h3 id="6-Archify"><a href="#6-Archify" class="headerlink" title="6. Archify"></a>6. Archify</h3><h3 id="7-Context-Mode"><a href="#7-Context-Mode" class="headerlink" title="7. Context Mode"></a>7. Context Mode</h3><p><strong>Star：43.3k+</strong>｜本地插件把编码 Agent 的海量工具输出挡在上下文之外，用 SQLite 索引按需检索<br><strong>开源地址</strong>：<a href="https://github.com/mksglu/context-mode">https://github.com/mksglu/context-mode</a><br><strong>适配场景</strong>：Claude Code、Codex、Gemini CLI、OpenCode 等 Agent 的重度用户，遇到长日志、大文件、批量命令输出迅速撑爆上下文，或希望长会话在压缩后仍可恢复。<br><strong>核心亮点</strong>：1. 工具输出留在本机沙箱与 SQLite FTS5 索引，Agent 只拿需要的片段，官方基准中 10KB 以上输出的中位返回量减少 99.4%；2. 支持 11 种编码 Agent，提供 MCP 与 Code Mode，可让 Agent 写短脚本处理数据而不是把原始输出全部读入；3. 插件免费、本地运行、零遥测，安装后可离线使用，索引按项目保存在本机。<br><strong>上手建议</strong>：需 Node.js 24.15+，Windows 还需 Git Bash；按 README 对应 Agent 的安装命令接入，先用大日志或大文件查询验证上下文节省效果，再逐步替换原有工作流。</p><p><strong>Star：109k+</strong>｜给编码 Agent 装一个可视化表达技能：一句话把想法 &#x2F; 方案 &#x2F; 代码库变成可交互、可分享的 HTML 图解<br><strong>开源地址</strong>：<a href="https://github.com/tt-a1i/archify">https://github.com/tt-a1i/archify</a><br><strong>适配场景</strong>：开发者、架构师与技术负责人想快速把架构、流程、PR 变更或方案讲清楚，产出可交互、可定制、可分享的图解，替代手画 Mermaid 与截图。<br><strong>核心亮点</strong>：1. 支持 10 种图解类型、4 种单页回答风格，含架构诊断、带 1080p 视频的故事化讲解与 PR &#x2F; MR 变更走查；2. 以 Agent Skill 形式工作，兼容 Claude Code、Codex、Cursor、OpenCode、Copilot，一句描述即可生成，skills.sh 安装量 20 万+；3. Apache-2.0 开源、免费使用，多语言文档齐全，本周周榜前列（周增约 5.3k star，pushed 截至 12-14）。<br><strong>上手建议</strong>：按 README 的 Installation 章节把技能添加进你用的编码 Agent，先拿一个小仓库试「一句话画图」；复杂场景参考 archify.si 的场景指南与在线画廊示例。</p><p><strong>Star：11k+</strong>｜纯 Rust 编写的 1.2MB headless 3D 建模引擎，专为 AI Agent 打造（CLI + WASM + MCP）<br><strong>开源地址</strong>：<a href="https://github.com/wrong-nebula/forma">https://github.com/wrong-nebula/forma</a><br><strong>适配场景</strong>：开发者与 AI Agent 需要程序化生成 3D 模型（布尔运算、倒角、抽壳、渲染预览）并导出 GLB &#x2F; OBJ &#x2F; STL，替代笨重脆弱的 headless Blender 流程。<br><strong>核心亮点</strong>：1. 单个纯 Rust 二进制（约 1.7MB，WASM 约 0.8MB），冷启动比 headless Blender 快 77–89 倍、体积缩小约 530 倍；2. 声明式 Forma-Pipe 管道语言，内置布尔运算、空间约束、零 GPU 渲染与网格抽减；3. 提供 CLI &#x2F; WASM &#x2F; MCP Server，4 个工具约 900 token schema，方便 Agent 直接调用。<br><strong>上手建议</strong>：免安装可用 npx -y forma-3d eval 快速试跑；深度使用可 cargo build 编 native 二进制，管道写法参考 README 的 flange 用例。</p><p><strong>Star：145k+</strong>｜一套界面统管你的编程 Agent 舰队：Claude Code &#x2F; Codex &#x2F; Grok 并行干活<br><strong>开源地址</strong>：<a href="https://github.com/stablyai/orca">https://github.com/stablyai/orca</a><br><strong>适配场景</strong>：开发者同时开着 Claude Code、Codex、Grok 等多个编程 Agent，想在统一的桌面&#x2F;手机界面上分配任务、隔离工作区并对比各家产出。<br><strong>核心亮点</strong>：1. 用自己的订阅同时驱动一队 Agent，桌面、移动端与远程运行时三端可用；2. 每个 Agent 独立沙箱工作区，同一需求可让多个助手各做一版并排对比差异；3. 本周 GitHub 周榜增速前三（周增约 1.2 万 star），社区热度极高，pushed 截至 11-30。<br><strong>上手建议</strong>：桌面端安装后先接入一个已订阅的 Agent 试跑单任务，熟悉工作区隔离机制后再并行多 Agent；注意各订阅的用量与配额。</p><p><strong>Star：57k+</strong>｜给任意软件套一层命令行外壳，让传统应用变成 Agent 可驱动的工具<br><strong>开源地址</strong>：<a href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a><br><strong>适配场景</strong>：开发者想让 AI Agent 直接操作 GIMP、Blender、LibreOffice、FreeCAD 等桌面软件；做自动化设计、批处理、跨应用工作流。<br><strong>核心亮点</strong>：</p><ol><li>把任意软件包装成命令行外壳，Agent 用自然语言驱动传统 GUI 程序；</li><li>已有 GIMP、Blender、LibreOffice、FreeCAD 乃至游戏的现成适配，开箱即用；</li><li>让「非 API 软件」也能进入 Agent 工作流，扩展自动化边界。<br><strong>上手建议</strong>：参考官网 clianything.cc 与 README 安装；先在已适配软件上试一条指令，确认外壳可用后再写自动化脚本。</li></ol><p><strong>Star：17k+</strong>｜面向自主 AI Agent 的安全私有运行时（NVIDIA 开源）<br><strong>开源地址</strong>：<a href="https://github.com/NVIDIA/OpenShell">https://github.com/NVIDIA/OpenShell</a><br><strong>适配场景</strong>：开发者、平台团队想让 AI Agent 真正动手执行命令、调用工具，又要求沙箱隔离、权限收敛、审计可控，避免放权即失控。<br><strong>核心亮点</strong>：</p><ol><li>NVIDIA 开源，Rust 实现，为自主 Agent 提供安全、私有的执行运行时；</li><li>内置沙箱与权限边界，把 Agent 能做什么、能碰什么资源管起来；</li><li>本周趋势榜高热度（周增约 3.7k star），对接主流 Agent 框架，落地门槛低。<br><strong>上手建议</strong>：Rust 项目，参考官方文档与 Docker 部署；建议先在受限环境试运行 Agent 任务，确认隔离策略符合预期再扩大权限。</li></ol><p><strong>Star：47k+</strong>｜阿里大规模验证的混合架构 AI 代码审查工具</p><p><strong>开源地址</strong>：<a href="https://github.com/alibaba/open-code-review">https://github.com/alibaba/open-code-review</a></p><p><strong>适配场景</strong>：研发团队想把代码审查自动化、统一多语言规范（空指针&#x2F;线程安全&#x2F;XSS&#x2F;SQL 注入等），在 PR 阶段拿到精准行级评论。</p><p><strong>核心亮点</strong>：</p><ol><li>确定性流水线 + LLM Agent 混合架构，兼具规则稳定与智能判断；</li><li>精确到行级的审查评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入）；</li><li>兼容 OpenAI 与 Anthropic，可接入团队既有模型。</li></ol><p><strong>上手建议</strong>：Go 项目，参考官方文档接入 CI；规则集可按团队规范自定义，建议先在测试仓库试点再推广。</p><h2 id="九、安全-隐私防护（全民安全通用）"><a href="#九、安全-隐私防护（全民安全通用）" class="headerlink" title="九、安全 &amp; 隐私防护（全民安全通用）"></a>九、安全 &amp; 隐私防护（全民安全通用）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;面向全员的隐私保护、文件加密、风险检测、权限管理、数据防泄露工具，兼顾个人日常安全与基础设备防护场景。（持续更新中）</p><h3 id="1-CipherTalk"><a href="#1-CipherTalk" class="headerlink" title="1.CipherTalk"></a>1.CipherTalk</h3><h3 id="2-Security-Audit-Skill"><a href="#2-Security-Audit-Skill" class="headerlink" title="2. Security Audit Skill"></a>2. Security Audit Skill</h3><h3 id="3-ARTEX"><a href="#3-ARTEX" class="headerlink" title="3. ARTEX"></a>3. ARTEX</h3><h3 id="4-Decepticon"><a href="#4-Decepticon" class="headerlink" title="4. Decepticon"></a>4. Decepticon</h3><p><strong>Star：21.2k+</strong>｜自主红队 Agent：在隔离 Kali 沙箱中执行从侦察到利用、提权与横向移动的授权攻击链<br><strong>开源地址</strong>：<a href="https://github.com/BitterSecurity/Decepticon">https://github.com/BitterSecurity/Decepticon</a><br><strong>适配场景</strong>：安全团队、渗透测试人员与漏洞赏金猎人在明确书面授权范围内验证真实攻击路径；适合研究多 Agent 红队协作，而非运行普通漏洞扫描器。<br><strong>核心亮点</strong>：1. LangGraph 驱动完整攻击链而非只调用 nmap 生成报告，可按需启动 BloodHound CE、Sliver C2 等专业负载；2. 命令运行在独立 Kali 沙箱与专用操作网络，与管理面分离，运行时整合模型代理、PostgreSQL、Neo4j 与技能服务；3. 当前 OSS 版本提供终端 CLI 与 Docker Compose 栈，支持多平台，本周 GitHub 趋势榜第一、周增约 9.5k star。<br><strong>上手建议</strong>：先读安装与架构文档，在隔离实验环境用 Docker Compose 起服务并完成 onboard 配置；只对拥有明确书面授权的系统使用，优先小范围验证并保留审计记录。</p><p><strong>Star：33k+</strong>｜自托管、模型无关的 AI 自主渗透测试平台，每个发现都有证据支撑<br><strong>开源地址</strong>：<a href="https://github.com/BaaRai/ARTEX">https://github.com/BaaRai/ARTEX</a><br><strong>适配场景</strong>：安全团队与渗透测试人员想用 LLM 驱动的多 Agent 自动化攻防测试，且要求自托管、结果可审计、每个漏洞都绑定真实 HTTP 流量证据。<br><strong>核心亮点</strong>：1. 不是简单聊天套壳：planner 拆解目标、worker 调用真实工具执行，结果写入资产图与探索图双图谱；2. 每个发现附带捕获的请求&#x2F;响应证据并可复测，全程有 scope 规则、人工审批与预算闸门；3. 单个 Go 二进制内嵌 Next.js UI，支持自有 OpenAI&#x2F;Anthropic 兼容端点或本地 Ollama，AGPL-3.0 开源。<br><strong>上手建议</strong>：按 README 用 docker compose 三步起服务，首次访问 localhost:8787 用一次性 setup token 登录；务必只在授权目标与隔离环境中使用，worker&#x2F;egress-proxy 镜像需先按 README 以 –profile build-only 构建。</p><p><strong>Star：47k+</strong>｜Cloudflare 出品的编码 Agent 安全审计技能，多阶段产出可验证结果<br><strong>开源地址</strong>：<a href="https://github.com/cloudflare/security-audit-skill">https://github.com/cloudflare/security-audit-skill</a><br><strong>适配场景</strong>：开发者、安全工程师用 AI 编码 Agent 对代码做多阶段安全审计，定位漏洞并产出机器可读、可独立验证的审计结论。<br><strong>核心亮点</strong>：</p><ol><li>多阶段安全审计流程，覆盖常见漏洞模式，产出结构化、可复核的发现；</li><li>Cloudflare 官方出品，本周 GitHub 周榜登顶（周增约 11k star），社区热度极高；</li><li>机器可读结果便于接入 CI&#x2F;工单，把安全审计嵌入 Agent 开发工作流。<br><strong>上手建议</strong>：作为 Claude Code 等编码 Agent 的 skill 添加即可使用；建议在测试仓库先跑一轮，确认审计粒度符合团队需求再纳入正式流程。</li></ol><p><strong>GitHub 地址</strong>：<a href="https://github.com/ILoveBingLu/CipherTalk">https://github.com/ILoveBingLu/CipherTalk</a></p><p><strong>Star</strong>：⭐ 项目页查看</p><p><strong>技术栈</strong>：Vue3 + Go</p><p><strong>项目简介</strong>：端到端加密即时聊天工具，主打隐私安全通信，消息经过加密处理，服务端无法解析聊天明文内容，支持私聊，开箱即可部署自用，适合搭建私有安全聊天服务。</p><p><strong>核心亮点</strong></p><ol><li>端到端加密机制，服务端只转发密文，不保存可读聊天内容</li><li>前后端分离架构，前端 Vue3，后端 Go 语言，部署轻量化</li><li>支持 Docker 快速部署，降低私有服务搭建成本</li></ol><p><strong>适用场景</strong>：搭建个人私有加密聊天服务、学习 E2EE 端到端加密通信实现原理</p><p><strong>注意事项</strong>：仅用于学习与私有部署，请勿用于非法通信场景；网络环境会影响加密消息传输稳定性。</p><h2 id="十、趣味-实用黑科技（小众便民神器）"><a href="#十、趣味-实用黑科技（小众便民神器）" class="headerlink" title="十、趣味 &amp; 实用黑科技（小众便民神器）"></a>十、趣味 &amp; 实用黑科技（小众便民神器）</h2><p>&nbsp;&nbsp;&nbsp;&nbsp;各类小众、轻量化、高实用性黑科技开源工具，涵盖趣味娱乐、效率便民、小众辅助工具，无领域限制、无人群限制。（持续更新中）</p><h3 id="1-God’s-Eye-View"><a href="#1-God’s-Eye-View" class="headerlink" title="1. God’s Eye View"></a>1. God’s Eye View</h3><h3 id="2-REA"><a href="#2-REA" class="headerlink" title="2. REA"></a>2. REA</h3><p><strong>Star：462k+</strong>｜用 Agent 逆向一切：一套 MCP 打通从应用行为到原生二进制的逆向分析<br><strong>开源地址</strong>：<a href="https://github.com/morluto/rea">https://github.com/morluto/rea</a><br><strong>适配场景</strong>：安全研究者、逆向工程师与技术极客想搞懂某个软件功能到底怎么实现；用于学习实现原理、协议分析与兼容性研究。<br><strong>核心亮点</strong>：1. 一个 MCP 覆盖应用行为、运行时与原生二进制的逆向流程，可从「看到功能」一路追到「二进制实现」；2. npx rea-agents setup 快速起手，提供机器可读的 MCP 工具契约与包括中文在内的多语言文档；3. MIT 协议、社区极活跃（本周 star 增速登顶趋势榜），配套指南与 Showcase 便于照着上手。<br><strong>上手建议</strong>：Node.js 环境执行 npx rea-agents setup，按官方 rea.tools 文档先分析一个简单的自有程序；仅在拥有合法授权的软件上使用，勿用于破解或恶意目的。</p><p><strong>Star：57k+</strong>｜浏览器里的”间谍卫星”模拟器，数据却是真实的</p><p><strong>开源地址</strong>：<a href="https://github.com/bilawalsidhu/gods-eye-view">https://github.com/bilawalsidhu/gods-eye-view</a></p><p><strong>适配场景</strong>：对地理空间、数据可视化、实时空间智能感兴趣的技术爱好者；可用于科普演示、创意可视化，或纯好玩的沉浸式体验。</p><p><strong>核心亮点</strong>：</p><ol><li>基于真实地理数据，在逼真 3D 地球上实时呈现空间智能；</li><li>纯浏览器运行，零安装、打开即玩；</li><li>把”卫星视角”变成可交互的可视化实验场，适合演示与探索。</li></ol><p><strong>上手建议</strong>：直接访问在线 Demo 即可体验；想二次开发按 README 本地启动，需联网加载地图与空间数据。</p><p><strong>征集与<strong><strong>长期</strong></strong>更新说明</strong></p><p>&nbsp;&nbsp;&nbsp;&nbsp;本文为<strong>永久更新、可无限扩容</strong>的GitHub开源项目索引库，10大分类覆盖全技术场景，专属长文优化架构可轻松承载上千个项目收录。后续将持续迭代新增优质项目、精简低效内容、规整排版结构。欢迎推荐优质小众开源项目，审核通过后统一收录入库。</p></div>]]></content>
       
       
       <categories>
@@ -1489,9 +1518,9 @@
       
         <tags>
             
-            <tag> 免费工具 </tag>
-            
             <tag> 工具教程 </tag>
+            
+            <tag> 免费工具 </tag>
             
             <tag> 开发工具 </tag>
             
@@ -1893,9 +1922,9 @@
       
         <tags>
             
-            <tag> 效率软件 </tag>
-            
             <tag> 工具教程 </tag>
+            
+            <tag> 效率软件 </tag>
             
             <tag> 资源分享 </tag>
             
@@ -1951,9 +1980,9 @@
       
         <tags>
             
-            <tag> 效率软件 </tag>
-            
             <tag> 工具教程 </tag>
+            
+            <tag> 效率软件 </tag>
             
             <tag> 手机APP </tag>
             
@@ -2067,9 +2096,9 @@
       
         <tags>
             
-            <tag> 技术踩坑 </tag>
-            
             <tag> 运维部署 </tag>
+            
+            <tag> 技术踩坑 </tag>
             
             <tag> 开源项目 </tag>
             
@@ -2127,9 +2156,9 @@
             
             <tag> 技术踩坑 </tag>
             
-            <tag> 代码分享 </tag>
-            
             <tag> 前端开发 </tag>
+            
+            <tag> 代码分享 </tag>
             
         </tags>
       
@@ -2214,9 +2243,9 @@
             
             <tag> 免费工具 </tag>
             
-            <tag> 资源分享 </tag>
-            
             <tag> 博客搭建 </tag>
+            
+            <tag> 资源分享 </tag>
             
         </tags>
       
@@ -2328,9 +2357,9 @@
       
         <tags>
             
-            <tag> 知识总结 </tag>
-            
             <tag> 效率提升 </tag>
+            
+            <tag> 知识总结 </tag>
             
             <tag> 职场技能 </tag>
             
@@ -2359,9 +2388,9 @@
             
             <tag> 免费工具 </tag>
             
-            <tag> 资源分享 </tag>
-            
             <tag> 博客搭建 </tag>
+            
+            <tag> 资源分享 </tag>
             
         </tags>
       
@@ -2444,9 +2473,9 @@
       
         <tags>
             
-            <tag> 知识总结 </tag>
-            
             <tag> 效率提升 </tag>
+            
+            <tag> 知识总结 </tag>
             
             <tag> 职场技能 </tag>
             
@@ -2473,9 +2502,9 @@
       
         <tags>
             
-            <tag> 知识总结 </tag>
-            
             <tag> 效率提升 </tag>
+            
+            <tag> 知识总结 </tag>
             
             <tag> 职场技能 </tag>
             
@@ -2502,9 +2531,9 @@
       
         <tags>
             
-            <tag> 知识总结 </tag>
-            
             <tag> 效率提升 </tag>
+            
+            <tag> 知识总结 </tag>
             
             <tag> 职场技能 </tag>
             
@@ -2616,9 +2645,9 @@
       
         <tags>
             
-            <tag> 知识总结 </tag>
-            
             <tag> 效率提升 </tag>
+            
+            <tag> 知识总结 </tag>
             
             <tag> 职场技能 </tag>
             
@@ -3138,9 +3167,9 @@
       
         <tags>
             
-            <tag> 代码分享 </tag>
-            
             <tag> 后端入门 </tag>
+            
+            <tag> 代码分享 </tag>
             
         </tags>
       
@@ -3194,9 +3223,9 @@
       
         <tags>
             
-            <tag> 免费工具 </tag>
-            
             <tag> 工具教程 </tag>
+            
+            <tag> 免费工具 </tag>
             
             <tag> 软件测评 </tag>
             
@@ -3368,9 +3397,9 @@
       
         <tags>
             
-            <tag> 效率软件 </tag>
-            
             <tag> 工具教程 </tag>
+            
+            <tag> 效率软件 </tag>
             
             <tag> 办公技巧 </tag>
             
@@ -3600,9 +3629,9 @@
       
         <tags>
             
-            <tag> 资源分享 </tag>
-            
             <tag> 博客搭建 </tag>
+            
+            <tag> 资源分享 </tag>
             
             <tag> 办公技巧 </tag>
             
@@ -4149,9 +4178,9 @@
       
         <tags>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
             <tag> 设计工具 </tag>
             
@@ -4236,9 +4265,9 @@
             
             <tag> 运维部署 </tag>
             
-            <tag> 行业观察 </tag>
-            
             <tag> 避坑指南 </tag>
+            
+            <tag> 行业观察 </tag>
             
         </tags>
       
@@ -4307,7 +4336,7 @@
       <link href="/posts/a4b9adb4/"/>
       <url>/posts/a4b9adb4/</url>
       
-        <content type="html"><![CDATA[<div class="hbe hbe-container" id="hexo-blog-encrypt"     data-hbe-format="4"     data-wpm="Oh, this is an invalid password. Check and try again, please."     data-whm="Oh, this is an invalid password. Check and try again, please."     data-salt="8f5896c9e1fa61624f12092a39cf05cc7386150b93d1a1bf95bd3fb918e7f28e"     data-nonce="10dd6f6286ccbc44e5ddbe89"     data-kdf-iterations="250000"     data-auto-save="false">  <script id="hbeData" type="hbeData">    14af06efe8a8187ba109e74b4aea7d98e02c3fb2d0f5cd883a6889182aabd2f1408ccce7abe38d3a820f1f2620252de150ab5a7d33940aff5c34967a86ceb4c45bdac95425dc6af960b6ef6475f9c799a914b112be882e6c064fcb0214efe89c2a4641897689a82796a59f80540504a897779b539cfaa8609be202ee86255c9255ce22320c5f5b60591b839c8c3c7832aba6ebbc85c4e0e6bc65b778944d4c5c363b2aac4ee0ae510b848ac1823146d941c91a9cab53291589977c3bed56cd0c290c3dc6ff9a00a7af360ead8b4b54aa4c6343a4892c516236e1786ed29f47e1b9b7fc087e78390729a08927b8c5e61f68c006b41935e3112b0a9760fd4d8088d76659ab7bf99df981c9fb3ed1adebad17a38cb2549ef5de3c3d7cdce713e2ba631ddb979b464ed0b775cff487a40bb140068e3476f2c0d6cdb6209a05403210dd0cb769820fd9b2ef849c5f55b2348c913df5ae06ce658f17ef0a960b6e616e27c6fa8c1262fd4039b6947018be20d3851ffaeaac68b7c5261fe95a0b26d200ae3c74c6e5406e0880fec1d57c25daab0b88edd154b2a81bd537c51257c7f9afc8dae3cf3bfe900464d608e991586ce5770dde8d7bed903bb2c6d00ccf0b021c185151dc0db8e31b3840301db923995ae0482edc84440790a598a1e518767375e4ed47bc3b4471741e8b1b5e6c6aee348d79ca4015473cba08318b52868a888404c727ee8a86fbe0ca685691f0c08f505d6697e3d2ef556917dc469f74f129f1b32f6498eb06cd4758182429628676dfc6ee90b280e98e3bfbd6f924a723e69d1f8bafc48b1e29170393ff43977542013d4e14dc881bb9bdf3b6b286db624a8913ee611c12e56355c2e6431d81886fd7adfbc4e2fb381588158d53da2dc36a0f47b5949e81f78688039346d8ef578b26568c314bc561767f91aed19b128f7af23a8352061675395b9f4c8625f08efc9447dc5e06344430893fb5f36d0b37874b3bc1f14392762a7254b93581bb7cf266d843fa8d13dc69765695fd1560ccb689c51265b4266a7372093c39b78c24cda3f9a989182879829dcbd59d2d6098ea124e1df38f63a819e806d4b3474694fd23f3b9e5ea01bf91c944a1156d11152a366f9f7c02bb688b4dcaaaf729ddb1c435aecf6bdc7a655b3178c3c7b288755bf5b8e61a541f44978fa6dbbcbb34f221d560ae681d4b094d77e597a7edea759bbf4167117a5e2b556883b375ad0918632a14dd5a2b20a0fb05d580aa49888c2bf4f1d226da1255c7f818fec7bdfdb50914a14b5148822141c2785fe5a70c95c72720f04d781d1557b7a271e13e8ffb6fc5fdd13d91df43eea5448cebc2333e0312548998a51bda4bece056e2a087423860325889f20e65a214d4744d6fd6bb5bb036cf473e38b1222974312cc29a7de3b26023b838ec0a0978a8bf143d9bd2aaa60dc69bd4e766b1bbb1597f2ae4c8649617642d647ca6db9b3a104c94dd5cb21a1f2960abecfab988c3f6f3754c29dc2c26223874e26a5a66000f981c639016765a5cf0f9624629fd39e8bd4b09aa400bab1f27dced4d8f3f9526efc0007ceafbddc858e7b13403577261fecb6c0a86b14d730b2ff38aef2011284c81a123bee45ed2a5abbbfc3cfa89c8a01bb94fe849a523e631b2083a9fa161832788db56ce7ee004779dd9ca087fcf9c4c9a8ea9c9b5363b809a41013ebc773df03404f53477f81842cba7a7933d1524726c4f8ade1e0935da32f1bcba527ede4cceabbc794d728791ff3d2f6d0fd6bf048e6735eacdeb1c5817e86833bf9a9211e41860f92582b0fd95970622d896409ad452073be6da8b1c5ba444d122ddfdbceed08367f3d26fb34665c1f237084d844f998c477f228effbc9ecd6a6c9414cc3a7154229ce29fce6d5bd2bfd9c53bd57ecd0b964ba48e288d1cc4d86cf083cee7ffb8c48f2daec6756ca8b8bc8bcf0d25d3fe6660f170de48c5e78366fc74242235b9f8b780868e20f93ff5bf4d7469338c1eefc1c3526c2c39d37a2cbcf9522ca55bb9b0e357323492f85c34fd2bfe7129d64d73767f0cc0832f5018ccf1d815c07dfd91b5a21362d1386c32f1f7a62b4078d05f098254133d3ea2471e1b4fc5f39fad91cc5e3a555328c339e8b7951a4efaf3ce5a45f02a7599bbea9db4693d21876a6b67f86e75c2facafe4af354448fcd9d14f01fd3b0f237827ff28647f2852ac375e23fd6e3cf155806b62c31d1ef0fa1ed115f264e7ea6696f4744608a340f386e94963c2068c491a661bd00e5805f393275945088ae324f6aa51e1edbaebf21b6f9d03ddb0762c870a2d4ad93907a791dd6299862fe30ff4370187ecd6f59c15c576dee013a64c366f69015704bad566fa73ef6e4f5b24a9403cde7dc20bd37828940cca32a8d169216345c4d5b908fb70b2067f311978dbc2a2527419cab10bbba1bbc85499f9810482032b14ae2eecf161ecd1a363bb1c6fe6726916a82f4bac3ebc188bbf1b0ee5464a4430c16a497432582c103ff3eb729193982bdfccca3036f6a391317c8e09b53f828b698f474ef2b61ac99859cc879c3066fcd0ebff831bab03e4778ddf4ee4ab76291312eaca285d4ed080fbb4c70bf995d2a9ff2571c270dce0c978fed24d0a36a624606ef50289bf338b7c63f44e3094091e1247f7d49064fecbf54f0a326f0cff70e596246bd8b3e1b3832b5805c7d07f99db717f69b7e304873b3fa213f1f6bf0adf0de7c38537ed8608109f4e03fb6727c21689f06b68909c199b6bdf52c2216a1393a1dfea232e922d41c151faed930694f7759285bad7cc603f861b70c26e61070e608d30f88ddaffe03707285f9a80ebaa944565cb5bf88f18e468004ddb805362e1ba724938cc8840e7a41158bdf7bdcf6ab3438532d3084765646fd7a6aac93509756f584128a18a884a484bb3067416ebc946f12ebc6656a0daf8ca22028b7a3628723d22c8c7c4903ce2bf80ccadd7e8894da330e2b557c53f99396e34cd0d702c95cad3bec465c96932374d2955a4683fe7dc765ebf4806dc237818b58c20ec76de1caf13ad08793e3ed5579f9875cab931a41226871b5111299811f3bc6d662b257ad647a45ddb275fc3f8db8d545b7e55f3c368bc9f6cc88e5a18fd26cb9afecc063eb6526fcb5707e572da4843bb3cb5374fd5e1be1a7cd04302d878f3a9ee7d8f14cf9c1da11ced3afa7e6053b9e87c225cd5b3fac128dd8790e1121f0769432f9cff89f670a037409d00846814791132650c14e91d63cfbc10c283aa5811d8faeb98afcd3efb274a84d58c62c354616fcdb17bc853c3a69c5367186532bcc9ea0d11ad76ca43d05b5f71ae0fce2098d0c70b26a8ee3239262451adb4639f7fac3dacf3a71523e8a963b72ddc2f3f36f5627289ab12808618ce5bf13555c79fe5bef84507d7fed782b31fe897f83cb03009b79bc142e78bec43ca38d4de472d9b6f061cfbc2a685afdcc29cdd18188a60e646d1ad4e372ade33b585a2a61d8fd355ed18749def656c4a16e03e1f2c5c1d0147e07eb5b67262225eb2601e2b7732f174ffa53dd6152065511f351f9bba9297644c5ffd25a36239bfa15b18a76b493c34babea8a7ece1b53e0b43a9575e76167498be705ef191559812e5d3a0f4cf1ff14edc9c1d813ab87ced2948c171b6a0f5ef28eacc96fdba46b43ab7877227dcc205cc1e27fa4b7a256bd38949c8fab252a187b1cc20fe4bf2578694d1077ef3645fa1949dac426960a29abcd38649ee90e138aaaae46751bfb30c8f165aa969c8b97bbc8047937393b58b52bf4027c4bfe2f7b22801b8c6fbc5197922cc460d13d9e0b0074f370443ff571b56e88cd9699543c0735af35dccf4daf9942982956c51eac5025ff529c94b284c749ca8cace32390ce2c00a8313b6d01516365be79f04ea06b4b5ef071befac0acd7364cc30c0b189687a977761ea148f6a701fd83c87f90b384ff75c71f5b712e22c1ce81046849ee5b45d782309029e3a1545c5bf5fa501e55d0c2eebc26abd879129d4a59c6f9c674aefea6ea01efc3e6f5de5e156f63c8a6c3bdb15b5d579e7929231a61a983069ba35b3500865f9c5b69866360b45f6b488249403eeca27175542dacb54f79c61d7a0fe2519d479e0ae4261ea5af5aee48d730d765d2fa88d1bf3a0b3328d2d760f00b1eb632f80bbd1992ee6d54c34ea2e03ed95ec37e4097c944727c3c1fed192af754a7d6946ea61a8b5c38f6283b092115906332eb37039764c00ce48c3e9906896a3cf97e67f104c6ca29885343fdfacd864dbeb69b8a172544d65fef9860dabae0e1fcf8c08597515d81ff58597632c3734fc758f205c89a9dfe4af223f1c65b2ecfee8edaa3083015e712f9d62b8a0f5cd91e4d2eb2655c6e65a43b3ca3e9292eb2b4e890523bbeb70ddd5571f993ed0ca55053fffa22bb11b9430faff54d467d49dbd593dc94264660116410879f60ae0586812982108cb8aac4324ef788d8b907ea5580b10ade7cdf829adf8d88c972f6ef0162ba439409c40c0c18755593bf890d3a1076390d4707ab85c40e1193e34be58272f47866a862b100cbceff10b94d9e6116752fd8cc2946e91c5458855475ce86602c4378d0c3d33c3ea68dd818f68e739953bbbb60c85e16500b5db94864c56bb561d20d83692efa5a5c28b21ead220e4ab765a0b62f1560a79a8426f913e19d64ac2691f54f92a3786cae4e8ffc509c27a5a0e16d48d901d3a56e4576d4a751c9a878164ba1989653dbf716c812f7f954e8acc7b4308833a5d240a41799fb754cde26028b4d5e98c9f4f8eda024cd0e6035fe04fbc12d989bcad77ab381b6bfd42fab6b78238f52d5ddb3d1a4c815f2786f8d2b203c84803d63f44b98a145a220ff53095689a057751b4e36851e2297cee752dfb87fe87ed83dfa0a2b7a7310eedb7cb011b54fff984090a863bd0738f9716e2486367382da6fac06475c34e7616fcac5ba4f8a0e03d9c7bebef46d7cd5f219fc8f073a3c190058e005ca088dcf946f3bd891f4b34e8d030dd71e9af020703d60c3677ac8f4c0fa3d1067ce7070dfa72e1ac25a3d5d644a28752200bca6eacd78e8be35cb65da2eb3ba058cc0c12c2f619447888fcd8b1ca412ed0437a6555c5e208a6464238f47e0e54a72fd4208abff16b27691eb81b460342b55984b54ed3c0f6a6b6de28f16662b95bbeb9a13d96ca0928fe2dd2d8788f2ca3fbfca8066a326e2af2b83ed1c7fd0be4be7ebc82285526d5b2fc0d21e024e51433d6b7c873179376d807108103221cd3ff4f8d6382fe1c68a30dfb99d28613ff2cd805bf111b5eb8fcd66ed4ebbea023b5018fd769badc86c8f1efa4c6b7762a84e8d27b479fffc8ad58f56c101e9df5455fe1c3cb30b676593338e7a230cd542b66e4f86029d2dc393a55d4236c1d9ef2c59210cc0b5bb5f7b8bd4b494968f390befcb0cdd362f77756bd9beb879f4d484ee7092192da50676c4512a8b85c1e6c43d21757fdbcc82926b014813f4cf6aa63b85c2e6b7079b9d9a70d9b743c27e168bc728d2e503c062bfa01ba7740b7097431bd442d5d7fd87ad2c8b3e97011738a7ec5b3146774d3b53e57e57a4472ff7181b48b11667675d7dc02380b96acd39f8cb614cf3341792dd1fd69ed585909cc99710d4654918a18ab8ad711ef2349e517b5f21dfca51a509e0c487d35b1eb6cbe59c005dcd1a12badb77d34e4632f7db467cda2f8771ad51d984d9881713d1c2f3f85ecd1e818720ccea7b9ccacfc07f894f0ba53d140447f997663f52ee610b8e4c156548a62ab65d22540a5b64b274d314ba24730bcaefece93be17cfb33d4c818e0abd3630cad144ec336390cd31b21a72e800d914f96aa936e9084b82215acb6c04d79bae70990e795bb456b22f331281f70f3eecd34c079df6957cef79816f0d76b  </script>  <div class="hbe hbe-content">    <form id="hbeForm" class="hbe hbe-form" onsubmit="return false">      <div class="hbe hbe-input hbe-input-default">      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">        <span class="hbe hbe-input-label-content hbe-input-label-content-default">Hey, password is required here.</span>      </label>    </div>      <button class="hbe hbe-button" type="submit">Decrypt</button>      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>    </form>  </div></div><script data-pjax src="/lib/hbe.9e70f1e1d2.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">]]></content>
+        <content type="html"><![CDATA[<div class="hbe hbe-container" id="hexo-blog-encrypt"     data-hbe-format="4"     data-wpm="Oh, this is an invalid password. Check and try again, please."     data-whm="Oh, this is an invalid password. Check and try again, please."     data-salt="d8770c139c6258c8960634158d26a70f5e60d5afce3ce8712f9bd952baa83c4e"     data-nonce="90abf27b9e1a45819faae33c"     data-kdf-iterations="250000"     data-auto-save="false">  <script id="hbeData" type="hbeData">    02c39ed2ce172a346e48f89553127098b3068eee2d7750ade2d8740a3e596a6cad9ba3279243fe991db0000cde194ab9d8645451b95851b7361c351ccf5c08ea8e35da88da653b84b4a8482acab669bbf7086142b7c332eadb3aeda9f71a9c61765bf9e640fc50c767f2ae073645a2a5d77bd14472d93277ba102fd188e55c8a44087c566661c1ee6cf31a0497c89056e7cce5d25a3696e9bd3077743ae7c8ece545c5cac4f8e47b448cab9277bc9330fc66f4f87ddd822ebe081916d62fd8f927f261d0678ff62c64baacf8ee542cbbbbedd29a7be9d5bc6efc055f2711b675752064878fcee77603ce06b8fd84effa986240575ce0e99a9b92fd22c9a35e2753c4c4e6a424901354dafbbf79c1ee8e32fe6514192b1ab81cf653fd9663d4510648205e492fa9b9f03d3dcd835419257e080547a5acb1f96a425f1176c8c75959c302949eaebc8bce4c4793c8290fb63b37d2a1e149892db5e551159dd6a9880b2b313b822d1a0fd96132381e8e15430ad5259c5e7f9b55e0ee0c080f7e68834031503425b6803fa300d9936b0166ffa0d9242d67b792a242a15b27606f5c7d36400a4847ba063965fb26750d7d41ee3781a97a6ecbbb9d8f0b4f098df38277fe56fce4c3f9747afbfde163b60b42ae294293c6c6b2d7220b17d02548f090f33f2a57e09c1db9c9cb7041535074505b11e64bdd5b6bded73ddcc74cf237e89c484a9e03400c5804ac83443ff03f84027a2795bcd98342eca7f4a38e16674d974cb3b9d10798f70d72eb80bed10b3fe2c874fa9255cfcb0349cbeccc5a1dc796b1d883286b2094a116dda9e05fae37e7847b24651462a4b361ab9942f3e25fcc2a0844be1f2102b2aa3437c2a13af8ecdd5ffd99b1131920bf3a300d73e89fc3edf7e26c3f171e91b4c61e6074def549ef459bffc09273a7ddc9a5579f71292a0f41e79f5cbe03509c510e95bcc9b10fa458ec1567f476636d3f8ff393391040bb3828e8c6b79374123ab06598ccddc1c02a31814bcb0aaedc503d176c265b1e83e938a882b13ec073ae80b194c385efb340f0abd38f1b88b69ff18eaa3d6ef544158caf2f8ec3b12e72219895c31583fa8f217579f0c0938dec5f56c6dde2b7a30e762e3efbc589a0d8ce10614539c1daa1d37783389ba17a169689d1b66adcee0e431995210ab66e8f4bf0cea62ee2bc4e9cd99dd2a6884b66e1a31350849cbd176a7c08e60706e476787df4eab748063a642304b666a4ec3ef5b1872fe7b9de0b9e6b50620a4536cbff3cd395ace404b6ba631a56dbed43e0fecf6819798e3aba291b6564bd6fb53ba3862fe9516abf27a5db0323910441aa46a82b1c540fbd643d1b8ce4cdf3dfd8f262eebebe4276b0109ee41308bfecce769e66136dc4217c070a9ab63cdcee13e2066ac1515d5d0a34d4fc594a883a9f09560701b656fcc679febb53d3af9f41304196d6c84addd8df682f0d922b09de67071aef00effdc73cbaa651349d9328fde4cb7151ec038156af457915c962fea18c42dd62c444a2f1d9769aafcd2e5b25a5015e827efff09a36f74f774b176186c2fd458bc35857538e212737dc95e94c0b83b5bac82cf90ea85fc394b6a9789e76685b1bf2469b3c0e554b26d049988c9462c948781dc30cc7edde0dd612ddfac829190925ef1fed90f51a088396a065c0edb7e9d6835cd6619e5e8a15f4e24d7442e082027ece71096bf084f40908145d7e2104dc33d93d92485ed5aaf9a08c52893cccb19440c7689d55d0618853046fafb31e3bf9400fa357fe9953914c6711628484fcee94688e4d38b4b8cae057c86f6ec9bc426eccc877ad9d6d3163d03852558c94284cb4163c3be4f711a8291fd2d9285218bf3db1c69ff458282d53e434b545f7da86519e969871055e84483c01701d9b1706e66c7178f0d20c063e0ee29e279e82320998bc7e3528806e2bdc5e9c6dea5d35d0f6b98228d405370afbd43e73c95db128388daae0423266e2f7a3d799682593cbb99bb677d2aab171963125fafc913e7d6e81db617064715df9bc86ff0599a5e722812c4723fcf1b88e50721780c926911204e502aecc47521b6c1bc20950eb46fcc15cd357da57ff7577ddaf9f38a928f4b7e3c51bb97b120a89ef7fb8be0fcd4090d62a05f8a4b250d2413c8096d8c6459793d32f0c0a94a1f28ac89771dfa44063a7576b172b55297298331b995d29756ae2111a54678afd6f8e4e03766cf0bc15c1f4a59a47e01e6c196ee9eaa8102f6a354375d03da8511056577300864b156a84853effdd072499a80833f2f36818bcf5cc0d55127ae502d230150c233f58dbcf1e93444d1ee04f17ea0dc57408b99033202b2cd5019a94a2826d55d376c1eebf090d9f4828c6372b19892a4028fc5f707cf51da53593a57099732d5dd1fb55ea7017ce73a784db7c550f059ccbb2b53c5b5ed1733ea3241766dbdd7fb43b7cbeeb4b5f8d417f36de6ae74d7b858ac4c9db4f31a06615cf4941e559eb81c5aeef284964cfa8d530694bcfec63279ab7dda789742fcad23ec1d61bcbf4eeb0b560cb3314c04f0a7edd2b8677f845bbffde265f723db75fcd2a513047dceeaebab6b1fb666141a256d85031dd02aac40b46443c9e7dffc12e2e4cdd0004d12340504ede9123d9d45c2c17baefcfd2c2c4da2164ecf729e3a416a0656268a6c5576ab811fa8f1049f88529f3456b98da70d47ade2bd6d2ce11f33d25181b2bbc9a9dad0340f503f1a26f1de4a12379ec9f3ffa9231a91df080c2acfb98158384322a818ff7ec0a5fd339abbded693657c94d984e0eaabea4499793e7dacea8683bd828c040894cf2573fb4f0c2c397c5602c8e16998c9a508654d4230588ac4a44f69b87f0ca62dca95f6639156bb12b777a0e8d84412726f29d96d1e01bcd58f02081c8349e926d376cab64f66c5eb99edc214a87705b5f9be65813642a5b469f79b125507c2d135e54c32f685886a8ee2d85bdee57bd4882ef115ce8d799bf0d8db450a5b0ab00e934b6b6de89e6e49c10024b054e79a92b4f3b0fae0afbec7299d376783153ae922073e94f315d464e881b839ddb7ec8f9b68c5a48b3e11e2680ad13e270201177fff89b7dc51b2a8c5c41b54ab9dac7bce5e0b3c7cf89035b1ab75eb8c75909646aad227260407a69cceb5bde4ddd6050c4928d5d69272a46ce49d9807e5eafb9392fb34e85677e9c908e204ccf9bc2290ca85d7a6dd6e468c77855a99bb4fd0a48bcb7bd3189f76e8b93f5d06ce4b4708dea92d9c9cb50d53e206ca664d36d050908c2441fed75a6d258e5952dd47f62fd8e82a5bc590eaef9670700ec6232aa6b817d4215bde096d2940454108c8bb829cfa68cc69bba52c998bf28e17f6a0996703890e7bbddd09cecdc37b20bd3c32e9c8be284506e5ab7a4b8e039ca2ac54e9b4701446136b4043ac3eef4e17f48df0b8b83e095003741ee5b6272506acab4a00e8043245fdcf2646e961914c05725b4619610bf153edaa64f319379bb8d1b48bb2a8a850e4c79d641e9e2cb4d3168ce1e26cc3e4bc6a63ae6285e0146f1ee006e231fac01a908fb100c54b784846183a8cfe4b0e34213287e74080aa767e61b522d80a3969b8762ca83e85bb171eebc388be611078b7c13c8041d4db5ce618f30ea38cdf67fc429f8ac7b45f8e682c4e802559236311663bb84bb9c7df1e9d715823f65520b136a221e34da5c0d33d64aa0d2a44a7ba74333ec18a8836936f68494abb9db4006c5ab04136a18d16c80e02fc08ba4c2ff2bc492586f18883d71a6f01124b296214ca705e4d39677e5781a3bf18dda48f235908f7baf9a4fb52aa73dd0894bc504d3921cf93f62a11ee9f125bbdc086e15d967114674b64d4d593894a4334036d237799faecb6ac1fff58254db99e6553972ce410d066452e493cbde5a33f4f47d382c44d6a652831eba623859bbdc4e4356ee1e8ef3751bb36eaddd54bb6fbe3d74b971218bdfff3155d09306fd1cea9013c4e4a596418741c796246b572517877e795d6e42659219838269cee571cdc8b9e8b0483d74757b1a30f84ca6be3a27f72c37d78e413359a4ae506ab2e7fff3203a94e6c6bfaf8571eb2cb886d80e96fb5f90f27f49990309cd7d9b94ddb1f4d0476ac3d2c6d02e29cbdeb70dccddbad3c326c9213af79fcf2617c69111ee1a6d22824cac52dad1c09458ca6393d35379bafcf228ab458d170b3c863d1d9cfb6c4a1796d8245c7eccba82ae445a3a11ce34ea4b73dc09d4ba2da90dfe16f8e0165e0d9f67d208f79cd85e5aa5ff38dca0bccdef51bfe4cb7af8aee7c0e200a3387d15c0965026a455d7a8ab11601e48b47175414898d2aecf24db2b321039d07d09281cecde03ef2ac3e945e74a2628c53dc741e3c6560aadcad7a03a4725291f0f01a826ad5e1bc4884003d17f16c2729c9e3cb960ecb094ba2372cb4e69a091245b948569dd20c4c949349b7c8128f63459ee932559771e2f5852e787cb7fe2606b123e61586a9a23f25b6b973bc1e126792f450ec05804b401e28625042664ccbd1a5690a3e075c083e91620b67256c05eae117dc0fd673530408c04aeeaba2d06e0cd134134021095b13b619bb898eef0147328a12422f321ecc86bc5aa5caa33e36bb7e7884714dd35b6d7df7c54a6e4e83b8fbb00a64b998476a4c4945c29e91b3e7c8049d6e1a81718ed0ccedcb99b2485b454981d2872980188b5cf04ceed03cf10ceba2b6c2c037ae12e05e59f6a3f11794e08a3d53d4e3e6798179c8896b297fd5b141a8faef43f55525acf399499491d9d592ef5b1b73d70c35b17842fb74dffd2597f34158d9647cbac67e51fd5d95cd346fe942aeaf5f3cf7c1bcac139d2bcc2e8649e2df891ea66247aa653a95a6fdc38318155b426331402b71eb07d53abdfeb0148d418f8b9632f18ed8ab65039c94eb0e48e8aa03a42d1bfbd5dd00deb70cca87fd35dde039252689e16f88c9546ac77f82b44da68757e70a2cb6eec8e72cd9ead04aac0bd0755823ae0b1df523f131be52fc7b63f893cff4ff23e9b3152ba7b2379cc771a9ca685e250e34919268577c6b9f1f8f3c20344ea44e13c8e3cdd627aa926f8376739680ae20fa0221d875f02ebb36950df79054fad0e5692cc16c3d18d3cb9f407a6aa946c881b9ee488f68556bc70d357658455cff8ce1db998bab7d908cffd036103294e3a8825cc0b6e7557607898225936be9144d01e8c8b451722f6cd9710c38eb6882950df194072bcd52e9f95875c4f29c1f799ba20926737c5b6e54f19dcfb270fb4a0c1112ba0e4e82cdc8d6c4bec8f1a5f110fc1bd3d1a3b8677a4db01acd6e0397b7af2fb3de20a8d9e5056ebe7c9f109a2e194a0a3524f458ca55e4adc50f64a109a60b0a0ca318d89fc7f26d9d5f1911237033ce5ba98a825fbabf77622164996141af0d37a2944f231ad4b949ddcccaaa54a6ba9a6dfbb57072c05c37d2ac7ace6d679fb35dd151bfeb7e83d7a8be1c888a08d065450c183effbb05abd62c46d96624f7b34e9a5b412d6b938721d516231300d074536bd75ce269fe80b9f5e67c54dece6a0d3eaeed8b407e213973ca524f08bfc1afc5ed1e657ed6305fdc391b35960e2e22b04066cded9b64d84c273f7531a592dcdbcdeb314828fc85ca16a9a535621a5dfcdfba0dd8ef03aa33e67183ed76bc0f647627e3b22d89632408d8c1d58c88ed41a041f356682f9cc6a28ada5285bb2127313228b72ae39f27219af00564315b3f728c4cc52eb495a38eb34f859021f43c24553b363417963efc4e45032c979dbdb17f25174d91a888b67ba12a6a772cef7043e2f1fe2ff984d189779eef5f4d64e22556cd7ea69648ea27de5c34e35f65a42182f0313684db02c7d6948ff49b9216ad717b4c4a2a6f2ea33e267058d5f978d07bb6c  </script>  <div class="hbe hbe-content">    <form id="hbeForm" class="hbe hbe-form" onsubmit="return false">      <div class="hbe hbe-input hbe-input-default">      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">        <span class="hbe hbe-input-label-content hbe-input-label-content-default">Hey, password is required here.</span>      </label>    </div>      <button class="hbe hbe-button" type="submit">Decrypt</button>      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>    </form>  </div></div><script data-pjax src="/lib/hbe.9e70f1e1d2.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">]]></content>
       
       
       <categories>
